@@ -1,0 +1,33 @@
+name: Improve public-safe source navigation and Gazette coverage
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/coverage-pass.yml']
+permissions:
+  contents: write
+concurrency:
+  group: coverage-pass
+  cancel-in-progress: false
+jobs:
+  coverage:
+    if: github.repository == 'Crash0v3rrid3/india'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - run: python scripts/coverage_pass.py
+      - name: Publish source pointers and manifests
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data vault
+          git diff --cached --quiet || git commit -m "Add second-pass navigation, Gazette IDs and amendment source links"
+          git pull --rebase origin main
+          git push origin HEAD:main
