@@ -2,8 +2,9 @@
   "as_of": "2026-12-08",
   "counts": {
     "automated": 94,
-    "visual": 9,
-    "compilation": 3,
+    "visual": 11,
+    "ocr_identity": 1,
+    "compilation": 0,
     "unresolved": 0
   },
   "records": {
@@ -333,10 +334,15 @@
       "sha256": "a5d08ec7448719dfd0711a9346a66943c32bd68a927ed03ec4f1db86fb7ccc54"
     },
     "66": {
-      "status": "official_compilation_scope",
-      "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
-      "printed_annexure": "A, pages 363–676",
-      "individual_page_verified": false
+      "status": "visual_first_page_identity",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf",
+      "origin": "Government Gazette PDF; first-page title and enactment visually checked",
+      "previous_route": {
+        "status": "official_compilation_scope",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
+        "printed_annexure": "A, pages 363–676",
+        "individual_page_verified": false
+      }
     },
     "67": {
       "status": "automated_text_identity_candidate",
@@ -364,10 +370,16 @@
       "sha256": "f0c5f900fccd78243a3b5d5c2e206734414cda5df08f0ef29f12931d048a5f2a"
     },
     "72": {
-      "status": "official_compilation_scope",
-      "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf#page=620",
-      "printed_annexure": "A, pages 363–676",
-      "individual_page_verified": true
+      "status": "ocr_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191777381238.pdf",
+      "sha256": "48f5f504cac6a9c5da8221c58ca33807b6eff3780f8fd108eaf9eb0f0a720aba",
+      "origin": "Government Gazette PDF; OCR identity extraction evidence",
+      "previous_route": {
+        "status": "official_compilation_scope",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf#page=620",
+        "printed_annexure": "A, pages 363–676",
+        "individual_page_verified": true
+      }
     },
     "73": {
       "status": "automated_text_identity_candidate",
@@ -460,16 +472,26 @@
       "sha256": "6e3b88232747dcc708b2450d81d0e62e3ac9447ec73a3148897ee271a23275f5"
     },
     "91": {
-      "status": "official_compilation_scope",
-      "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
-      "printed_annexure": "A, pages 363–676",
-      "individual_page_verified": false
+      "status": "visual_first_page_identity",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191547304399.pdf",
+      "origin": "Government Gazette PDF; first-page title and enactment visually checked",
+      "previous_route": {
+        "status": "official_compilation_scope",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
+        "printed_annexure": "A, pages 363–676",
+        "individual_page_verified": false
+      }
     },
     "92": {
       "status": "visual_first_page_identity",
-      "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
-      "publication": "2004-01-08",
-      "origin": "Bombay High Court Gazette scan"
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191652938261.pdf",
+      "origin": "Government Gazette PDF; first-page title and enactment visually checked",
+      "previous_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
+        "publication": "2004-01-08",
+        "origin": "Bombay High Court Gazette scan"
+      }
     },
     "93": {
       "status": "automated_text_identity_candidate",
