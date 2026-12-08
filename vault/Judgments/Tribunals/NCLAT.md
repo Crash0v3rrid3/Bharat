@@ -1,0 +1,62 @@
+# NCLAT archive catalogue
+
+Source: [Lexifina India law archive](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat). Folder counts, not unique cases or holdings. No party names or judgment text reproduced.
+
+| Bench | Year | Month | Documents | Archive |
+|---|---|---|---:|---|
+| chennai | 2021 | 01 | 1 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/chennai/2021/01) |
+| chennai | 2021 | 03 | 6 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/chennai/2021/03) |
+| chennai | 2021 | 04 | 4 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/chennai/2021/04) |
+| chennai | 2021 | 05 | 4 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/chennai/2021/05) |
+| new-delhi | 2017 | 02 | 5 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/02) |
+| new-delhi | 2017 | 03 | 3 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/03) |
+| new-delhi | 2017 | 04 | 10 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/04) |
+| new-delhi | 2017 | 05 | 32 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/05) |
+| new-delhi | 2017 | 06 | 4 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/06) |
+| new-delhi | 2017 | 07 | 58 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/07) |
+| new-delhi | 2017 | 08 | 63 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/08) |
+| new-delhi | 2017 | 09 | 30 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/09) |
+| new-delhi | 2017 | 10 | 52 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/10) |
+| new-delhi | 2017 | 11 | 91 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/11) |
+| new-delhi | 2017 | 12 | 63 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2017/12) |
+| new-delhi | 2018 | 01 | 42 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/01) |
+| new-delhi | 2018 | 02 | 39 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/02) |
+| new-delhi | 2018 | 03 | 46 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/03) |
+| new-delhi | 2018 | 04 | 60 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/04) |
+| new-delhi | 2018 | 05 | 107 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/05) |
+| new-delhi | 2018 | 06 | 19 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/06) |
+| new-delhi | 2018 | 07 | 135 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/07) |
+| new-delhi | 2018 | 08 | 134 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/08) |
+| new-delhi | 2018 | 09 | 106 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/09) |
+| new-delhi | 2018 | 10 | 71 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/10) |
+| new-delhi | 2018 | 11 | 77 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/11) |
+| new-delhi | 2018 | 12 | 82 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2018/12) |
+| new-delhi | 2019 | 01 | 101 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/01) |
+| new-delhi | 2019 | 02 | 103 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/02) |
+| new-delhi | 2019 | 03 | 104 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/03) |
+| new-delhi | 2019 | 04 | 155 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/04) |
+| new-delhi | 2019 | 05 | 146 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/05) |
+| new-delhi | 2019 | 06 | 18 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/06) |
+| new-delhi | 2019 | 07 | 194 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/07) |
+| new-delhi | 2019 | 08 | 174 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/08) |
+| new-delhi | 2019 | 09 | 157 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/09) |
+| new-delhi | 2019 | 10 | 79 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/10) |
+| new-delhi | 2019 | 11 | 185 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/11) |
+| new-delhi | 2019 | 12 | 167 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2019/12) |
+| new-delhi | 2020 | 01 | 196 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/01) |
+| new-delhi | 2020 | 02 | 158 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/02) |
+| new-delhi | 2020 | 03 | 154 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/03) |
+| new-delhi | 2020 | 04 | 1 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/04) |
+| new-delhi | 2020 | 05 | 28 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/05) |
+| new-delhi | 2020 | 06 | 82 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/06) |
+| new-delhi | 2020 | 07 | 51 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/07) |
+| new-delhi | 2020 | 08 | 63 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/08) |
+| new-delhi | 2020 | 09 | 85 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/09) |
+| new-delhi | 2020 | 10 | 49 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/10) |
+| new-delhi | 2020 | 11 | 72 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/11) |
+| new-delhi | 2020 | 12 | 58 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2020/12) |
+| new-delhi | 2021 | 01 | 62 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2021/01) |
+| new-delhi | 2021 | 02 | 71 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2021/02) |
+| new-delhi | 2021 | 03 | 116 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2021/03) |
+| new-delhi | 2021 | 04 | 58 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2021/04) |
+| new-delhi | 2021 | 05 | 11 | [Source](https://github.com/lexifina/india-law/tree/758a0a03fcbecc8579e061fd4681f2662a2c9506/tribunals/nclat/new-delhi/2021/05) |
