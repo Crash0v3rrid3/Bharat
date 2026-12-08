@@ -1,0 +1,10 @@
+{
+  "versions": 153,
+  "versions_with_wording_placeholders": 25,
+  "distinct_placeholder_texts": 13,
+  "dates_as_listed": {
+    "assent_as_listed": 105,
+    "effective_as_listed": 151
+  },
+  "verification": "upstream_metadata_and_explicit_gaps_not_operatively_verified"
+}
