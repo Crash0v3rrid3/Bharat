@@ -1,0 +1,1368 @@
+{
+  "verification": "source_identity_candidate_only",
+  "counts": {
+    "identity_candidate": 88,
+    "requires_manual_review": 18
+  },
+  "source_register": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+  "alternate_catalogue": "https://constitutionofindia.in/the-constitution-amendment-acts/",
+  "duplicate_listing_links": {
+    "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030232-2.pdf": [
+      26,
+      36
+    ],
+    "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030267-2.pdf": [
+      65,
+      66
+    ]
+  },
+  "source_discovery_errors": [],
+  "records": {
+    "1": {
+      "status": "identity_candidate",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/f3789482ad0dfee795e54fb88c0401e6.pdf",
+      "origin": "legislative_department_direct",
+      "sha256": "316dae4a42e11ccab825e47b495a8bf2ff0bebbb8877cfe61ba0756c19d1e9c9",
+      "pages": 6,
+      "blank_text_pages": 0,
+      "text_characters": 17771,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/1",
+      "failed_candidates": []
+    },
+    "2": {
+      "status": "identity_candidate",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/38ef0247f825a631d62ae585a9bf529c.pdf",
+      "origin": "legislative_department_direct",
+      "sha256": "4b50f2c25d89dd550df9946baa68049454bc69ef72d495bfe8c4291ba562e251",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4148,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/2",
+      "failed_candidates": []
+    },
+    "3": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030293-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "838c153d4a22aec2a5de527316f6214675b62c38031d7ac32bebac85ee932e50",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4802,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/3",
+      "failed_candidates": []
+    },
+    "4": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/4",
+      "failed_candidates": [
+        {
+          "origin": "alternate_catalogue",
+          "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030215-1.pdf",
+          "error": "HTTPSConnectionPool(host='cdnbbsr.s3waas.gov.in', port=443): Read timed out."
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/4",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/4"
+        }
+      ]
+    },
+    "5": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030282-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "c3629021804a9e0aacb88cd8652635ca128b558cc2f0315efdb66dc89445d609",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 1226,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/5",
+      "failed_candidates": []
+    },
+    "6": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030213-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "4d05b7f5ce74c7695a0774141fce00dc7731a96f400c64e5d3a3a38741634867",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3618,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/6",
+      "failed_candidates": []
+    },
+    "7": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030239-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "301c37b48ef6b42451f524c41aaab36db200a5a18f4e41d380bc39dcba4b627f",
+      "pages": 26,
+      "blank_text_pages": 0,
+      "text_characters": 64258,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/7",
+      "failed_candidates": []
+    },
+    "8": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030219-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "61057b407610959f0bc909741fe975b02cc458a7688218efc64003a4e4c2cff0",
+      "pages": 4,
+      "blank_text_pages": 0,
+      "text_characters": 8752,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/8",
+      "failed_candidates": []
+    },
+    "9": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030287-3.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "51dc73d0d0bf015c3c98a814a00fb9716d49c53737b953829bc285dc0890cc5d",
+      "pages": 7,
+      "blank_text_pages": 0,
+      "text_characters": 14962,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/9",
+      "failed_candidates": []
+    },
+    "10": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030245.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "5100b1e227f68a65b7aa5facf2bfe1f2ebb81623c5afff400b4b034f8b6b7818",
+      "pages": 5,
+      "blank_text_pages": 0,
+      "text_characters": 13447,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/10",
+      "failed_candidates": []
+    },
+    "11": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "639037838bccb831f3a37c198eb28c82ab3230c392b746a0d3ea701b7542e7fb",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3316,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/11",
+      "failed_candidates": []
+    },
+    "12": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030274-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "5bb0b70814b9e19fbe28b82a4cd4aa52ec1c5f496e3612cfc821c15e363cc4dd",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 2693,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/12",
+      "failed_candidates": []
+    },
+    "13": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030265.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "b23f47730c8b9c98cdb801be821136a2c72f631f122844cffb9f5a9f0fc5c848",
+      "pages": 5,
+      "blank_text_pages": 0,
+      "text_characters": 12689,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/13",
+      "failed_candidates": []
+    },
+    "14": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030241.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "41376f434508eab1fd219d7911272ad229759dd4c0916202abf0c65a969ae693",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 5583,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/14",
+      "failed_candidates": []
+    },
+    "15": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/15",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030298-1.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "02ce4510158185e34ab0d696537b33fa11ccc9102653ef90f5109bfaa61f989d",
+          "pages": 1,
+          "blank_text_pages": 0,
+          "text_characters": 1227,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/15",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/15"
+        }
+      ]
+    },
+    "16": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030234-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "0740e7d99c0a341699749f873602084868dcf3442d62fe8eed2af4f55a5f3f96",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 6848,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/16",
+      "failed_candidates": []
+    },
+    "17": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030298.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "406ac5672925f755420950ebc006db8884d79efd207d2c64954b7919298d36ad",
+      "pages": 5,
+      "blank_text_pages": 0,
+      "text_characters": 10417,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/17",
+      "failed_candidates": []
+    },
+    "18": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "97646c83318bd9d96211441e60ada6290db2313f4c963b82989da719b8d1191c",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 2622,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/18",
+      "failed_candidates": []
+    },
+    "19": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "ab441730fde742bfedf397b9746c5e4a69faff53c922bc7898dc7cc70da56836",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2291,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/19",
+      "failed_candidates": []
+    },
+    "20": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/20230302100.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "91173c758f8f1876ed202e6dc50145396e5aeb334d623feb30a406bbd2b1688f",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4467,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/20",
+      "failed_candidates": []
+    },
+    "21": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030216-3.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "2571fbf51b45c492c5a474e03760a1e0f89d8fea2fbe0c12819f84eaa75c3fa1",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 1951,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/21",
+      "failed_candidates": []
+    },
+    "22": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "6c2321fcd309f01e695bac34fb4d38b014157c3cbf967851e9a463900008beac",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 7253,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/22",
+      "failed_candidates": []
+    },
+    "23": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030287-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "c46c2444ecc9b41a20cfa665ac8f98bda2acaf4caa2ae415d75cf6a80529d79d",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4808,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/23",
+      "failed_candidates": []
+    },
+    "24": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030215.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "d7fbb7a715b05ad2331d2beec0d3feb0cccd81fd15a31209cfc21d27b3966c62",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4189,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/24",
+      "failed_candidates": []
+    },
+    "25": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "176ee3ae26fe7c341a1908b97eadb0a3e4655169f97b3eee4b991a5872b081cd",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 6698,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/25",
+      "failed_candidates": []
+    },
+    "26": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/26",
+      "failed_candidates": [
+        {
+          "origin": "alternate_catalogue",
+          "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030232-2.pdf",
+          "error": "same URL assigned to multiple amendment numbers"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/26",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/26"
+        }
+      ]
+    },
+    "27": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030285.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "853fd0bf3f9cc64c112701d9696516214eb46c7a8792d7f922b226acad42b867",
+      "pages": 4,
+      "blank_text_pages": 0,
+      "text_characters": 10567,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/27",
+      "failed_candidates": []
+    },
+    "28": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030233.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "53569ccc8d51d299273040b555e32104ee831a7a1c12a3c8149f004c7f8cafc9",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 6342,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/28",
+      "failed_candidates": []
+    },
+    "29": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030227.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "ea4e2ad274107574c2996964fd66a6a870a742473896f8bc3080ab547adcd9ef",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4349,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/29",
+      "failed_candidates": []
+    },
+    "30": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "9ecbf6ffc010c2929b886b07dc0d7665a931f9b79244f624e66e05e723794dd0",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4822,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/30",
+      "failed_candidates": []
+    },
+    "31": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "9fc34c397b29cc016a0f1f24d351ec76d42912e1a770cceab1fb8ecfa8eaf76d",
+      "pages": 4,
+      "blank_text_pages": 0,
+      "text_characters": 9720,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/31",
+      "failed_candidates": []
+    },
+    "32": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030213.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "b38071161cdc212ce1f2dc21f5a85bf54727ae63debe0a86488cd9bf085cfb3f",
+      "pages": 6,
+      "blank_text_pages": 0,
+      "text_characters": 14906,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/32",
+      "failed_candidates": []
+    },
+    "33": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030224-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "2d292ef2213051dd0b724cb06cc13330d29804a95c51d35b0eef21444600601c",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3868,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/33",
+      "failed_candidates": []
+    },
+    "34": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030277.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "bab44058782e0f65ee07a65b7762b9b07d38d3d15c74d4aa9542bc3bee19f291",
+      "pages": 3,
+      "blank_text_pages": 1,
+      "text_characters": 4646,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/34",
+      "failed_candidates": []
+    },
+    "35": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030275.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "da6d8824237801c1e204b60a7fea09768652ea8791383f856eedf3ee1b11a304",
+      "pages": 5,
+      "blank_text_pages": 0,
+      "text_characters": 13887,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/35",
+      "failed_candidates": []
+    },
+    "36": {
+      "status": "identity_candidate",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/2a875dab390ddae1419f7f050ccd6ed0.pdf",
+      "origin": "legislative_department_direct",
+      "sha256": "2aedd8249df25258ff012a3cbede974b64f1e99d6ff9c3e6b725027f785f90db",
+      "pages": 5,
+      "blank_text_pages": 0,
+      "text_characters": 13338,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/36",
+      "failed_candidates": []
+    },
+    "37": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "b2223b8a7defdd10a7b42ab8b0aa66e323e5181cd9c143466fad7647d4189ea6",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 2828,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/37",
+      "failed_candidates": []
+    },
+    "38": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030225.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "f45bb2d1968dd335650b810d39fa4d77bbee99d7a7b845acebd80a6aa799a2b0",
+      "pages": 4,
+      "blank_text_pages": 0,
+      "text_characters": 11147,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/38",
+      "failed_candidates": []
+    },
+    "39": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030253.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "14eb4a18285487566ef2ceb018f5ca2387e8db97f350c5cbf710eabfb24f5e24",
+      "pages": 6,
+      "blank_text_pages": 0,
+      "text_characters": 15605,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/39",
+      "failed_candidates": []
+    },
+    "40": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030231-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "7ffc07dc4838fa43c7d2819646bd6dfc0e738c4228f5aed432fa50134ccb1637",
+      "pages": 6,
+      "blank_text_pages": 0,
+      "text_characters": 13463,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/40",
+      "failed_candidates": []
+    },
+    "41": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030240-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "1205931bc421496708a22e05c9a88d279a945a903505ef85403ae8d23b75f2c3",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 6066,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/41",
+      "failed_candidates": []
+    },
+    "42": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030290.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "9148fe881a4565beac0a545f710bf351e44ea551d1893b39875af8acb66ffc9f",
+      "pages": 27,
+      "blank_text_pages": 0,
+      "text_characters": 71224,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/42",
+      "failed_candidates": []
+    },
+    "43": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "6827cab7c33b35f1f9671543295ab95862b6ad526931000ffcb3685a9134cc7b",
+      "pages": 4,
+      "blank_text_pages": 1,
+      "text_characters": 8417,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/43",
+      "failed_candidates": []
+    },
+    "44": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "428d3b207e4b62ab1568de542b45efe72e3ba75c69ebc60807e1567fabe2098d",
+      "pages": 18,
+      "blank_text_pages": 0,
+      "text_characters": 49419,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/44",
+      "failed_candidates": []
+    },
+    "45": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030234.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "ac675da542b7e4a8b2405a013a01548c99fe4ad42ab697ab17e4691dfb33471d",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2312,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/45",
+      "failed_candidates": []
+    },
+    "46": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030250-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "668fd4dc6d7f2448dd9ee8a43381e67639c1c9ea195c9f51a76c866c7eae8baf",
+      "pages": 8,
+      "blank_text_pages": 0,
+      "text_characters": 21701,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/46",
+      "failed_candidates": []
+    },
+    "47": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030271-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "6439fcca69e8e3b5eadc2dd09239f35ff5bc68367a241d8f6276610af2f8e080",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4902,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/47",
+      "failed_candidates": []
+    },
+    "48": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030293.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "8a338ff931394656b85e2d2446b1d4e006c307bfb56bafe0be0e5b1777672746",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 2649,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/48",
+      "failed_candidates": []
+    },
+    "49": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030262.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "fc44222975055b22d9f86108099122e951c358f064deb62df6047d552f5bca15",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 6133,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/49",
+      "failed_candidates": []
+    },
+    "50": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030216-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "918d923573ad4632538d4dca2ffda93a8e58a25b69cbe62cafc742a2ea72424d",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 2741,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/50",
+      "failed_candidates": []
+    },
+    "51": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "e83236b4a78a27d9fe8f913dbbd6a68e152745e6672e0810629fc6260678ad5f",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3702,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/51",
+      "failed_candidates": []
+    },
+    "52": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030250.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "261c88937cfcf9f2bbc0b5af74e8560bbd5924c41d6103d124db8c9205bb7d66",
+      "pages": 7,
+      "blank_text_pages": 0,
+      "text_characters": 18874,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/52",
+      "failed_candidates": []
+    },
+    "53": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "bb6633395beeac47cb257dcf684a026ff9692c78ec25459c5d6b6614f51f41aa",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4347,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/53",
+      "failed_candidates": []
+    },
+    "54": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030282.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "2957f2f18ae6c2a3fc52ebbe867c35d36c8e92003dc261393baa90fcf0202857",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4478,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/54",
+      "failed_candidates": []
+    },
+    "55": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "ec765ad30d721da992fb943350756b5b08118e2d2ae53ca2a59bcca2f087b134",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4715,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/55",
+      "failed_candidates": []
+    },
+    "56": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "68544dd6c03bbc6fd5fca3f67eeef8ccea8ae316e7283e2864f4faad14d22d8d",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3017,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/56",
+      "failed_candidates": []
+    },
+    "57": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030210.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "c6ab8632627ef4ed6c51cbff38f64b256c712cbb5100b6d7c28c08dd9809149e",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 6655,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/57",
+      "failed_candidates": []
+    },
+    "58": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030274.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "8a7b94a524acfd63f32458e3cea6fbf3682403c2c0ffff6c91e28b6f365fc2de",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4484,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/58",
+      "failed_candidates": []
+    },
+    "59": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "7fd419bfe852fd923370afaebda2893d9d665329988877c8ba4672926b330683",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 8198,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/59",
+      "failed_candidates": []
+    },
+    "60": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030222-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "b4aa8104af5360242bf6ffcd779c0adf8069474cfda05ba4ffa8b4fa62d11cfa",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3158,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/60",
+      "failed_candidates": []
+    },
+    "61": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "bf3c9930f323fc1a573ff584fa3a0a781ee7f82c03e4ba22a758baa7dbecfb04",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2118,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/61",
+      "failed_candidates": []
+    },
+    "62": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030297-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "fcb4bf9352868a69ca68d0a9e7c4067032c2021ec0e8c327628b5e5f2b9787ca",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2346,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/62",
+      "failed_candidates": []
+    },
+    "63": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030260.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "130ec2e27466a565acd6e251542722380725a8ecd5e6952b06001b24de6d5688",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2106,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/63",
+      "failed_candidates": []
+    },
+    "64": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030283.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "6b4c9f88c2c0a3892b405b09c6341229cb25f309d3e80bd4a852cc19e8f3ee4b",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3898,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/64",
+      "failed_candidates": []
+    },
+    "65": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/65",
+      "failed_candidates": [
+        {
+          "origin": "alternate_catalogue",
+          "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030267-2.pdf",
+          "error": "same URL assigned to multiple amendment numbers"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/65",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/65"
+        }
+      ]
+    },
+    "66": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/66",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf",
+          "origin": "legislative_department_direct",
+          "sha256": "8c792f2de965c9d846624b185647b52e5aad3daf216577c1344933909228ae4d",
+          "pages": 4,
+          "blank_text_pages": 0,
+          "text_characters": 10676,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "alternate_catalogue",
+          "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030267-2.pdf",
+          "error": "same URL assigned to multiple amendment numbers"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/66",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/66"
+        }
+      ]
+    },
+    "67": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030254.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "d56b368d92ef7f9546c4ec30494351c2b999770ed38c2fcfb4f1cb315f0cda92",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3131,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/67",
+      "failed_candidates": []
+    },
+    "68": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "67a5e7d8dcbb733e1757eede35b4bd26b2953b64b28f3add3735044f05d20036",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3680,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/68",
+      "failed_candidates": []
+    },
+    "69": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/69",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030295.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "67a5e7d8dcbb733e1757eede35b4bd26b2953b64b28f3add3735044f05d20036",
+          "pages": 2,
+          "blank_text_pages": 0,
+          "text_characters": 3680,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/69",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/69"
+        }
+      ]
+    },
+    "70": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030256.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "e622bf705a5a4a974d0c706ace413ce37d357c8ec2ef700defd24e3c04e19715",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 5151,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/70",
+      "failed_candidates": []
+    },
+    "71": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "f0c5f900fccd78243a3b5d5c2e206734414cda5df08f0ef29f12931d048a5f2a",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2014,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/71",
+      "failed_candidates": []
+    },
+    "72": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/72",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030224.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "57f4bed70890a3aecfc74439a44782c2d885a2be90afeb2b774574b615fa1937",
+          "pages": 11,
+          "blank_text_pages": 0,
+          "text_characters": 28358,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/72",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/72"
+        }
+      ]
+    },
+    "73": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030272.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "92aee61f11e8ba4ea99f5fbca4170a0be9ddc1af59e487731051f5728c352914",
+      "pages": 11,
+      "blank_text_pages": 0,
+      "text_characters": 28358,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/73",
+      "failed_candidates": []
+    },
+    "74": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030214.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "049e28f7cff79720c5a298e9facc5fdc7eaecdb78a707baad0504b214a788fd3",
+      "pages": 13,
+      "blank_text_pages": 0,
+      "text_characters": 31939,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/74",
+      "failed_candidates": []
+    },
+    "75": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "b7ef202cff6edcb03a9a459e1e63512d639bba02261adc0583d242117293e081",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3548,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/75",
+      "failed_candidates": []
+    },
+    "76": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030264-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "cf7846291f6cdad2e9f8aeec0c3771c9a381a309e881c85818706b590b1934a3",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 7819,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/76",
+      "failed_candidates": []
+    },
+    "77": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030267-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "b44400f310e2b39044bebbedc01b2a51cf9a2b12c3e5880d7b3965fd9d5d404f",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3171,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/77",
+      "failed_candidates": []
+    },
+    "78": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030240.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "54ba091577faef973f9946c5ce64baad61f69d9cab772c67d754ed83e03395ad",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 5998,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/78",
+      "failed_candidates": []
+    },
+    "79": {
+      "status": "identity_candidate",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/f44bc2266c00bac19672e503dcf056a2.pdf",
+      "origin": "legislative_department_direct",
+      "sha256": "4fc3b50c96560453c67f755c3d285f54ff4ddfa35e02668ab8e13f7f82e1add2",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2526,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/79",
+      "failed_candidates": []
+    },
+    "80": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030297-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "a877f10e4325a0d501a1e168b1bd2fd1cca0d4296613efd7e271987f9f44074e",
+      "pages": 4,
+      "blank_text_pages": 0,
+      "text_characters": 9650,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/80",
+      "failed_candidates": []
+    },
+    "81": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-2.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "a11b75f8d610a528563f211064290401b7552511d089ef3884b0d13c4cfa5ebd",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3745,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/81",
+      "failed_candidates": []
+    },
+    "82": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "1c681452e347c85005e47226a7c532c4924dce0873b0789810ff2f385325292d",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 2734,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/82",
+      "failed_candidates": []
+    },
+    "83": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030286.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "a62b5a203dbbdd3185cfd06c04090e9a60981a9172cc12438700be9f6fa1aa48",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 2856,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/83",
+      "failed_candidates": []
+    },
+    "84": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030231-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "85c9aee94d0d5a03248ce0286dd6a9bf2dd2454b402cc8f97921a002c46e9482",
+      "pages": 4,
+      "blank_text_pages": 0,
+      "text_characters": 6257,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/84",
+      "failed_candidates": []
+    },
+    "85": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030246-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "057eb802bee15cd1d576729b70966f8972240eba580b82d43d1224c4d1ebb6ff",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 2615,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/85",
+      "failed_candidates": []
+    },
+    "86": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030232-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "588aa67f5dc92dba88553ab0348aad7f9eed36b71305997cd21fe5837525f854",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3900,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/86",
+      "failed_candidates": []
+    },
+    "87": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030226-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "fbac66ef1502a5e5e4ce66cf063972816f5e3685211f1223b739ec0bea84591a",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4208,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/87",
+      "failed_candidates": []
+    },
+    "88": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "9e8cc82b0339844e93fdf03d86f397cd70156614f4c51edc663cd2c5dd7262e2",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 3879,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/88",
+      "failed_candidates": []
+    },
+    "89": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-1.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "f7a390daa4dbaf331af79cdbfd81461afbb4e945816107410dbfab4490a0533a",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 7543,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/89",
+      "failed_candidates": []
+    },
+    "90": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "6e3b88232747dcc708b2450d81d0e62e3ac9447ec73a3148897ee271a23275f5",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2037,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/90",
+      "failed_candidates": []
+    },
+    "91": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/91",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030219-1.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "ee26801d3c6d9b5ea895833879f8a37646e46022a8c24eaf0ae757acf2006cf9",
+          "pages": 2,
+          "blank_text_pages": 0,
+          "text_characters": 2528,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/91",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/91"
+        }
+      ]
+    },
+    "92": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/92",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "9fd8cde6b5dae43b9f0a580b0dfb5956a7223f157d007cc7177ea6ad1bbc53c2",
+          "pages": 1,
+          "blank_text_pages": 1,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/92",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/92"
+        }
+      ]
+    },
+    "93": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/93",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030219.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "944ca4cc31c5a63f9f2e8b1c28036baa38c9286026cc607fbd52af59dfc05735",
+          "pages": 1,
+          "blank_text_pages": 0,
+          "text_characters": 2572,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/93",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/93"
+        }
+      ]
+    },
+    "94": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/94",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030212.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "9fd8cde6b5dae43b9f0a580b0dfb5956a7223f157d007cc7177ea6ad1bbc53c2",
+          "pages": 1,
+          "blank_text_pages": 1,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/94",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/94"
+        }
+      ]
+    },
+    "95": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "944ca4cc31c5a63f9f2e8b1c28036baa38c9286026cc607fbd52af59dfc05735",
+      "pages": 1,
+      "blank_text_pages": 0,
+      "text_characters": 2572,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/95",
+      "failed_candidates": []
+    },
+    "96": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/96",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030222.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "eff27952dea1731a441f13ffa2843d24457d40c7d8e6ceb1441502234b52656c",
+          "pages": 1,
+          "blank_text_pages": 1,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/96",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/96"
+        }
+      ]
+    },
+    "97": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/97",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030264.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "2a5e1424b372e9a6b205f3a96a2002ccd75b9179dd5843611f31a595dcdf9d5f",
+          "pages": 5,
+          "blank_text_pages": 5,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/97",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/97"
+        }
+      ]
+    },
+    "98": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/98",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "83721135330e5420206d0a40d50e3df620354575316d7a8c5c9ec724e71967e8",
+          "pages": 2,
+          "blank_text_pages": 2,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/98",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/98"
+        }
+      ]
+    },
+    "99": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "5f58f429044f61659521710a610fbe888a276ec98a9c1aa465a9726871b0b02b",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 8833,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/99",
+      "failed_candidates": []
+    },
+    "100": {
+      "status": "identity_candidate",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030235.pdf",
+      "origin": "alternate_catalogue",
+      "sha256": "3ad91d6d208e999ad835f54444d96544c4bfa812853f9f44a2ddacf238bbddf1",
+      "pages": 14,
+      "blank_text_pages": 0,
+      "text_characters": 39888,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/100",
+      "failed_candidates": []
+    },
+    "101": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/101",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf",
+          "origin": "legislative_department_direct",
+          "sha256": "5b1aecec73a06766bf432269bf57cc2bfd668860eb552e8246ab9531b4d5d9ad",
+          "pages": 6,
+          "blank_text_pages": 6,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218.pdf",
+          "origin": "alternate_catalogue",
+          "sha256": "5b1aecec73a06766bf432269bf57cc2bfd668860eb552e8246ab9531b4d5d9ad",
+          "pages": 6,
+          "blank_text_pages": 6,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/101",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/101"
+        }
+      ]
+    },
+    "102": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/102",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf",
+          "origin": "legislative_department_direct",
+          "sha256": "39d019d9930f8cf4ab9c2db2d1ec06a97c23765ac8171e374bae3184d834e758",
+          "pages": 3,
+          "blank_text_pages": 3,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/102",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/102"
+        }
+      ]
+    },
+    "103": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/103",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/1e84d2ca7394641dfb2653b0a5ef0e86.pdf",
+          "origin": "legislative_department_direct",
+          "sha256": "29ec711c3e08bce81899ef58501fa261fb634676948d520aa86bfa18272f4821",
+          "pages": 2,
+          "blank_text_pages": 2,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/103",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/103"
+        }
+      ]
+    },
+    "104": {
+      "status": "identity_candidate",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/e8e83c0faf01f4dc4fdad9ef4d37f556.pdf",
+      "origin": "legislative_department_direct",
+      "sha256": "46125bd43eef53d4a5680ad8cc15f2498ca7baeb39749e770132e5da8febbb35",
+      "pages": 2,
+      "blank_text_pages": 0,
+      "text_characters": 4242,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/104",
+      "failed_candidates": []
+    },
+    "105": {
+      "status": "requires_manual_review",
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/105",
+      "failed_candidates": [
+        {
+          "status": "requires_manual_review",
+          "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/f98100221cb33fa76e84162532b48d56.pdf",
+          "origin": "legislative_department_direct",
+          "sha256": "67766f9b560c2418b5d467e9fc10c64643fa0367808a11d7dbe4fa4b4c8c63ef",
+          "pages": 2,
+          "blank_text_pages": 2,
+          "text_characters": 0,
+          "error": "expected enacted-act identity not established in text layer"
+        },
+        {
+          "origin": "mirror_landing",
+          "url": "https://dearcolleague.in/constitution/amendments/105",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/105"
+        }
+      ]
+    },
+    "106": {
+      "status": "identity_candidate",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf",
+      "origin": "legislative_department_direct",
+      "sha256": "6cfed39cd43e1bf000ff19a9a614d6852df79c067c26ee8d679a765bfc148e35",
+      "pages": 3,
+      "blank_text_pages": 0,
+      "text_characters": 12842,
+      "landing_candidate": "https://dearcolleague.in/constitution/amendments/106",
+      "failed_candidates": []
+    }
+  }
+}

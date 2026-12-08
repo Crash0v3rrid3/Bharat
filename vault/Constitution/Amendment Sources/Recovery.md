@@ -1,0 +1,113 @@
+# Amendment PDF recovery
+
+Source identity candidates are not verified operative text.
+PDF hashes identify downloaded bytes. No full text is published by the workflow.
+
+Identity candidates: 88 / 106.
+
+- [[Constitution/Amendments/Amendment 001|Amendment 001]] — [PDF](https://www.legislative.gov.in/static/uploads/2025/07/f3789482ad0dfee795e54fb88c0401e6.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 002|Amendment 002]] — [PDF](https://www.legislative.gov.in/static/uploads/2025/07/38ef0247f825a631d62ae585a9bf529c.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 003|Amendment 003]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030293-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 004|Amendment 004]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/4) — review required
+- [[Constitution/Amendments/Amendment 005|Amendment 005]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030282-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 006|Amendment 006]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030213-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 007|Amendment 007]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030239-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 008|Amendment 008]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030219-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 009|Amendment 009]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030287-3.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 010|Amendment 010]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030245.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 011|Amendment 011]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 012|Amendment 012]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030274-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 013|Amendment 013]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030265.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 014|Amendment 014]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030241.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 015|Amendment 015]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/15) — review required
+- [[Constitution/Amendments/Amendment 016|Amendment 016]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030234-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 017|Amendment 017]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030298.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 018|Amendment 018]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 019|Amendment 019]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 020|Amendment 020]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/20230302100.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 021|Amendment 021]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030216-3.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 022|Amendment 022]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 023|Amendment 023]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030287-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 024|Amendment 024]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030215.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 025|Amendment 025]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 026|Amendment 026]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/26) — review required
+- [[Constitution/Amendments/Amendment 027|Amendment 027]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030285.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 028|Amendment 028]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030233.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 029|Amendment 029]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030227.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 030|Amendment 030]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 031|Amendment 031]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 032|Amendment 032]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030213.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 033|Amendment 033]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030224-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 034|Amendment 034]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030277.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 035|Amendment 035]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030275.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 036|Amendment 036]] — [PDF](https://www.legislative.gov.in/static/uploads/2025/07/2a875dab390ddae1419f7f050ccd6ed0.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 037|Amendment 037]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 038|Amendment 038]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030225.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 039|Amendment 039]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030253.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 040|Amendment 040]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030231-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 041|Amendment 041]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030240-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 042|Amendment 042]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030290.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 043|Amendment 043]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 044|Amendment 044]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 045|Amendment 045]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030234.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 046|Amendment 046]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030250-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 047|Amendment 047]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030271-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 048|Amendment 048]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030293.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 049|Amendment 049]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030262.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 050|Amendment 050]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030216-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 051|Amendment 051]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 052|Amendment 052]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030250.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 053|Amendment 053]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 054|Amendment 054]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030282.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 055|Amendment 055]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 056|Amendment 056]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 057|Amendment 057]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030210.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 058|Amendment 058]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030274.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 059|Amendment 059]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 060|Amendment 060]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030222-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 061|Amendment 061]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 062|Amendment 062]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030297-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 063|Amendment 063]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030260.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 064|Amendment 064]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030283.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 065|Amendment 065]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/65) — review required
+- [[Constitution/Amendments/Amendment 066|Amendment 066]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/66) — review required
+- [[Constitution/Amendments/Amendment 067|Amendment 067]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030254.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 068|Amendment 068]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 069|Amendment 069]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/69) — review required
+- [[Constitution/Amendments/Amendment 070|Amendment 070]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030256.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 071|Amendment 071]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 072|Amendment 072]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/72) — review required
+- [[Constitution/Amendments/Amendment 073|Amendment 073]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030272.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 074|Amendment 074]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030214.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 075|Amendment 075]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 076|Amendment 076]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030264-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 077|Amendment 077]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030267-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 078|Amendment 078]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030240.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 079|Amendment 079]] — [PDF](https://www.legislative.gov.in/static/uploads/2025/07/f44bc2266c00bac19672e503dcf056a2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 080|Amendment 080]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030297-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 081|Amendment 081]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-2.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 082|Amendment 082]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 083|Amendment 083]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030286.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 084|Amendment 084]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030231-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 085|Amendment 085]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030246-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 086|Amendment 086]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030232-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 087|Amendment 087]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030226-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 088|Amendment 088]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 089|Amendment 089]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-1.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 090|Amendment 090]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 091|Amendment 091]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/91) — review required
+- [[Constitution/Amendments/Amendment 092|Amendment 092]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/92) — review required
+- [[Constitution/Amendments/Amendment 093|Amendment 093]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/93) — review required
+- [[Constitution/Amendments/Amendment 094|Amendment 094]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/94) — review required
+- [[Constitution/Amendments/Amendment 095|Amendment 095]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 096|Amendment 096]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/96) — review required
+- [[Constitution/Amendments/Amendment 097|Amendment 097]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/97) — review required
+- [[Constitution/Amendments/Amendment 098|Amendment 098]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/98) — review required
+- [[Constitution/Amendments/Amendment 099|Amendment 099]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 100|Amendment 100]] — [PDF](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030235.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 101|Amendment 101]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/101) — review required
+- [[Constitution/Amendments/Amendment 102|Amendment 102]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/102) — review required
+- [[Constitution/Amendments/Amendment 103|Amendment 103]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/103) — review required
+- [[Constitution/Amendments/Amendment 104|Amendment 104]] — [PDF](https://www.legislative.gov.in/static/uploads/2025/07/e8e83c0faf01f4dc4fdad9ef4d37f556.pdf) — identity candidate
+- [[Constitution/Amendments/Amendment 105|Amendment 105]] — [landing-page candidate](https://dearcolleague.in/constitution/amendments/105) — review required
+- [[Constitution/Amendments/Amendment 106|Amendment 106]] — [PDF](https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf) — identity candidate
