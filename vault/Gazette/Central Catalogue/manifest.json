@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/courtreach/gazette-index/blob/becabd74c24185dd6e58a8239eea978f8bd64458/catalogue.jsonl",
+  "sha256": "2e424ace5a120f98809ff56a76481357ad48ddbd827f02f80af98747823c74d9",
+  "source_rows": 59851,
+  "distinct_valid_ids": 55474,
+  "invalid_ids": 4377,
+  "duplicate_ids": 0,
+  "months": 83,
+  "verification": "metadata_only"
+}
