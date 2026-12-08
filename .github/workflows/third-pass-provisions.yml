@@ -1,0 +1,39 @@
+name: Third-pass statutory heading recovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/third-pass-provisions.yml']
+permissions:
+  contents: write
+concurrency:
+  group: third-pass-provisions
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: github.repository == 'Crash0v3rrid3/india'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            data
+            vault/Statutes
+            vault/Additional Documents
+            vault/Provision Recovery
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/third_pass_provisions.py --self-test
+      - run: python scripts/third_pass_provisions.py
+      - name: Publish navigation candidates and quality review queue
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/third-pass-manifest.json data/third-pass-coverage.jsonl "vault/Provision Recovery"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish targeted provision navigation recovery and source-quality review"
+          git pull --rebase origin main
+          git push origin HEAD:main
