@@ -1,5 +1,29 @@
 # High Courts — constitutional citation index
 
-Source: overthelex/indian-court-decisions at revision 30e604222ae94c9881dd42626b2cd07294cf1e56 (CC BY 4.0). Aggregate counts, not case text or holdings.
+Source: overthelex/indian-court-decisions at revision 30e604222ae94c9881dd42626b2cd07294cf1e56 (CC BY 4.0). Aggregate counts, not case text or holdings. Court labels inferred from whitelisted metadata or explicit leading captions; caption matches require review.
 
-- [[Judgments/High Courts/unknown|Unknown]] (14,600,029 records)
+- [[Judgments/High Courts/allahabad|Allahabad]] (1,279,205 records)
+- [[Judgments/High Courts/andhra-pradesh|Andhra Pradesh]] (261,824 records)
+- [[Judgments/High Courts/bombay|Bombay]] (1,263,189 records)
+- [[Judgments/High Courts/calcutta|Calcutta]] (262,259 records)
+- [[Judgments/High Courts/chhattisgarh|Chhattisgarh]] (520,635 records)
+- [[Judgments/High Courts/delhi|Delhi]] (311,739 records)
+- [[Judgments/High Courts/gauhati|Gauhati]] (259,627 records)
+- [[Judgments/High Courts/gujarat|Gujarat]] (375,856 records)
+- [[Judgments/High Courts/himachal-pradesh|Himachal Pradesh]] (228,210 records)
+- [[Judgments/High Courts/jammu-and-kashmir|Jammu and Kashmir]] (69,253 records)
+- [[Judgments/High Courts/jharkhand|Jharkhand]] (392,124 records)
+- [[Judgments/High Courts/karnataka|Karnataka]] (896,706 records)
+- [[Judgments/High Courts/kerala|Kerala]] (1,031,406 records)
+- [[Judgments/High Courts/madhya-pradesh|Madhya Pradesh]] (528,650 records)
+- [[Judgments/High Courts/madras|Madras]] (1,547,108 records)
+- [[Judgments/High Courts/manipur|Manipur]] (11,776 records)
+- [[Judgments/High Courts/meghalaya|Meghalaya]] (9,147 records)
+- [[Judgments/High Courts/orissa|Orissa]] (525,170 records)
+- [[Judgments/High Courts/patna|Patna]] (1,537,592 records)
+- [[Judgments/High Courts/punjab-and-haryana|Punjab and Haryana]] (1,295,098 records)
+- [[Judgments/High Courts/rajasthan|Rajasthan]] (921,778 records)
+- [[Judgments/High Courts/sikkim|Sikkim]] (1,967 records)
+- [[Judgments/High Courts/telangana|Telangana]] (885,224 records)
+- [[Judgments/High Courts/tripura|Tripura]] (25,784 records)
+- [[Judgments/High Courts/uttarakhand|Uttarakhand]] (158,702 records)

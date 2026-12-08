@@ -7,7 +7,11 @@
   },
   "records_with_citations": 1807562,
   "citation_candidates": 2060652,
-  "court_labels": 1,
+  "court_labels": 25,
+  "unknown_records": 0,
+  "classification_methods": {
+    "documented_court_code": 14600029
+  },
   "revision": "30e604222ae94c9881dd42626b2cd07294cf1e56",
   "verification": "aggregate_textual_mentions"
 }
