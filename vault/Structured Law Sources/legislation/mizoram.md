@@ -1,0 +1,91 @@
+# mizoram — structured legislative source catalogue
+
+Source: [v2026.08.1 Parquet](https://oss-data-in.vaquill.ai/v2026.08.1/in_mizoram_legislation.parquet) · [Publisher](https://github.com/Vaquill-AI/open-india-law)
+
+Counts and title matches are source metadata, not verified laws or legal status.
+
+| Instrument | Year | Source rows | Source | Existing note candidate |
+|---|---|---:|---|---|
+| The Mizoram Act, 1995. Essential Services Maintenance (Amendment) | 1995 | 8 | [Source](<https://www.indiacode.nic.in/handle/123456789/11807?view_type=browse>) | — |
+| The Mizoram (Village Council) (Amendment) Act, 1996 | 1996 | 5 | [Source](<https://www.indiacode.nic.in/handle/123456789/11809?view_type=browse>) | — |
+| The Taxation Laws (Mizoram Amendment) Act, 1995. | 1995 | 1 | [Source](<https://www.indiacode.nic.in/handle/123456789/11810?view_type=browse>) | — |
+| The Mizoram (Market), Regulation (Amendment) Act. 1996. | 1996 | 1 | [Source](<https://www.indiacode.nic.in/handle/123456789/11811?view_type=browse>) | — |
+| The MIZORAM PROFESSIONS TRADES, CALLINGS AND EMPLOYMENTS TAXATION ACT, 1995 | 1995 | 49 | [Source](<https://www.indiacode.nic.in/handle/123456789/11813?view_type=browse>) | [[Statutes/mizoram/1995-mizoram-the-mizoram-professions-trades-callings-and-employments-taxati-5d9269658d-2feb690b9f75|Compare]] |
+| The Mizoram Salaries and Allowances of the Ministers (Amendment) Act, 1993 | 1993 | 1 | [Source](<https://www.indiacode.nic.in/handle/123456789/11818?view_type=browse>) | — |
+| The Indian Stamp (Mizoram Amendment) Amending Act, 2007 | 2007 | 3 | [Source](<https://www.indiacode.nic.in/handle/123456789/13815?view_type=browse>) | — |
+| The Mizoram Public Libraries Act, 1993 | 1993 | 16 | [Source](<https://www.indiacode.nic.in/handle/123456789/13817?view_type=browse>) | [[Statutes/mizoram/1993-mizoram-the-mizoram-public-libraries-act-b31634aca6-0b7b8b8e8b5e|Compare]] |
+| The Mizoram Revenue Assessment (Amendment) Act, 1992. | 1992 | 9 | [Source](<https://www.indiacode.nic.in/handle/123456789/13818?view_type=browse>) | — |
+| The Mizoram Sales Tax (Amendment) Act, 1997 | 1997 | 11 | [Source](<https://www.indiacode.nic.in/handle/123456789/13824?view_type=browse>) | — |
+| The Mizoram Survey & Record Operations Act, 1994 | 1994 | 47 | [Source](<https://www.indiacode.nic.in/handle/123456789/13825?view_type=browse>) | [[Statutes/mizoram/1994-mizoram-the-mizoram-survey-record-operations-act-f0435adeff-17e265ecd0da|Compare]] |
+| The Lushai Hills District (Village Councils) (Amendment) Act, 1999 | 1999 | 12 | [Source](<https://www.indiacode.nic.in/handle/123456789/13826?view_type=browse>) | — |
+| The Mizoram (Village Councils ) (Amendment) Act, 1991. | 1991 | 5 | [Source](<https://www.indiacode.nic.in/handle/123456789/13827?view_type=browse>) | — |
+| The Mizoram Water Tariff Act, 1991. | 1991 | 25 | [Source](<https://www.indiacode.nic.in/handle/123456789/13828?view_type=browse>) | [[Statutes/mizoram/1991-mizoram-the-mizoram-water-tariff-act-2497d5d26f-53a420ed9171|Compare]] |
+| The MIZORAM AMUSEMENT AND BETTING TAX (FIRST AMENDMENT) ACT, 1988 | 1988 | 3 | [Source](<https://www.indiacode.nic.in/handle/123456789/13829?view_type=browse>) | — |
+| The Mizoram Animal (Control and Taxation) (Amendment) Act, 1991 | 1991 | 5 | [Source](<https://www.indiacode.nic.in/handle/123456789/13830?view_type=browse>) | — |
+| The Mizoram Fruit Nurseries Registration Act 1992 | 1992 | 41 | [Source](<https://www.indiacode.nic.in/handle/123456789/13831?view_type=browse>) | [[Statutes/mizoram/1992-mizoram-the-mizoram-fruit-nurseries-registration-act-75575c00c2-d5a09ac0195a|Compare]] |
+| The Mizoram Liquor Total Prohibition (Amendment) Act, 1999. | 1999 | 5 | [Source](<https://www.indiacode.nic.in/handle/123456789/13832?view_type=browse>) | — |
+| The Mizoram Passenger and Goods Taxation Act, 1988 | 1988 | 49 | [Source](<https://www.indiacode.nic.in/handle/123456789/13833?view_type=browse>) | [[Statutes/mizoram/1988-mizoram-the-mizoram-passenger-and-goods-taxation-act-d685d15ec8-0f9145bd625d|Compare]] |
+| The Mizoram (Prevention of Government Land Encroachment) Act, 2001. (Act No. 7 of 2001) | 2001 | 21 | [Source](<https://www.indiacode.nic.in/handle/123456789/13835?view_type=browse>) | [[Statutes/mizoram/2001-mizoram-the-mizoram-prevention-of-government-land-encroachment-act-d09c7d634e-698bc3d47e4a|Compare]] |
+| The MIZORAM AGRICULTURAL LAND LEASING ACT, 2021 | 2021 | 33 | [Source](<https://www.indiacode.nic.in/handle/123456789/17165?view_type=browse>) | [[Statutes/mizoram/2021-mizoram-the-mizoram-agricultural-land-leasing-act-6d78f9c287-c9fcbeb76878|Compare]] |
+| The Mizoram Goods &amp | Unknown | 11 | [Source](<https://www.indiacode.nic.in/handle/123456789/17166?view_type=browse>) | — |
+| The MIZORAM EASE OF DOING BUSINESS ACT, 2022 | 2022 | 20 | [Source](<https://www.indiacode.nic.in/handle/123456789/19353?view_type=browse>) | [[Statutes/mizoram/2022-mizoram-the-mizoram-ease-of-doing-business-act-2b047ca8d9-694981e6f823|Compare]] |
+| The MIZORAM ROAD FUND (AMENDMENT) BILL, 2022 | 2022 | 4 | [Source](<https://www.indiacode.nic.in/handle/123456789/19354?view_type=browse>) | — |
+| The MIZO LANGUAGE DEVELOPMENT BOARD ACT 2022 | 2022 | 20 | [Source](<https://www.indiacode.nic.in/handle/123456789/19599?view_type=browse>) | — |
+| The Indian Stamp ( Mizoram Amendment) Act, 2023 | 2023 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/19600?view_type=browse>) | — |
+| The Mizoram Ground Water (Control and Regulation) Ordinance, 2023 | 2023 | 58 | [Source](<https://www.indiacode.nic.in/handle/123456789/19601?view_type=browse>) | [[Statutes/mizoram/2023-mizoram-the-mizoram-ground-water-control-and-regulation-ordinance-056d39ebff-bc0d36fea600|Compare]] |
+| The Mizoram Land Revenue Act, 2013 | 2013 | 8 | [Source](<https://www.indiacode.nic.in/handle/123456789/19602?view_type=browse>) | — |
+| The MIZORAM (RESTRICTION ON USE OF TRANSFERRED LANDS) (AMENDMENT) ACT, 2023 | 2023 | 1 | [Source](<https://www.indiacode.nic.in/handle/123456789/19603?view_type=browse>) | — |
+| The SINLUNG HILLS COUNCIL (AMENDMENT) ACT, 2023 | 2023 | 5 | [Source](<https://www.indiacode.nic.in/handle/123456789/19604?view_type=browse>) | — |
+| The Mizoram Medical Council Act, 2010 Act No. 4 of 2010 | 2010 | 21 | [Source](<https://www.indiacode.nic.in/handle/123456789/3189?view_type=browse>) | [[Statutes/mizoram/2010-mizoram-the-mizoram-medical-council-act-06cea13fdf-d77ea80d3f54|Compare]] |
+| The Mizoram Public Demands Recovery (Amendment) Act, 2010 (Act No. 15 of 2010) | 2010 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/3193?view_type=browse>) | — |
+| The CONTINGENCY FUND OF THE STATE OF MIZORAM RULES, 2009 | 2009 | 10 | [Source](<https://www.indiacode.nic.in/handle/123456789/3198?view_type=browse>) | [[Statutes/mizoram/2009-mizoram-the-contingency-fund-of-the-state-of-mizoram-rules-3f96e15b53-b08aa9d7c30c|Compare]] |
+| The MIZORAM DRUG (CONTROLLED SUBSTANCES) ACT, 2016 AN ACT | 2016 | 49 | [Source](<https://www.indiacode.nic.in/handle/123456789/5791?view_type=browse>) | [[Statutes/mizoram/2016-mizoram-the-mizoram-drug-controlled-substances-act-a7bc319a89-99e3e48d67d4|Compare]] |
+| The Mizoram Fisheries (Amendment) Act, 2016 | 2016 | 12 | [Source](<https://www.indiacode.nic.in/handle/123456789/5792?view_type=browse>) | — |
+| The Mizoram Goods and Services Tax Act, 2017 | 2017 | 370 | [Source](<https://www.indiacode.nic.in/handle/123456789/5793?view_type=browse>) | [[Statutes/mizoram/2017-mizoram-the-mizoram-goods-and-services-tax-act-cb6d3e5135-4c560c132c8c|Compare]] |
+| The MIZORAM (LAND ACQUISITION, REHABILITATION AND RESETTLEMENT) ACT, 2016. | 2016 | 146 | [Source](<https://www.indiacode.nic.in/handle/123456789/5794?view_type=browse>) | [[Statutes/mizoram/2016-mizoram-the-mizoram-land-acquisition-rehabilitation-and-resettlement-a-4849c4efa4-724d71ef3a9c|Compare]] |
+| The MIZORAM (LAND ACQUISITION, REHABILITATION AND RESETTLEMENT) (AMENDMENT) ACT, 2017 | 2017 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/5795?view_type=browse>) | — |
+| The MIZORAM VALUE ADDED TAX (AMENDMENT) ACT, 2017 | 2017 | 13 | [Source](<https://www.indiacode.nic.in/handle/123456789/5797?view_type=browse>) | — |
+| The INDIAN STAMP (MIZORAM AMENDMENT) ACT, 2016 | 2016 | 6 | [Source](<https://www.indiacode.nic.in/handle/123456789/5827?view_type=browse>) | — |
+| The MIZORAM LOKAYUKTA (AMENDMENT) ACT, 2016 | 2016 | 10 | [Source](<https://www.indiacode.nic.in/handle/123456789/5830?view_type=browse>) | — |
+| The Mizoram Board of School Education (Amendment) Act, 2014 | 2014 | 9 | [Source](<https://www.indiacode.nic.in/handle/123456789/8965?view_type=browse>) | — |
+| The MIZORAM CEILING ON GOVERNMENT GUARANTEES ACT, 2011 | 2011 | 4 | [Source](<https://www.indiacode.nic.in/handle/123456789/8966?view_type=browse>) | [[Statutes/mizoram/2011-mizoram-the-mizoram-ceiling-on-government-guarantees-act-8144819f34-92ec3eca047f|Compare]] |
+| The Mizoram Clinical & Health Establishment (Regulation)(Repeal) Act, 2015 | 2015 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/8967?view_type=browse>) | [[Statutes/mizoram/2015-mizoram-the-mizoram-clinical-health-establishment-regulation-repeal-ac-62a45d0b12-7dc972d6a874|Compare]] |
+| The Mizoram Compulsory Registration of Marriages (Amendment) Act, 2011 | 2011 | 3 | [Source](<https://www.indiacode.nic.in/handle/123456789/8968?view_type=browse>) | — |
+| The Mizoram Entertainment Tax Act, 2013 | 2013 | 36 | [Source](<https://www.indiacode.nic.in/handle/123456789/8969?view_type=browse>) | [[Statutes/mizoram/2013-mizoram-the-mizoram-entertainment-tax-act-61b0c39a00-225a86a619c5|Compare]] |
+| The Mizoram Entry Tax Act, 2015 | 2015 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/8970?view_type=browse>) | [[Statutes/mizoram/2015-mizoram-the-mizoram-entry-tax-act-dada3984e3-510f04c26167|Compare]] |
+| The MIZORAM (ESTABLISHMENT OF INDEPENDENT LOCAL BODY) OMBUDSMAN ACT, 2011 | 2011 | 18 | [Source](<https://www.indiacode.nic.in/handle/123456789/8971?view_type=browse>) | [[Statutes/mizoram/2011-mizoram-the-mizoram-establishment-of-independent-local-body-ombudsman-79374b9c07-c05ed96bb07d|Compare]] |
+| The Mizoram (Establishment of Independent Local Body) Ombudsman (Amendment) Act, 2012 | 2012 | 3 | [Source](<https://www.indiacode.nic.in/handle/123456789/8972?view_type=browse>) | — |
+| The Mizoram Fire Service Act, 2013 | 2013 | 35 | [Source](<https://www.indiacode.nic.in/handle/123456789/8973?view_type=browse>) | [[Statutes/mizoram/2013-mizoram-the-mizoram-fire-service-act-30e3e35ec3-1f18660cf2ff|Compare]] |
+| The Mizoram Fiscal Responsibility and Budget Management (Amendment) Act, 2011 | 2011 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/8974?view_type=browse>) | — |
+| The Land Acquisition (Mizoram Amendment) Act, 2011 | 2011 | 3 | [Source](<https://www.indiacode.nic.in/handle/123456789/8975?view_type=browse>) | — |
+| The Mizoram Fiscal Responsibility and Budget Management (Third Amendment) Act, 2011 | 2011 | 1 | [Source](<https://www.indiacode.nic.in/handle/123456789/8976?view_type=browse>) | — |
+| The Mizoram (Land Revenue) Act, 2013 (Act No. 5 of 2013) | 2013 | 144 | [Source](<https://www.indiacode.nic.in/handle/123456789/8977?view_type=browse>) | [[Statutes/mizoram/2013-mizoram-the-mizoram-land-revenue-act-d6fb7679c6-6d8d6126e27b|Compare]] |
+| The Mizoram (Land Survey and Settlement Operation)(Amendment) Act, 2014 | 2014 | 4 | [Source](<https://www.indiacode.nic.in/handle/123456789/8978?view_type=browse>) | — |
+| The Mizoram Liquor (Prohibition and Control) Act, 2014 | 2014 | 69 | [Source](<https://www.indiacode.nic.in/handle/123456789/8979?view_type=browse>) | [[Statutes/mizoram/2014-mizoram-the-mizoram-liquor-prohibition-and-control-act-b9c075ee58-bd81d0e399fb|Compare]] |
+| The Mizoram Liquor Total Prohibition (Amendment) Act, 2013 | 2013 | 1 | [Source](<https://www.indiacode.nic.in/handle/123456789/8980?view_type=browse>) | — |
+| The Mizoram Local Funds (Accounts and Audit) (First Amendment) Act, 2012 | 2012 | 9 | [Source](<https://www.indiacode.nic.in/handle/123456789/8981?view_type=browse>) | — |
+| The MIZORAM LOKAYUKTA ACT, 2014 | 2014 | 116 | [Source](<https://www.indiacode.nic.in/handle/123456789/8982?view_type=browse>) | [[Statutes/mizoram/2014-mizoram-the-mizoram-lokayukta-act-92c5c281bb-e2e924a53a00|Compare]] |
+| The Mizoram Lok Ayukta Bill, 2014 | 2014 | 68 | [Source](<https://www.indiacode.nic.in/handle/123456789/8983?view_type=browse>) | — |
+| The Mizoram Motor Vehicles Taxation (Amendment) Act, 2014 | 2014 | 1 | [Source](<https://www.indiacode.nic.in/handle/123456789/8985?view_type=browse>) | — |
+| The Lushai Hills District (Village Councils) (Amendment) Act, 2011 | 2011 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/8986?view_type=browse>) | — |
+| The Mizoram Motor Vehicles Taxation (Amendment) Act, 2015 | 2015 | 6 | [Source](<https://www.indiacode.nic.in/handle/123456789/8987?view_type=browse>) | — |
+| The MIZORAM MOTOR VEHICLE TAXATION (AMENDMENT) ACT, 2011 | 2011 | 6 | [Source](<https://www.indiacode.nic.in/handle/123456789/8988?view_type=browse>) | — |
+| The Mizoram Municipalities (Amendment) Act, 2011 | 2011 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/8989?view_type=browse>) | — |
+| The Mizoram Municipalities (Fourth Amendment) Act, 2015 | 2015 | 4 | [Source](<https://www.indiacode.nic.in/handle/123456789/8990?view_type=browse>) | — |
+| The Mizoram Municipalities(Third Amendment) Act, 201 | Unknown | 42 | [Source](<https://www.indiacode.nic.in/handle/123456789/8991?view_type=browse>) | — |
+| The Mizoram Municipality Authorities (Prohibition of Defection) Act, 2011 | 2011 | 3 | [Source](<https://www.indiacode.nic.in/handle/123456789/8992?view_type=browse>) | [[Statutes/mizoram/2011-mizoram-the-mizoram-municipality-authorities-prohibition-of-defection-4a4254ad4b-4dcecd38826f|Compare]] |
+| The Mizoram Police Act, 2011 | 2011 | 127 | [Source](<https://www.indiacode.nic.in/handle/123456789/8995?view_type=browse>) | — |
+| The Mizoram (Prevention of Government Land Encroachment) (Amendment) Act, 2012 | 2012 | 8 | [Source](<https://www.indiacode.nic.in/handle/123456789/8996?view_type=browse>) | — |
+| The Lushai Hills District (Village Councils)(Amendment) Act, 2014 | 2014 | 12 | [Source](<https://www.indiacode.nic.in/handle/123456789/8997?view_type=browse>) | — |
+| The Mizoram Private Placement Agencies (Regulation) Act, 201 | Unknown | 11 | [Source](<https://www.indiacode.nic.in/handle/123456789/8998?view_type=browse>) | — |
+| The Mizoram Public Records Act, 2011 | 2011 | 11 | [Source](<https://www.indiacode.nic.in/handle/123456789/9000?view_type=browse>) | [[Statutes/mizoram/2011-mizoram-the-mizoram-public-records-act-694da68a10-d44a63a27764|Compare]] |
+| The Mizoram Salaries, Allowances of the Minister (Fifth Amendment) Act, 2011 | 2011 | 3 | [Source](<https://www.indiacode.nic.in/handle/123456789/9003?view_type=browse>) | — |
+| The Mizoram Societies Registration (Amendment) Act, 2012 | 2012 | 15 | [Source](<https://www.indiacode.nic.in/handle/123456789/9006?view_type=browse>) | — |
+| The Mizo Marriage, Divorce and Inheritance of Property Act, 2014 | 2014 | 53 | [Source](<https://www.indiacode.nic.in/handle/123456789/9008?view_type=browse>) | — |
+| The Mizoram Value Added Tax (Amendment) Act, 2012 | 2012 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/9009?view_type=browse>) | — |
+| The Mizoram Animal (Control & Taxation) Act, 2014 | 2014 | 18 | [Source](<https://www.indiacode.nic.in/handle/123456789/9010?view_type=browse>) | — |
+| The Mizoram Animal Slaughter Act, 2013 | 2013 | 15 | [Source](<https://www.indiacode.nic.in/handle/123456789/9011?view_type=browse>) | [[Statutes/mizoram/2013-mizoram-the-mizoram-animal-slaughter-act-ffb30fe24b-011db1517919|Compare]] |
+| The Mizoram Board of School Education (Amendment) Act, 2011 | 2011 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/9012?view_type=browse>) | — |
+| The Mizoram Board of School Education (Amendment) Act, 2012 | 2012 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/9013?view_type=browse>) | — |
+| The Mizoram Fiscal Responsibility and Budget Management (Amendment) Act, 2009 | 2009 | 2 | [Source](<https://www.indiacode.nic.in/handle/123456789/9132?view_type=browse>) | — |
+| The Mizoram Municipalities (Amendment) Act, 2009 | 2009 | 19 | [Source](<https://www.indiacode.nic.in/handle/123456789/9133?view_type=browse>) | — |
