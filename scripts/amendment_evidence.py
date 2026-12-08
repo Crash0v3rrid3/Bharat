@@ -25,7 +25,7 @@ OUT=ROOT/"Constitution/Instrument Evidence"
 DATA=Path("data/amendment-evidence")
 ROUTE=ROOT/"Constitution/Amendment Sources/source-route-manifest.json"
 HOSTS=PDF_HOSTS|{"bombayhighcourt.gov.in","www.bombayhighcourt.gov.in","prsindia.org","www.prsindia.org","eparlib.sansad.in","legalaidclinic.puchd.ac.in","dtf.in","www.ppsingh.org","dearcolleague.in","www.dearcolleague.in"}
-ALTERNATE={66:["https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf"],72:["https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191777381238.pdf"],91:["https://dearcolleague.in/constitution/amendments/91.pdf"],92:["https://dearcolleague.in/constitution/amendments/92.pdf"]}
+ALTERNATE={66:["https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf"],72:["https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191777381238.pdf"],91:["https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191547304399.pdf","https://dearcolleague.in/constitution/amendments/91.pdf"],92:["https://www.legislative.gov.in/static/uploads/2025/07/2e3c0925d75850f85cafbf34aa72eb31.pdf","https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191652938261.pdf","https://dearcolleague.in/constitution/amendments/92.pdf"]}
 COMP="https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf"
 EDITION_URLS=[
     "https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf",
