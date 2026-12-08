@@ -138,7 +138,19 @@ def individual(n,route,entry,local,ocr):
             pages=extract(raw,False)
             if not identity(n,[p for p,_ in pages]) and ocr and len(pages)<=80:
                 pages=extract(raw,True,True)
-            if not identity(n,[p for p,_ in pages]):
+            check=identity(n,[p for p,_ in pages])
+            if not check and ocr:
+                # Retry only the first-page Act heading / enacting clause at
+                # higher resolution; the full pages retain their own hashes.
+                with pymupdf.open(stream=raw,filetype="pdf") as doc:
+                    p=doc[0];r=p.rect
+                    clip=pymupdf.Rect(r.x0+r.width*.1,r.y0+r.height*.43,r.x1-r.width*.1,r.y0+r.height*.85)
+                    pix=p.get_pixmap(matrix=pymupdf.Matrix(3,3),clip=clip,colorspace=pymupdf.csGRAY,alpha=False)
+                    with tempfile.TemporaryDirectory() as td:
+                        image=Path(td)/"heading.png";pix.save(image)
+                        proc=subprocess.run(["tesseract",str(image),"stdout","-l","eng","--psm","6"],capture_output=True,text=True,timeout=120,env=dict(os.environ,OMP_THREAD_LIMIT="1"))
+                        check=not proc.returncode and identity(n,[proc.stdout])
+            if not check:
                 raise ValueError("identity not established from extracted enactment text")
             if any(len(re.findall(r"[A-Za-z]",p))<35 for p,_ in pages) and ocr and len(pages)<=80:
                 pages=extract(raw,True)
