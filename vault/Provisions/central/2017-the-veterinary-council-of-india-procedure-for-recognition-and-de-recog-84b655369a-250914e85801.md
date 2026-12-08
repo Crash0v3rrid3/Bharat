@@ -1,0 +1,319 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2017-the-veterinary-council-of-india-procedure-for-recognition-and-de-recog:250914e85801"
+source_text_sha256: "250914e858016a36e933fc113ea53eb8eb5896fed7a75a9f3a3489ebe488b709"
+---
+
+# The Veterinary Council of India (Procedure for recognition and de-recognition of Veterinary Colleges and Veterinary Qualifications) Rules, 2017
+
+Original: [[Statutes/central/2017-the-veterinary-council-of-india-procedure-for-recognition-and-de-recog-84b655369a-250914e85801]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 2
+
+2. Definitions- (1) In these regulations, unless the context otherwise requires, –
+(a) ‗Act‘ means the Indian Veterinary Council Act, 1984 (52 of 1984);
+(b) ‗Advisory Committee‘ means the committee constituted by the Central Government under rule 16 of these rules;
+(c) ―Council‖ means the Veterinary Council of India established under section 3 of the Act;
+(d) ―Form‖ means a form annexed to these rules;
+(e) ‗‗First Schedule‘‘ means the First Schedule to the Act;
+(f) ―MSVE Regulations‖ means the Veterinary Council of India Minimum Standards of Veterinary Education - (Bachelor of Veterinary Science and Animal Husbandry – Degree Course) Regulations, 2016;
+(g) ―President‖ means the President of the Council;
+(h) ―Provisionally recognised veterinary college‖ means a veterinary college which is not included in the First Schedule and where admissions of students are allowed by the Central Government by grant and renewal of letter of permission under these rules.
+(i) ―Recognised veterinary college‖ means a Veterinary College recognised by the Central Government by including it in the First Schedule in the manner specified in the Act and these rules;
+(j) ―Recognised veterinary qualification‖ means recognised veterinary qualification as defined in clause (e) of section 2 of the Act;
+(k) ―Schedule‖ means a schedule annexed to these rules;
+(l) ―University‖ means a university established or incorporated by or under a Central Act, a Provincial Act or a State Act granting veterinary qualification through its constituent or affiliated veterinary college;
+(m) ―Veterinary College‖ means a college or institution, being either a constituent college of a University or affiliated to a University, and engaged in teaching of Bachelor of Veterinary Science and Animal Husbandry degree course or any other veterinary qualification;
+(n) ―Veterinary Institution‘‘ means the institutions as defined in clause (j) of section 2 of the Act;
+(o) ―Veterinary qualification‘‘ means and includes the following degrees and diplomas namely: -
+(i) Bachelor of Veterinary Sciences and Animal Husbandry (B.V.Sc and A.H.);
+(ii) Bachelor of Science (Vety.) (B.Sc. (Vet.));
+(iii) Bachelor of Veterinary Animal Science (B.V.A.Sc.);
+(iv) Bachelor of Veterinary Sciences (B.V.Sc);
+(v) Graduate in Veterinary Sciences and Animal Husbandry (G.V.Sc. and A.H.);
+(vi) Graduate of Bengal Veterinary College (G.B.V.C.);
+(vii) Graduate of Bihar Veterinary College (G.B.V.C.);
+(viii) Graduate of Bombay Veterinary College (G.B.V.G.);
+(ix) Graduate of Madras Veterinary College (G.M.V.G.);
+(x) Graduate in Veterinary Sciences (G.V.Sc);
+(xi) Any other degree or diploma or any other veterinary qualification included in the First Schedule.
+(2) Words and expressions used in these rules and not defined but defined in the Act shall have the same meaning as assigned to them in the Act.
+PART II
+ELIGIBILITY CRITERIA FOR RECOGNITION OF VETERINARY COLLEGES
+
+## Provision 3
+
+3. Recognition of veterinary colleges– No person shall establish a Veterinary College and no Veterinary College shall admit students or increase the intake of students beyond the permitted number, except after obtaining prior permission from the Central Government in accordance with these rules.
+
+## Provision 4
+
+4. Eligibility Criteria for recognition of veterinary colleges: – The following organisations shall be eligible to apply in Form–I for recognition of a veterinary college or veterinary qualification, namely:-
+(i) a State Government or Union territory;
+(ii) a University;
+(iii) an autonomous body promoted by the Central and State Government by or under a statute for the purpose of veterinary education;
+(iv) a society registered under the Societies Registration Act, 1860 (21 of 1860) or corresponding Acts in States, if any;
+(v) a public religious or charitable trust created and registered under the Public Trusts Act, or any like Act, in force in the State where such trust is domiciled or a waqf registered under the Waqf Act, 1995 (43 of 1995);
+5. Qualifying criteria.- The organizations eligible under rule 4 shall qualify to apply for recognition of Veterinary College or a Veterinary qualification, if the following conditions are fulfilled, namely:-
+(a) the applicant shall be in control and management of the Veterinary College through which it intends for veterinary qualification or impart veterinary education and training to students leading to the grant of a Veterinary qualification;
+Explanation:- For the purpose of these rules, a person shall be deemed to be in control and management of a Veterinary College when it has the right to appoint or remove the governing body or head of the Veterinary College and is in control of finances or funding of the Veterinary College.
+(b) in case the applicant falls in any of the categories other than the categories under clauses (i), (ii) and (iii) of rule 4, it should have imparting of veterinary education and training as one of its main objectives;
+(c) the applicant has requisite financial capabilities, as demonstrated by its annual returns and accounts for the last three years, to establish and maintain a Veterinary College and its ancillary facilities, including a teaching veterinary hospital or a Veterinary Clinical Complex and an Instructional Livestock Farm Complex as per the minimum standard of veterinary education regulations;
+(d) suitable land of the size, as specified under the minimum standard of veterinary education regulations, to house all structures and encamp all the facilities, as specified under the minimum standard of veterinary education regulations,, is owned and possessed by the applicant or is possessed by the applicant under a lease of thirty years or more from the concerned Government or Government agency and that the said piece of land or the lease, as the case may be, stands duly registered in the name of the applicant.
+Provided also that, the Instructional Livestock Farm Complex shall be within a radius of twenty Kilometers of the campus of the Veterinary College.
+Provided that all infrastructural facilities specified herein and in the minimum standard of veterinary education regulations, except for the Instructional Livestock Farm Complex, shall be on a single contiguous plot of land.
+Provided further that, all such permissions as may be necessary for construction, establishment, maintenance and operation of the Veterinary College, including a veterinary hospital or veterinary clinical complex and instructional livestock farm complex, has been taken from the competent government agency;
+(e) the building plan of the Veterinary College shall be prepared by an architect registered with the Council of Architecture constituted under the Architects Act, 1972(20 of 1972), and duly approved by the competent authority as designated by concerned State Government or Union territory;
+(f) the applicant owns and manages a veterinary clinical complex or a veterinary hospital or has an arrangement with a State veterinary hospital, and an Instructional Livestock Farm Complex, as laid down in the minimum standard of veterinary education regulations, equipped with all infrastructural facilities as specified therein and the veterinary hospital or Veterinary Clinical Complex, if owned by the applicant, shall be within the campus of the Veterinary College and under full financial and technical control of the applicant;
+(g) the applicant has recruited teaching and non-teaching staff required for the first academic year, as specified in MSVE regulations, and prepared a ‗manpower programme‘ for implementation in the Veterinary College upon receipt of the letter of permission from the Central Government and Such manpower programme shall be in connonance with the requirements specified in MSVE regulations and shall provide for department-wise and year wise planning in respect of;
+(i) teaching staff (regular),
+(ii) technical staff (regular),
+(iii) administrative staff (regular),
+(iv) ancillary staff,
+(v) salary structure,
+(vi) recruitment procedure, and
+(vii) recruitment calendar
+Provided that in addition to recruiting the teaching and non-teaching staff for the first academic year, the applicant, other than an applicant falling within the provisions of sub-clauses (i) and (ii) of rule 4, shall also be required to submit as part of its application in Form-I, the documentary proof of having created a fixed deposit for a minimum duration of two years with a Scheduled bank for an amount equivalent to the estimated cost of salaries and other benefits payable to the teaching staff for the second academic year.
+(h) the applicant shall have already constructed and set up, at least for the first and second academic years, the required infrastructural facilities as stipulated in Schedule II hereto and in accordance with the standards specified in the minimum standard of veterinary education regulations;
+(i) the applicant has prepared time bound programmes to provide for additional manpower for the second, third and fourth academic years, and additional infrastructural facilities, including in relation to veterinary clinical complex and Instructional Livestock Farm Complex, for the third and fourth academic years, in accordance with the standards specified in the minimum standard of veterinary education regulations, so as to collectively provide and complete all the necessary facilities within a period of one year from the date of grant of the letter of permission by the Central Government to commence the admissions to the Veterinary College;
+(j) the Veterinary College shall not have the words such as, ‗Government‘ or ‗Indian‘ or ‗National‘ or ‗All India‘ or any other names prohibited under the Emblems and Names (Prevention of Improper Use), 1950 as part of its name in any form so as to give an impression that the said Veterinary College belongs to or is managed by the Government or has Government patronage and these restrictions shall not be applicable for those Veterinary Colleges which are established by or under and with the name approved by the State or Central Government.
+PART III
+APPLICATION FOR RECOGNITION OF A VETERINARY COLLEGE OR VETERINARY QUALIFICATION
+6. Application for recognition of a Veterinary College or veterinary qualification.-
+(1) The application for recognition of a Veterinary College or veterinary qualification shall be submitted in Form–I by any of the organisations eligible under rule 4, who duly qualify under rule 5 to make such an application, along with the documents as may be specified by these rules, to the Secretary, Department of Animal Husbandry, Dairying and Fisheries, Ministry of Agriculture and Farmers Welfare, Krishi Bhawan, New Delhi – 110011.
+(2) The application under sub-rule (1) of rule 6 shall be accompanied by the documents as specified in Form-I and a detailed project report along with proposed fund flow statement for next five years duly certified by a registered Cost Accountant or Charted Accountant and the detailed project report shall include the building programme, educational programme, functional programme, equipment programme and manpower programme.
+7. Procedure for evaluation of the application for recognition.- (1) On receipt of an application in the specified Form along with the prescribed fee, the Central Government shall refer such application to the Council for evaluation and recommendations and all applications under these rules shall be processed according to the time-schedule specified in Schedule I.
+(2) The Council shall scrutinise the applications and any application that is found incomplete in any respect or where the applicant does not meet the eligibility or qualification criteria, shall be returned by the Council to the applicant, with a copy marked to the Central Government, pointing out the deficiencies observed in the application during the scrutiny and giving an opportunity to the applicant to rectify the said deficiencies within the time specified in Schedule I.
+(3) The applications which are found complete and where the applicant fulfills the criteria under rule 4 and 5, shall be placed before the Executive Committee of the Council constituted under section 12 of the Act, which shall examine the said applications on the basis of the requirements stipulated in these rules and the requirements under the minimum standard of veterinary education regulations.
+(4) Upon examination of the application, if the Executive Committee decides that it is a fit case for conducting physical inspection of the Veterinary College, it shall depute such number of inspectors as if deemed necessary for inspection of the Veterinary College in accordance with the provision of section 19 of the Act, the minimum standard of veterinary education regulations and the Veterinary Council of India (Inspectors and Visitors) Regulations, 1991.
+(5) Where the Council forms an opinion that the application shall be rejected without conducting a physical inspection, it shall reject the application giving sufficient reasons and intimate the applicant of such rejection with a copy to the Central Government.
+(6) After the inspection is completed, the inspectors shall prepare a report on the adequacy of the standards of veterinary education including infrastructure, staff, equipment, accommodation, training and other facilities available at the Veterinary College and shall submit the same to the Executive Committee of the Council.
+(7) The Executive Committee, after considering the report mentioned in sub-rule (6), shall send a copy of the said report, with such remarks as may be necessary, to the applicant seeking comments on the contents of the said report and a copy of the inspection report shall also be forwarded by the Council to the concerned University.
+(8) After receipt of the comments from the Veterinary College, the Council shall forward the inspectors‘ report mentioned in sub-rule (6), along with the Executive Committee‘s remarks and the comments received from the applicant to the Central Government with a recommendation whether to issue a Letter of Intent to the applicant or not.
+(9) Where the Council recommends issuance of the Letter of Intent to the Central Government, it shall along with its recommendation also specify such additional requirements that need to be fulfilled by the applicant or such deficiencies that need to be cured, before a Letter of Permission can be granted in favour of the applicant by the Central Government.
+(10) Where the Council recommends to the Central Government against the issue of Letter of Intent to the applicant, it shall submit its reasons for such recommendation in writing and the Central Government may, decide to issue a Letter of Intent to the applicant despite the recommendation to the contrary received from the Council.
+(11) The Letter of Intent issued by the Central Government shall, inter alia, contain details of such additional requirements or deficiencies as communicated to it by the Council in addition to any other conditions or modifications, including the submission of bank guarantee by applicants not falling under clauses (i) and
+(ii) of rule 4, as required under these rules, as the Central Government may deem fit to impose for grant of the Letter of Permission:
+Provided that the applicants falling under clauses (i) and (ii) of rule 4 shall be exempted from submission of such bank guarantee subject to that they submit an undertaking from the concerned University and the Chief Secretary of the concerned State or the equivalent official of the concerned Union territory, as the case may be, to ensure compliance of minimum standard of veterinary education regulations in the Veterinary College at all times and a copy of the Letter of Intent shall also be forwarded by the Central Government to the Council and the concerned University.
+(12) The applicant shall be required to convey its acceptance of the Letter of Intent, in writing, to the Central Government accompanied with documentary evidence of the applicant having satisfied the conditions stipulated in the Letter of Intent or an undertaking, in the form of an affidavit signed by a member of the governing body of the applicant, as the case may be, to meet such conditions and the acceptance received from the applicant shall be forwarded by the Central Government to the Council for its consideration for the purpose of making appropriate recommendation to the Central Government regarding the issuance of Letter of Permission to the applicant.
+(13) Subject to the applicant meeting the conditions laid down in the Letter of Intent or its undertaking in writing to meet the conditions and comply with the modifications and other additional requirements contained in the Letter of Intent, and submission of the bank guarantee as required (if applicable), the Council shall send its recommendation in writing to the Central Government recommending the grant or otherwise of the Letter of Permission to the applicant and such recommendation shall also include the number of seats in the Veterinary College proposed to be established by the applicant may be allowed to have in its first two academic years.
+(14) On recommendation of the Council, the Central Government may issue a Letter of Permission to the applicant permitting the applicant to admit students to the Veterinary College in accordance with these rules and a copy of the Letter of Permission shall also be forward by the Central Government to the Council and the concerned University.
+(15) Where the Council recommends against the grant of the Letter of Permission to the applicant, it shall convey its reasons for such recommendation to the Central Government in writing.
+(16) If the Central Government decides not to issue the Letter of Permission, its decision along with the recommendation received from the Council shall be conveyed to the applicant, with a copy to the Council and the concerned University, and the bank guarantee furnished by the applicant at the time of making such application shall be released in favour of the applicant. Provided, the fee paid by the applicant along with the application shall not be refunded.
+8. Letter of Permission.- (1) The Letter of Permission shall be granted for the first two academic years in the first instance and the Veterinary College shall only be allowed to admit students for the first and second academic years.
+(2) The grant of the Letter of Permission shall be subject to the applicant satisfying requirements stipulated in the Letter of Intent and, in case of applicants not falling under clauses (i) and (ii) of rule 4, furnishing a bank guarantee for an amount of Rs. 5,00,00,000/- (Rupees Five Crores only) in favour of ―Veterinary Council of India‖ from a Scheduled bank situated in Delhi and which shall initially be valid for a period of five years and thereafter, the said bank guarantee shall be extended from year to year by the applicant and shall at no point of time be allowed to lapse.
+(3) In case of applicants not falling under clauses (i) and (ii) of rule 4, the grant of the Letter of Permission shall also be subject to the applicant furnishing adequate documentary proof of having created a fixed deposit for a minimum duration of two years with a Scheduled bank equal to the amount of estimated annual salaries payable to the faculty proposed to be employed by the Veterinary College during its second academic year.
+9. Renewal of letter of permission -
+(1) The permission granted by the Letter of Permission shall be renewable for the third and fourth academic years subject to verification of the progress of the targets as submitted by the applicant as part of its application in Form-I as well as any targets specified in the Letter of Intent issued by the Central Government to the applicant.
+(2) All applications under these rules for renewal of the Letter of Permission shall be processed according to the time-schedule specified in Schedule III.
+(3) The applicant shall apply to the Secretary, Department of Animal Husbandry, Dairying and Fisheries, Ministry of Agriculture and Farmers Welfare, Krishi Bhawan, New Delhi – 110011, for renewal of the Letter of Permission at least one year prior to the scheduled commencement of its third academic year in Form - X.
+(4) Prior to making the application in Form-X, the applicant shall have to,
+(i) comply all the targets as projected by it in the detailed project report submitted along with Form-I as well as the targets specified in the Letter of Intent;
+(ii) recruit teaching and non-teaching staff required for the third academic year, as specified in minimum standard of veterinary education regulations and prepare a ‗manpower recruitment programme‘ for implementation in the fourth academic year and in case of applicants not falling under clauses (i) and (ii) of rule 4, in addition to recruiting the teaching and non-teaching staff for the third academic year, the applicant shall also be required to submit as part of its application in Form-X, documentary proof of having created a fixed deposit for a minimum duration of two years with a Scheduled bank for an amount equivalent to the estimated cost of salaries and other benefits payable to the teaching staff for the fourth academic year.
+(5) Upon receipt of the renewal application, the Central Government shall forward the same to the Council and the Council shall, after conducting scrutiny of the application, depute such number of inspectors as deemed necessary for inspection of the Veterinary College in accordance with the provision of section 19 of the Act, the minimum standard of veterinary education regulations and the Veterinary Council of India (Inspectors and Visitors) Regulations, 1991.
+(6) The inspection of Veterinary College shall be conducted by the inspectors in accordance with the procedure specified in the Veterinary Council of India (Inspectors and Visitors) Regulations, 1991 and after the inspection is completed, the inspectors shall prepare an inspection report on the adequacy of the standards of veterinary education including infrastructure, staff, equipment, accommodation, training and other facilities available at the Veterinary College and shall submit the same to the Executive Committee of the Council.
+(7) The Executive Committee, after considering the report mentioned in sub-rule (6), shall send a copy of the said report, with such remarks as may be necessary, to the applicant seeking comments on the contents of the said report and copy of such inspection report shall also be forwarded by the Council to the concerned University.
+(8) After receipt of the comments from the applicant, the Council shall forward the inspectors‘ report specified in sub-rule (6), along with the Executive Committee‘s remarks and the comments received from the Veterinary College, to the Central Government with a recommendation whether to renew the Letter of Permission granted to the Veterinary College or not.
+(9) Where the Council recommends against the renewal of the permission to the applicant, it shall convey its reasons for such recommendation to the Central Government in writing.
+(10) If the Central Government decides not to renew the permission, its decision along with the recommendation received from the Council shall be conveyed to the applicant, with copies to the Council and the concerned University.
+(11) If the Council recommends the renewal of the Letter of Permission to the applicant, the Central Government may renew the permission in favour of the applicant permitting the applicant to admit students to the Veterinary College for the third and fourth academic years and a copy of such renewal of Letter of Permission shall also be forwarded by the Central Government to the Council and concerned University
+(12) In the event of non-renewal of the Letter of Permission to a Veterinary College in respect of any succeeding academic year, the students of the said Veterinary College shall be shifted to a recognised Veterinary College as provided in these rules hereinafter.
+(13) If the application for renewal of permission of a Veterinary College is rejected, the applicant may apply again after removing the deficiencies which had caused the rejection of application for renewal and in case the Veterinary College is granted permission to admit students at a later stage, the case shall be treated as a fresh case and only such students as are admitted after the grant of permission or renewal by the Central Government shall be considered for the award of a Recognised Veterinary Qualification and the applicant shall have to procure an undertaking to this effect from the University to which it is affiliated.
+10. Grant of recognition to a Veterinary College or Veterinary Qualification by inclusion in the First Schedule.-
+(1) A provisionally recognized Veterinary College shall be required to apply to the Secretary, Department of Animal Husbandry, Dairying and Fisheries, Ministry of Agriculture and Farmers Welfare, Krishi Bhawan, New Delhi – 110011 in the specified Form – XI at least one year prior to the scheduled commencement of its fourth academic year for its inclusion in the First Schedule (―Application for final recognition‖).
+(2) The application for final recognition shall be accompanied with a Project Report showing that the said Veterinary College has all the necessary facilities, manpower and equipments as per the standards specified in the minimum standard of veterinary education regulations, and such other documents as may be specified in Form-XI and the application for final recognition shall be processed in accordance with Schedule-IV.
+(3) The procedure specified in rule 9 for scrutiny and examination of the renewal application, deputation of inspectors for inspecting the Veterinary College, inspection of the veterinary college, consideration of the inspection report by the Council, sending of the inspection report to the concerned Veterinary College and the University, receipt of comments from the Veterinary College on the inspection report, shall apply mutatis mutandis to the application for final recognition made in rule 10.
+(4) After consideration of the comments made by the Veterinary College on the inspection report, if any, the Council shall forward the inspection report, the comments received from the Veterinary College on the inspection report and its recommendation under sub-section (2) of section 15 of the Act whether to include the Veterinary College or the Veterinary Qualification in the First Schedule or not, to the Central Government and where the Council makes a recommendation against inclusion of the Veterinary College or the Veterinary Qualification in the First Schedule, it shall state its reasons for such recommendation in writing.
+(5) Based on the recommendation received from the Council, the Central Government may include the name of the Veterinary College or the Veterinary Qualification both in the First Schedule and shall issue a certificate of recognition to the Veterinary College and a copy of such certificate of recognition shall also be forwarded by the Central Government to the Council and the concerned University.
+(6) If the Central Government is of the view that the recognition under sub-section (2) of section 15 of the Act to any Veterinary Qualification shall not be granted, the reasons for such refusal shall be recorded and communicated to the applicant or the Veterinary College in writing, with copies to the Council and the concerned University.
+(7) If the Central Government decides to not grant recognition to a Veterinary College, the students of the said Veterinary College shall be shifted to a recognised Veterinary College as provided in these rules hereinafter.
+11. Phase wise requirements.- The applicant seeking recognition under these rules shall create such minimum physical facilities and appoint such minimum manpower in the Veterinary College in different phases as specified in Schedule II.
+PART IV
+APPLICATION FOR INCREASING THE ADMISSION CAPACITY IN THE RECOGNISED VETERINARY
+COLLEGE
+12. Application for increasing the admission capacity in the recognised Veterinary College.- (1) An application for expansion of a recognised Veterinary College or Veterinary Institution or increasing the number of intake of students in the recognised Veterinary College or Veterinary Institution or both shall be submitted in Form–XII, along with such fee and other documents as may be specified by these rules, to the Secretary, Department of Animal Husbandry, Dairying and Fisheries, Ministry of Agriculture and Farmers Welfare, Krishi Bhawan, New Delhi – 11001.
+(2) The application under sub rule (1) shall be accompanied by the documents as specified in Form-IA along with, where applicable, a detailed project report which shall include the building programme, educational programme, functional programme, equipment programme and manpower programme that the applicant intends to implement to provide necessary facilities for the increased number of students.
+13. Qualifying criteria for submission of application for increase in admission capacity of a recognised Veterinary College.- A recognised Veterinary College shall qualify to apply for increasing its admission capacity if the following conditions are fulfilled, namely: -
+(a) the applicant has obtained an essentiality certificate in the specified format from the respective State Government or the Union territory administration, as the case may be, regarding feasibility and desirability of increasing the admission capacity in the existing recognized Veterinary College to the proposed capacity;
+(b) the applicant has obtained a ―No Objection Certificate‖ in the specified format from the respective State Government or Union territory Administration for the increase in the admission capacity of the concerned Veterinary College to the proposed capacity;
+(c) the applicant has obtained a Letter of Consent from the affiliating University for the increase in the admission capacity of the concerned Veterinary College to the proposed capacity;
+(d) the applicant has the necessary financial capabilities, as demonstrated by the annual returns and accounts for the last three years, to maintain the Veterinary College with the increased admission capacity;
+(e) that suitable land of the size, as specified under the minimum standards of veterinary education regulations, to house all structures and encamp all necessary facilities with respect to the proposed increased student intake capacity, as specified under the minimum standards of veterinary education regulations, is owned and possessed by the applicant or is possessed by the applicant under a lease of thirty years or more from the concerned Government or Government agency and that the said piece of land or the lease, as the case may be, stands duly registered in the name of the applicant and all infrastructural facilities, except for the instructional livestock farm complex, shall be on a single contiguous plot of land.
+Provided that, all such permissions as may be necessary for construction, establishment, maintenance and operation of the additional infrastructure at the Veterinary College, including a veterinary hospital or Veterinary Clinical Complex and Instructional Livestock Farm Complex, has been taken from the competent government agency;
+(f) the building plan of the proposed additional infrastructural facilities to be constructed by the applicant in the Veterinary College to meet the requirements with respect to the proposed increased admission capacity as stipulated in the minimum standards of veterinary education regulations, shall have been prepared by an architect registered with the Council of Architecture constituted under the Architects Act, 1972(20 of 1972), and duly approved by the competent authority as designated by concerned State Government or Union territory.
+14. Procedure for evaluation of application for increase in admission capacity of a recognised Veterinary College or a Veterinary Institution offering a recognised Veterinary Qualification.-
+(1) On receipt of an application for increase in admission capacity in the specified Form along with the specified fee, the Central Government shall refer such application to the Council for evaluation and recommendations within a period of fifteen days from the date of receipt of application.
+(2) The procedure specified in rule 9 for scrutiny and examination of the renewal of the letter of permission application, deputation of inspectors for inspecting the Veterinary College, inspection of the Veterinary College, consideration of the inspection report by the Council, sending of the inspection report to the concerned Veterinary College and the University, receipt of comments from the Veterinary College on the inspection report, shall apply mutatis mutandis to the application for increasing the admission capacity made under rule 12.
+(3) After consideration of the comments made by the Veterinary College on the inspection report, if any, the Council shall forward the inspection report, the comments received from the Veterinary College on the inspection report and its recommendation under sub-section (2) of section 15 of the Act whether to permit the increase the seats of the admission capacity of the applicant Veterinary College, to the Central Government and where the Council makes a recommendation against grant of the permission, it shall state its reasons for such recommendation in writing.
+(4) Based on the recommendation received from the Council, the Central Government may permit the increase in admission capacity of the recognised Veterinary College by issuing a certificate of permission to the recognised Veterinary College with copies to the Council and the concerned University.
+(5) If the Central Government is of the view that the permission to increase the admission capacity shall not be granted, the reasons for such refusal shall be recorded and communicated to the applicant or the recognised Veterinary College in writing, with copies to the Council and the concerned University.
+
+## Provision 22
+
+22. An affidavit about financial position regarding working capital (funds) as stated in Form – I in the form of FDRs, actual balance in Current & Savings accounts on a non-judicial stamp paper of Rs. 100 or/and a certificate by the Bank Branch Manager;
+23. Authorization letter addressed to the bankers of the applicant authorizing the Central Government or Veterinary Council of India to make independent enquiries regarding the financial track record of the applicant.
+24. Fee, as specified
+
+## Provision 25
+
+25. Duly notarised undertaking to be submitted by a Competent or authorised person representing the applicant (Form – VIII).
+
+## Provision 26
+
+26. Duly notarised undertaking to be submitted by a Competent or authorised official representing the University, where a University is the applicant (Form – IX).
+27. An affidavit, on a non-judicial stamp paper of Rs. 100, stating that the information given in the application is true and stating that if the applicant fails to disclose all the information or suppresses or misrepresents any of the information or if it is found that the information given in the application is false, it shall be liable to be proceeded against in accordance with law, including but not limited to its de-recognition or withdrawal of the permission granted to it under these Rules.
+28. Any other documents that the applicant wishes to submit (Please indicate details).
+FORM-II NO OBJECTION CERTIFICATE FROM STATE GOVERNMENT/ UNION TERRITORY GOVERNMENT/
+ADMINISTRATION No. ______________ Dated, ________ Government of ________ Department of Animal Husbandry, ___________________________ To (Applicant), The (Name of the Applicant) ________________________________ has applied for establishment of a Veterinary College at __________________________ (complete address of the Veterinary College with phone no.). On careful consideration of the proposal, the Government/ Administration of ________________ (Name of the State/ Union Territory) has no objection towards the establishment of a Veterinary College as per the Veterinary Council of India Minimum Standards of Veterinary Education - (Bachelor of Veterinary Science and Animal Husbandry – Degree Course) Regulations, 2016, as amended from time to time and this No Objection Certificate is being issued to that effect. Yours faithfully, (SIGNATURE OF THE COMPETENT AUTHORITY OF THE STATE GOVERNMENT/ UNION TERRITORY ADMINISTRATION) FORM– III SUBJECT: ESSENTIALITY CERTIFICATE No. Dated, Government of ______________ Department of Animal Husbandry To (Applicant), Sir, The desired certificate is as follows:-
+(1) Number of veterinary college or institutions already existing in the State or Union territory.
+(2) Number of seats available or no. of veterinary doctors graduating annually.
+(3) Number of veterinary practitioners registered with the State Veterinary Council.
+(4) Number of veterinary practitioners in Government service.
+(5) Number of government posts lying vacant for veterinary practitioners
+(6) Number of government posts in rural or difficult areas for veterinary practitioners.
+(7) Number of veterinary practitioners registered with Employment Exchange.
+(8) Veterinary practitioners to animal population ratio presently in the State or Union territory.
+(9) Veterinary practitioners to animal patient ratio presently in the State or Union territory.
+(10) Veterinary practitioners to animal patient ratio proposed to be achieved by the State.
+(11) How the establishment of the Veterinary College would resolve the problem of deficiencies of qualified veterinary practitioners in the State/ Union Territory and improve the availability of such veterinary manpower in the State/ Union Territory.
+(12) The restrictions imposed by the State Government/ Union Territory Administration, if any, on students who are not domiciled in the State/ Union Territory from obtaining admissions in the State, be specified.
+(13) Full justification for establishing the proposed Veterinary College. The (Name of the person) ________________________________ has applied for establishment of a Veterinary College at _________________________. On careful consideration of the proposal, the Government of ________ has decided to issue an essentiality certificate to the applicant for the establishment of a Veterinary college with _____ (no. of seats). It is certified that:-
+1. The applicant owns and manages a Veterinary Clinical Complex (VCC) and Instructional Livestock Farm Complex (ILFC) as specified in the Minimum Standards of Veterinary Education Regulations which were established in ___________.
+2. It is desirable to establish a Veterinary College in the public interest;
+3. Establishment of a Veterinary College at _____________ by (the name of the applicant) is feasible.
+4. Adequate clinical material as per the Veterinary Council of India norms is available with the applicant. It is further certified that in case the applicant fails to create infrastructure for the veterinary college as per the rules framed by the Central Government and the regulations framed by the Veterinary Council of India, as a result of which the permission for taking fresh admissions is withdrawn by the Central Government, the State Government/Union Territory shall fully cooperate in shifting the students already admitted in the Veterinary College to a recognised Veterinary College. Yours faithfully, (SIGNATURE OF THE COMPETENT AUTHORITY) OF THE STATE GOVERNMENT/ UNION TERRITORY ADMINISTRATION) FORM– IV
+LETTER OF CONSENT FROM THE UNIVERSITY Dated ………….…… No …………… Place ………….…….. University of ………………. SUBJECT: CONSENT OF AFFILIATION TO ________________________________ Name of Veterinary College with address) The Honourable Vice-Chancellor on the basis of the report of the University Inspection Committee and approval of the Board of Management of the University of _________ (name of the affiliating university) has agreed to affiliate the ____________________________ (name of the proposed Veterinary College) to be established by ___________________ (the Name of the applicant) subject to inclusion by the Central Government of the Veterinary College or the Veterinary Qualification (Bachelor of Veterinary Science and Animal Husbandry/ Bachelor of Veterinary Science) to be awarded by the University to the students graduating from the said Veterinary College in the first schedule to the Indian Veterinary Council Act 1984.
+REGISTRAR (Signature with Name and Office Seal) FORM-V
+INSPECTION REPORT OF THE AFFILIATION COMMITTEE OF THE UNIVERSITY ON AVAILABILITY OF
+FACILITIES AT THE VETERINARY INSTITUTE The Affiliation Committee of the _________ University has inspected the facilities available at ___________ (name of the Veterinary College) on _____and the inspection report is as under:-
+1. Manpower
+(a) Faculty Strength
+(b) Technical Staff
+(c) Administrative Staff
+(d) Supporting Staff
+2. Infrastructure
+(a) Land
+(b) Administrative Block
+(c) Department wise facilities including laboratory, lecture hall.
+(d) Library
+(e) Examination Hall
+(f) Veterinary Clinical Complex
+(g) Ambulance
+(h) Livestock Farm Complex
+(i) Equipment
+(j) Playing Ground
+(k) Hostel Facility(for boys and girls)
+(l) Departments Certified that all the facilities available in the Veterinary College are as per the Minimum Standards for Veterinary Education Regulations, 2016 (Registrar) FORM – VI Veterinary Council of India August Kranti Bhawan, Bhikaji Cama Place, New Delhi Recent passport size photograph of the teacher to Declaration of teaching staff at …………………………………………. be (to be filled up by the individual teacher) countersigned by the Dean/Principal For the academic session _______________
+1. Name of Teaching staff in First Name Middle Name Last Name BLOCK letters
+2. Fathers Name
+3. Mothers Name
+4. Date of Birth Day Month Year
+5. Age as on 01.04.2013
+6. Details of valid Photo ID of the: incumbent
+7. Details of PAN Card Number -
+8. Mode of receiving Salary:
+9. Present Designation of the: incumbent
+10. Proposed Designation
+11. Employment details (where applicable):
+(i) Department:
+(ii) Nature of appointment: kindly: inform whether Regular or Adhoc or Contractual or Teaching Associate or Temporary
+(iii) Date of joining at the present: institution
+(iv) Residential Address of: incumbent
+(v) Permanent Address:
+(vi) Telephone numbers Office – Residence – Mobile No. –
+(vii) E-mail ID:
+(viii) Pay scale of the present: appointment
+(ix) Basic qualification:
+(x) Post-graduate qualification, if: any with subject of specialization
+(xi) Ph.D qualification, if any with: subject
+(xii) State Veterinary Council: Registration No. with date and validity
+(xiii) Name of the State Veterinary: Council where registered
+12. Details of qualifications: Qualification Name of Name of Year of passing Marks obtained Subjects College University (in %) or OGPA studied Bachelor of Veterinary Science and Animal Husbandry M.V.Sc Ph.D Post- Doc
+13. Details of teaching experience (in chronological orders starting from past to present): Designation Name of Department From To Total institutions Experience in years & months Demonstrator or Teaching Associate Assistant Professor Associate Professor Professor Scientist (in any research institute like ICAR, etc.) Senior Scientist (in any research institute like ICAR, etc.) Principal Scientist (in any research institute like ICAR, etc.) As Veterinary practitioner in the State or Central A.H. department, etc. Private practice Total Teaching Experience Total Experience other than teaching like Extension, etc. Note: Kindly mention NA wherever the incumbent does not have the required category of experience as stated above.
+DECLARATION BY THE INCUMBENT (To be submitted non-judicial stamp paper duly attested by a Notary public)
+1. I, Dr. ____________________________________ working as __________________ in the department of _________________________ at ______________________________ College and do hereby affirm that I am a full time teacher working from _____A.M. to ______ P.M. daily at this institution. I am not into practice anywhere neither am I employed anywhere else.
+2. I am engaged to teach in ___________ (name of the Veterinary College) for the academic session ________ and I have not made myself available to any other college or institution as a faculty for the said academic year.
+3. Complete details with regard to work experience have been provided and nothing has been concealed by me.
+4. It is declared that each statement and contents of this declaration and the documents and certificates submitted along with this declaration by the undersigned are absolutely true, correct and authentic. In the event of any statement made in this declaration subsequently turning out to be incorrect or false, the same shall amount to gross misconduct thereby rendering the undersigned liable for necessary action under the law. It is also understood that in such a case, the undersigned is also liable for disciplinary action including removal of his name from the register of the State Veterinary Council or Veterinary Council of India.
+SIGNATURE WITH FULL NAME OF THE TEACHER Date: Place: Endorsed by
+1. Signed by the Principal or Dean of the College with 2. Countersigned by the Chairman of the Stamp and date indicating Full Name governing body with Full Name & Designation.
+CHECK LIST OF DOCUMENTS TO BE SUBMITTED S.No. Documents Submitted 1 Recent Passport size photo of the Faculty, signed by the Dean or Principal of Yes or No the College.
+2. Copy of proof of Date of Birth Yes or No
+3. Photo ID proof issued by Govt. Authorities: Passport or PAN Card or Voter Yes or No ID or Driving License
+4. Certified copies of appointment order including promotion orders of present Yes or No Institution.
+5. Copy of Passport or Voter Card or Electricity Bill or Telephone Bill or Yes or No Driving License or Certification from Local Govt. Authorities to be attached as a proof of residence.
+6. Joining report of the present institution. Yes or No
+7. Copies of Degree certificates of UG and PG degree. Yes or No
+8. Copies of Registration Certificates of the SVC. Yes or No
+9. Copy of experience certificate (s) for all teaching appointment(s) Yes or No
+10. Relieving order from the previous institution. Yes or No
+11. Copy of PAN Card Yes or No
+12. Copy of Form 16 (TDS Certificate) for the last financial year. Yes or No
+13. Provident Fund deduction Certificate & Statement Yes or No
+14. Proof of salary received Yes or No
+
+## Provision 23
+
+23. Duly notarised undertaking to be submitted by a Competent or authorised person representing the applicant (Form – XVI).
+
+## Provision 24
+
+24. Duly notarised undertaking to be submitted by a Competent or authorised official representing the University, where a University is the applicant (Form – XVII).
+25. An affidavit, on a non-judicial stamp paper of Rs. 100 stating that the information given in the application is true and stating that if the applicant fails to disclose all the information or suppresses or misrepresents any of the information or if it is found that the information given in the application is false, it shall be liable to be proceeded against in accordance with law, including but not limited to its de-recognition or withdrawal of the permission granted to it under these Rules.
+26. Any other documents that the applicant wishes to submit (Please indicate details).
+FORM-XIII NO OBJECTION CERTIFICATE FROM STATE GOVERNMENT/ UNION TERRITORY GOVERNMENT/
+ADMINISTRATION No. ______________ Dated, ________ Government of ________ Department of Animal Husbandry, ___________________________ To (Applicant), The (Name of the Applicant) ________________________________ has applied for increase in the admission capacity of ____________ (name of Veterinary College) at __________________________ (complete address of the Veterinary College with phone no.). On careful consideration of the proposal, the Government/ Administration of ________________ (Name of the State /Union Territory) has no objection towards the increase in the admission capacity of the said Veterinary College and this No Objection Certificate is being issued to that effect. Yours faithfully, (SIGNATURE OF THE COMPETENT AUTHORITY OF THE STATE GOVERNMENT/ UNION TERRITORY ADMINISTRATION) FORM– XIV SUBJECT: ESSENTIALITY CERTIFICATE No. Dated, Government of ______________ Department of Animal Husbandry To (Applicant), Sir, The desired certificate is as follows:-
+(1) No. of Veterinary Colleges or Institutions already existing in the State/ Union Territory.
+(2) Number of seats available or number of veterinary practitioners graduating annually.
+(3) Number of veterinary practitioners registered with the State Veterinary Council.
+(4) Number of veterinary practitioners in Government service.
+(5) Number of Government posts lying vacant for veterinary practitioners
+(6) Number of Government posts in rural or difficult areas for veterinary practitioners.
+(7) Number of veterinary practitioners registered with Employment Exchange.
+(8) Veterinary practitioners to animal population ratio presently in the State.
+(9) Veterinary practitioners to animal patient ratio presently in the State.
+(10) Veterinary practitioners to animal patient ratio proposed to be achieved by the State.
+(11) How the increase in admission capacity of the Veterinary College would resolve the problem of deficiencies of qualified veterinary practitioners in the State/ Union Territory and improve the availability of such veterinary practitioners in the State/ Union Territory.
+(12) The restrictions imposed by the State Government/ Union Territory Administration, if any, on students who are not domiciled in the State/ Union Territory from obtaining admissions in the State/ Union Territory, be specified.
+(13) Full justification for increasing the admission capacity of the Veterinary College. The (Name of the applicant) has applied for increasing the admission capacity of (Name of the Veterinary College) situated at (Address of the Veterinary College). On careful consideration of the proposal, the Government of _________ (Name of the State/ Union Territory) has decided to issue an essentiality certificate to the applicant for the increasing the admission capacity of the said Veterinary college to _____ (no. of seats) from ______ (no. of seats). It is certified that:-
+1. The applicant owns and manages a Veterinary Clinical Complex (VCC) and Instructional Livestock Farm Complex (ILFC) as specified in the Minimum Standards of Veterinary Education Regulations which was established in
+2. It is desirable to increase the admission capacity of (Name of the Veterinary College) college to _____ (no. of seats) from ______ (no. of seats) in public interest;
+3. The said increase in the admission capacity of (Name of the Veterinary College) is feasible.
+4. Adequate clinical material as per the Veterinary Council of India norms is available with the applicant. It is further certified that in case the applicant fails to create infrastructure for the enhanced admission capacity of the veterinary college as per the rules framed by the Central Government and the regulations framed by the Veterinary Council of India, as a result of which the permission for increasing the admission capacity is refused by the Central Government, the State Government/ Union Territory Administration shall fully cooperate in ensuring that the veterinary college does not admit students more than its sanctioned admission capacity. Yours faithfully, (SIGNATURE OF THE COMPETENT AUTHORITY) FORM– XV
+LETTER OF CONSENT FROM THE UNIVERSITY Dated ………….…… No …………… Place ………….…….. University of ………………. SUBJECT: LETTER OF CONSENT IN FAVOUR OF ________________________________ (Name of Veterinary College with address) The Honourable Vice-Chancellor on the basis of the report of the University Inspection Committee and approval of the Board of Management of the University of _________ (name of the affiliating university) hereby consents to the increase in admission capacity of ____________________________ (name of the Veterinary College) from ____ (no. of seats) to ____ (no. of seats).
+REGISTRAR (Signature with Name and Office Seal) FORM – XVI Undertaking on non-judicial stamp paper to be submitted by an authorised representative/ signatory representing the Management of the Veterinary College I or we...................................................................... (Name of the Trustee or Chairman or Principal or Director or Head or Registrar) of the............................................................ (name of the Veterinary College or Trust or Society, etc.) hereby undertake to comply with the following in connection with our application for increase in admission capacity of ........................................................ (name of the Veterinary College) from the session...................................... (academic year).
+1. That the management of the Veterinary College is liable to provide infrastructural, instructional and other facilities as per the norms, standards and guidelines specified by the rules framed by the Central Government and the regulations framed by the Veterinary Council of India from time to time.
+2. That admission of students shall be made after satisfying the eligibility conditions and will be based on the merit achieved by the candidates in the entrance examination conducted by the State Government or the University as per its policy.
+3. That there shall be reservation of seats for Scheduled Caste/ Scheduled Tribe/ Other Backward Classes / handicapped and other categories as per the policy of State Government.
+4. That the proposed increase in admission capacity of the Veterinary College shall be effected only after permission is granted by the Central government.
+5. That full time staff shall be appointed on regular basis as per the qualifications specified by the Central Government and/ or the Veterinary Council of India through a reasonably wide advertisement and open selection on the basis of the recommendation of duly constituted selection committees or as per the norms of the affiliating university.
+6. That part time staff shall be appointed as per the guidelines of the State Government or the affiliating University.
+7. That the academic and other staff of the veterinary college (including part time staff) shall be paid such salary as per the service conditions of the veterinary college.
+8. That the management shall discharge its statutory obligations relating to provident fund, pension, gratuity etc. in respect of all its employees.
+9. That the governing body of the Veterinary College will make adequate funds available for providing satisfactory facilities and for proper programme implementation in light of the increased admission capacity of the Veterinary College.
+10. That the Veterinary College will strictly follow all conditions and norms specified under the Indian Veterinary Council Act., 1984 from time to time, conduct the programme in all earnestness, and submit itself to inspection by the Veterinary Council of India as required at any time.
+11. In the event of non-compliance by the.............................................(name of the Society or Trustee or College or Institution etc.) with regard to the norms and standards and any other condition laid down or specified by the Veterinary Council of India from time to time, the Veterinary Council of India or the Central Government will be free to take all necessary measures for effecting withdrawal of its recognition or permission, without consideration of any other issue, and that all liabilities arising out of such a withdrawal would solely be that of the Veterinary College or its governing body.
+12. That the governing body of the Veterinary College will not cause or allow discontinuation of the Course in any batch, and that where compelled, it will seek the concurrence of Veterinary Council of India for discontinuation on the completion of the year or batch.
+13. That the governing body of the Veterinary College has seen, studied and understood the norms and conditions stipulated for grant of permission for increasing the admission capacity of a Veterinary College including those stipulated by the Minimum Standards of Veterinary Education Regulations, 2016, as the case may be, to the proposed increase and feels that they are satisfied or can be satisfied by the time of inspection, failing which it would be willing to accept an unfavourable decision.
+14. The Veterinary College by virtue of the approval given by the Veterinary Council of India shall not automatically become claimant of any financial grant or assistance from the Central or State Government., or support from Veterinary Council of India.
+15. The name and address of the Veterinary College shall not be changed without obtaining prior approval of the Central Government. (Signature of the authorized representative/ signatory along with his or her official position and office Seal)
+NAME IN BLOCK LETTERS Place: Date: Witnesses:-1. 2. FORM – XVII
+UNDERTAKING ON NON-JUDICIAL STAMP PAPER TO BE SUBMITTED BY THE AUTHORISED REPRESENTATIVE/ SIGNATORY REPRESENTING THE UNIVERSITY I or we............................................................................ (Name of the Registrar or any other authority designated by the university) of the..............................................................(name of the university) hereby undertake to comply with the following in connection with my or our application for increase in admission capacity of........................... (name of the Veterinary College) from the session................................(academic year).
+1. That necessary infrastructure, instructional and other facilities shall be provided as per the Minimum Standards of Veterinary Education Regulations, 2016 as amended from time to time.
+2. That admission of students, satisfying the eligibility conditions shall be made on the basis of merit in the entrance examination conducted by the State Government or University as per its policy.
+3. That there shall be reservation of seats for the Scheduled Caste or Scheduled Tribe or Other Backward Classes or handicapped and other categories as per the Policy of State Govt.
+4. That the proposed increase in admission capacity of the Veterinary College shall be effected only after permission is granted by the Central government.
+5. That full time staff will be appointed on regular basis as per the qualifications specified in the norms and standards of the university through a reasonably wide advertisement and open selection on the basis of the recommendation of duly constituted Selection Committees or as per the norms of the University.
+6. That the part time staff will be appointed as per the guidelines of the State Government or the University.
+7. That the academic and other staff of the institution (including part time staff) shall be paid such salary as may be specified by the rules of the University.
+8. That the University shall discharge its statutory obligations relating to provident fund, pension, gratuity etc. in respect of all its employees.
+9. That the University will make adequate funds available for providing satisfactory facilities and for proper programme implementation in light of the increased admission capacity of the Veterinary College.
+10. That the University will strictly follow all conditions and norms specified by Veterinary Council of India from time to time, conduct the programme in all earnestness, and submit itself to inspection by the Veterinary Council of India as required at any time.
+11. In the event of non-compliance of norms and standards and any other condition laid down or specified by the Veterinary Council of India from time to time, the Veterinary Council of India or the Central Government will be free to take all necessary measures for effecting withdrawal of its recognition or permission, without consideration of any other issue, and that all liabilities arising out of such a withdrawal would solely be that of the University.
+12. That the University will not cause or allow discontinuation of the Course in any year or for any batch, and that where compelled, it will seek the concurrence of Veterinary Council of India for discontinuation on the completion of the year or batch.
+13. That the University has seen, studied and understood the norms and conditions stipulated for grant of permission for increasing the admission capacity of a Veterinary College including those stipulated by the Minimum Standards of Veterinary Education Regulations, 2016, as the case may be, to the proposed increase and feels that they are satisfied or can be satisfied by the time of inspection, failing which it would be willing to accept an unfavourable decision.
+14. The University by virtue of the approval given by the Veterinary Council of India shall not automatically become claimant of any financial grant or assistance from the Central or State Govt. or support from the Veterinary Council of India. (Signature of the authorized representative/ signatory along with his or her official position and office Seal)
+NAME IN BLOCK LETTERS Place: Date: Witnesses:-1. 2. F.No. K-12052-5(5251)/3/2017-LH MIHIR KUMAR SINGH, Jt. Secy.
+

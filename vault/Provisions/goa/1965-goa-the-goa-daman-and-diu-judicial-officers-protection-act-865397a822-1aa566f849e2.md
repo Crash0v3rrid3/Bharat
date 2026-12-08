@@ -1,0 +1,28 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1965-goa-the-goa-daman-and-diu-judicial-officers-protection-act:1aa566f849e2"
+source_text_sha256: "1aa566f849e2acbd8d1e1f3086b10fa7cff49cebb1c6b5aa1c3dd28dd8f18bb4"
+---
+
+# The Goa, Daman and Diu Judicial Officers Protection Act, 1965
+
+Original: [[Statutes/goa/1965-goa-the-goa-daman-and-diu-judicial-officers-protection-act-865397a822-1aa566f849e2]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. Short title, extent and commencement.— (1) This Act may be called the Goa, Daman and Diu Judicial Officers’ Protection Act, 1965.
+(2) It extends to the whole of the Union Territory of Goa, Daman and Diu.
+(3) It shall come into force at once.
+
+## Provision 2
+
+2. Non-liability to suit of officers acting judicially, for official acts done in good faith, and of officers executing warrants and orders.— No Judge, Magistrate, Justice of the Peace, Collector or other person acting judicially shall be liable to be sued in any Civil Court for any act done or ordered to be done by him in the discharge of his judicial duty, whether or not within the limits of his jurisdiction:
+Provided that he at the time, in good faith, believed himself to have jurisdiction to do or order the act complained of; and no officer of any Court or other person, bound to execute the lawful warrants or orders of any such Judge, Magistrate, Justice of the Peace, Collector or other person acting judicially shall be liable to be sued in any Civil Court, for the execution of any warrant or order, which he would be bound to execute, if within the jurisdiction of the person issuing the same.
+
+## Provision 3
+
+3. Repeal.— Any law in force in Goa, Daman and Diu or any part thereof corresponding to this Act shall stand repealed as from the coming into force of this Act. Secretariat, P. B. VENKATASUBRAMANIAN, Panjim, Secretary to the Government of Goa, October 5, 1965. Daman and Diu.
+

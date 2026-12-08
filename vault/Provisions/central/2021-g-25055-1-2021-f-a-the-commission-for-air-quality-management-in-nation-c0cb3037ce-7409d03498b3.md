@@ -1,0 +1,24 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2021-g-25055-1-2021-f-a-the-commission-for-air-quality-management-in-nation:7409d03498b3"
+source_text_sha256: "7409d03498b319fe88f8748cd1e0f3a9e844131b7962494d92130cfecd7e7d82"
+---
+
+# G-25055/1/2021-F&A : the Commission for Air Quality Management in National Capital Region and Adjoining Areas, (Form and Manner of Furnishing Annual Report) Regulations, 2022
+
+Original: [[Statutes/central/2021-g-25055-1-2021-f-a-the-commission-for-air-quality-management-in-nation-c0cb3037ce-7409d03498b3]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 4
+
+4. Submission of Annual Report – The requisite number of copies of the duly printed annual report shall be submitted to the Ministry of Environment, Forest and Climate Change by December every year beginning with financial year 2022-23 along with the audited annual accounts of the Commission for laying in the Parliament. FORM (see regulation 3) Form of Annual Report of the Commission for Air Quality Management in National Capital Region and Adjoining Areas:
+1. Constitution of the Commission
+2. Constitution of Sub-committees of the Commission
+3. Mandate, Goals and Objectives of the Commission
+4. The year in retrospect
+5. The steps taken, proposals made, researches awaited and other measures undertaken in pursuance of the function of the Commission
+6. Establishment, Finance and Budget of the Commission
+7. Annual statement of account showing receipts & payments and income & expenditure. ARVIND KUMAR NAUTIYAL,Member Secy. ADVT.-III/4/Exty./70/2022-23
+

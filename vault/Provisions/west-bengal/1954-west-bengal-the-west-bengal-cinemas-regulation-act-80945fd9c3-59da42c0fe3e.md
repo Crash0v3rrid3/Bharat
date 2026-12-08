@@ -1,0 +1,64 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1954-west-bengal-the-west-bengal-cinemas-regulation-act:59da42c0fe3e"
+source_text_sha256: "59da42c0fe3ebaa5804b7b607848f702b7da57c953aa522b58e1749070c678d8"
+---
+
+# The west bengal cinemas (regulation) act, 1954
+
+Original: [[Statutes/west-bengal/1954-west-bengal-the-west-bengal-cinemas-regulation-act-80945fd9c3-59da42c0fe3e]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. shon titic. cxrent and colnrncnce- men!.—( ) This Ac~mayb ccallcdrhc Wes~BengaCl inemas (Regulation) Act, 1954.
+(2) It extends lo h e w hole of Wcsl Bcngal. may, by nolification in thc Oflciol Gazetre, appoinl. -'(al) "Bcngali film" means a film cercifizd to be in Bengali language for public exhibition under any law for the time being in forcc;
+(a) "Calcurta" mcans rhc town of Calcutta as defined in h e Calcurta Police Acl, 1866, rogeher with the suburhs of Calcutta as defined by nolification undcr section of the Calcurla Suburban Police ACI, 1866;
+(b) "cinematogmph"jncludesa ny apparh~usf or h er epresenlation of moving pictures or scrics oipiclures; West Den. Act
+(c) "Disrrict Magistrale" includes a Depu~yC ommissioner and rncans, in rclnlion lo Calcutta, the Commissioncr of Policc, Calcutta; '(cc) "film" means a cincma!ograph film; Id) "place" jncludcs a housc, building, rcn!, enclosure, open spacc and any dcscriprion of Iransporl, whethcr by land,
+(c) "prescribed" means prescribed by rules madc under this Act; (0 "a pubIic exhibition" means an exlubilion to wluch pcrsons are admiltcd on paymcnt.
+3. ( ) Savc as orherwisc provided in this Act, no person shall givc a public exhibition by means of a cinematograph elscwhcre d ~ ainn a placc in rcspect of which a liccnce has bccn granted under this Act or olhcwise tllun in compljancc with any uondiuons or resrrictions imposed by such liccnce.
+(2) Thc Srate Governmeol may, if it considers il necessary to do so, make an ordcr Tor regulating exhibi~ionso rher him public exhibitions and prescribe ?rules and conditions ror the purposc.
+
+## Provision 4
+
+4. Licrnsinp authority.—The auihori ty having power lo grant liccnces (hercinafier referrcd io as the Iicensing authority) shall be thc District Magislnte wilhin whosc jurisdiction he place, whcrc the exhibitions by rncans of cinemalogaph arc proposcd to be givcn, is diua~ed:
+Provided fiar the Sla!cGovernment may,b y notification in h eO ficiar Cazetfe,c onsliiutc for the whole of Wsl Bengal or any part thereof, such olhcr aulhori~ya s i~ may spccify in the norifica~on,t o be h e licensing auhoriiy far he purposes of h i s Acr and on such a notilicalion being issucd, he Diswict Magis!mteorheDisrric~Ma~suatehsav ingjurisdiclion jrt Lht areaor arcas in respcct of which thenotificaliqn has been issucdsl~all ccase lo be the licensing authority or authorities for such area or areas.
+
+## Provision 5
+
+5. Rtsrrictions on powc~so f liccnsing authorily. h p p c ~a!n d Revision.—(1) The liccnsing aurhority shall not grant a licence undcr Ih is
+(a) therulcsmadeunderIhisAc~havebeensubs~anriallycornpl~ed with, and
+(b) the prescribed precautions have becn taken in rhc placc, in respcct of which the licence is lo be givcn, to provide for the safely of perspns artending exhibitions thercin: Providcd hat he licensing authority shall, bcrorc rcfusing to gram a liccncc under this Acl, give the applicant an opporr unily of showing cause.
+(2) Subject to he conuol of rhc Sratc Govcrnmcnl, the licensing authorjly may grant liccnccs, undcr hc provisions ofthis Act and the rules made thereunder, to such pcrsons as h a aulhority thinks fi! and on such lenns and condirions and subjcut ID such rcstriclions as it may derermine * + * * I*
+(3) Thc Stnlc Government may, from time ro lime. issuc directions ro licensees generally or, if in the opinion of thc State Govcrnmcnl circumstances soj ustify, lo any liccnsce in parlicular, for the purpose of regulating he exhibilion of any film or c l s s of films and in parlicular the exhibition of scientific films, films intcndcd for cducnrional purposes, fjl~ndse aling rvirh news and currcnr cvcnts, documcnlary films or films produced in Indin, and whcrc any such dirccdons have been issued, those diredons sl~allb e deemed to be additional condilions and reslricljons ?( A) Tllc Slare Govcmmcnt may, from limc lo timc, prescribe guidelines for fixation oFpriccs of admission lo placcs of public exhibj tion of cincmulograph films and for classification of sears in such places by liccnsces, and it shall be obligatory for licensees to comply w i h sucll guidclincs.
+(4) (a) Any person aggricvcd by an ordcr of a liccnsing aulhorjly grimling or rcrusing lo granl a liccncc'or by any olhcr ordcr of a licerising authority which is dcclared by rulcs madc undcr this Act lo bc appralablel or by thc rcrms and conditions on which or the res~rictionssu bject which a liccncc is granrcd, may. within such lime as may be preseribed, appeal-li) where he licensing aurhority is rhe Disrrict Magismarc of any disrrict,-ro rhe Commissioner of Ihc Division comprising such disuict, lii) where the licensing authoriry is the Commissioncr of Policc, Cnlcu tta,--to ~ h cC ommissioncr of thc Prcsidcncy Division in Wcst Bcngal, and
+(iii) in any olher case,-to such aurhori~ya s he Stale Government may,b y notiiicauon in rheO#icialGazette, specify in dus behalf; The Wesr Betrgal Cirrr~~ra(Rse grrlatiorr) Acr. 1953. W
+(b) State Govemmcnt nay,-I * * * * * *
+(ii) of its own moljon at any time revise,-any order passed onappeal under clausela), or any order of a licensing authority 'from which an appeal lies under clausc (a), but from which no appeal has been preferred;
+(c) no ordcr shall bc. madc on such revisian whhaul giving Jthe licenscc an opportunity of bcing hcud; 'l(d) (i) an appclIarcaulhority whilchearing appcal under clause
+(a), or h c Shle govern men^ while revising an order under clause (b), may, by ordcr, prohibit any action being tdctt heorder under appcal or, as hecase may be, underrevision,orstay the considerarion of any other application in connec~ionw ith the grant of a liccnce undcr this Act or may pass such other intcrloculory . ordcr it may think just and convenient;
+(ii) no ordcr under thisclause shall be madc without giving all persons Iikcly 10 bc nffcc\ed by such ordcr an opponuniry of being heard: Providcd tha~w here hc circums~nccos fa case are such lhat ~mmcdialca ction is ncccssary, an oppellarc authorily or, as the case may be, thc Slate Govcrnrnenl may make any such onler under this clause as it thinks fil, wirh noticc to all persons affected lo show cause againslsuch ordcr and may aTlcr considering h e c ause, if any, shown by such pcrsons,citherconfinns uchorder nr vary or set i~a side. Powcr of 6. ( 1 ) Tlic State govern men^ in respect ofthe whole of Wcsc Bengal .SIP~C or any p a l ~hercofa, nd a Dislric~M agistrare in respccr he arca wilhin Govcmmcn~ ar District his jurisdiction, may, if it or hc is ofopinion h a t any film which is being Macisnlc to suspcnd publicly cxhibircd or is nbou t b e so exhibi~cdi slikcly ro causc a breach cxhibilion or of Lhc peacc, by ordcr, suspend or prohibit the exhibilion af he film and filmsi n during such suspension or prohibiuan the fiIm shall not be cxhibired in the urnain czes. Slalc, or in such pnrt thcrcof or in such areil;as the c z c may bc. 'Sub-cIau<e (i) or clausc (b was omilrcd by s. 2(a) uI the Wesr Bcngal Cincnisr Rrgulorion) (Amzndmcnt) Act, 1976 (Wcsl Ben. A a X LVI of 1976). !Thew words wilhin Ihe s q m b nckcls wcrc substitu(cd Tor thc words "granling or rc~~~sing~ogr~nl~licenccordctemriningthcrwcrldrcnso ndi~iomo n which or rhercslriclion subject to which a l i c c n ~is~ g nnlrd, whcn: no appcal has bccn prefcmd undcr clause (a) from such ordcr" by s. 212) or ~hcW est Bcngd Cioclnv (Rcgul~tion) Alntndmcn!) Acr. 1965 (Wesr Bcn. Act XI11 01 1965). The w o k within the square bnckek wcn: subsliruied lor the words 'lbc applimr or lhc licenxc, a Ihe FSI: may W,b y. 2(b) oflhc WCSI Rengnl Cincmx (Rcgulmion) (Ammdmncnl) Acr. 1976 (West Bcn. Acr XLVI 01 1976). 'Clause (d) was added bys.2(3)ollhe WCSI Bcngal Cincmm (Regula~ion)(hndment) Act, 1965 (Wesi Ben. Acr XI11 or t965). The West Bet~galC irrettlas (Reglrl ariorr) Act,. XXXIX of 1954.1
+(2) Where an orderundcrsub-secdon (1) has been issued by a Dislricr E Magisrrare, a copy lhercor, togcrher with a slatemcnt of h e reasons ~hcrefors, hall fadwith be fonvardcd by d ~ eD is~ricMl agismate to thc Commissioner of theDivision comprising thedistrict under hejurisdic~ion of the Dislricr Magisuale and such Commissioner may eirher confm or discharge the ordcr:
+Provided hat before confirming any such ordcr, such Comniissioner shall givc ro persons prcvenlcd from exhibi~ingrh c film, an opponunicy of showing cause against such order,
+(3) An order made under this section shall remain in force for a period of two monlhs from the date hereof, but the S tare Government may,i n the casc of an order madc by itsejf, and he Commissioner may, in the case of an order made by a Djsrrict Magistrale and confirrncd by him, if it or hc is of opinion that tllc order should conljnue in force, direcl thal the period of suspension or prohibition shall bc cxrended by such furiher periad or perids as it or he rhinks fit.
+
+## Provision 7
+
+7. Pcnd~ieslo r cuLLT;1ven- - tion ofrhc Act.—If thc owner or person in charge of a cine~natographu ses the same or allows ir lo be used for giving an exhibition, or if the owner or occupier of any place permils lhat place to be uscd, in conmvcnuon of the provisions of this Acr or of the rules made thereunder, or of the condilions and resuiclions Upon or subject which any licence has been granted undcr lhis Act, he shall be punishable wirh fine which may extend to one thousand rupces and, in h e case of a continuing offence, with a funher fine which may exlend to one hundred rupees for cach day duriog which he olfcncc continues.
+
+## Provision 8
+
+8. Power to revokc licencc.—Where the hoIdcr of a licence undcr chis Act has been convicled xxxvIlof or an offence under scclion 7 OF (he Cinemalograph Act,, or scclion 7 of his Act, h cI icence niay be revoked by the licensing authority.
+
+## Provision 9
+
+9. Powcrto d eru les.—(I) The Srate Government may, by noufication in the Oficial Gazerte. make rules1f or fie purpose of carrying into effcci the provisions of h i s A cr.
+(2) In parlicularand wj thou~prejudicc~orhegeneraliotfyL he Foregoing power, rules made under his Act may provide for-
+(a) the procedure in accordance with which a licence may be obtained and the lerrns, conditions and restrictions, iF any, lWcst Ben.
+(b) 1hc regularion of c inernatograph exhibilions for securing public safely; appeal undcr clause (a) of subsec~ion(4 ) of section 5 or an application to thc State Governmcnl for revision undcr sub-clause (i) of clause (b)o f thal sub-seclion mq be made;, renewal of such licencc or Zor an appeaI under clause (a) of , sub-sec~ion( ) of stclion 5 I* * * * * csc\np\. ro such condirions and resuictions as i~ may impose, any cinemalograph of this Act or of any rules madc thereunder. S c IaIc,, ~no su~it, pr~oscc~~doon~r pro~ceed~ingsh~all lie agains~anyo ificeroCGovernment a d o f for anything in good f a i d~on c,o r inlendcd \o be bone, under \his Act or i d. shall be dccmed havc always bccn validly realiscd. Rc.va. 13. So much of ihe Cinematograph Act, ? as applies lo Wcst Bengal, is llcreby rcpealcd. Tnnsi~ional "4.' Norwiths~andingin ything contained in any other law or in his Act or in ~ hmc l cs made undcr this Acc or in thc licence,-under the Cincmatograph ACL,1 9 18, or under that Act, or XXXLX of Y.
+(c) a licence which purports to have been gantcd undcr this Act, but in the form provided under that Act, shall bedeemed, ior all purposes, lo havc becn grantcd under rhjs Act and tbc conditions and rcstricions prcscribd by the rules under this Acl shall, until new Iicencc is granlcd under Itds Act and the rules made thereunder. be dccmed ro havc bccn incorponred in such licence:
+Provided that the licensing authority may granl time, or exlcnd he lime so granted, for compliance wih any such condition or restriction. '15. Norwilhslanding anything contained in any othcr lhw or in his Act or in the rules made undcr this Act or in thc liccnsc, a liccnse granled or renewed under the Bihar Cinemas (Regulation) Act, 1954 shall be dccrned for all purposes to have been granted or revewcd under his Act and he co~ldilionsa nd restrictions prescribed by the rubs undcr this Act shall, unril a new license is grilntcd undcr this Act, bc dccmcd lo have been incorponred in such liccnsc: Providcd thal he licensingauthorjt y may granltime, orcxrcnd the lime so granted, for compliance with any such condition or rcswiction.
+

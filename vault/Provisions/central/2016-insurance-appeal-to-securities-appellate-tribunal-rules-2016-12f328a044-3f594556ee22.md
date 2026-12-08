@@ -1,0 +1,152 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2016-insurance-appeal-to-securities-appellate-tribunal-rules-2016:3f594556ee22"
+source_text_sha256: "3f594556ee2213cf80bddfcfaefa2c21c648d36ce6087a74b4da72f5aa00d4fb"
+---
+
+# Insurance (Appeal to Securities Appellate Tribunal) Rules, 2016
+
+Original: [[Statutes/central/2016-insurance-appeal-to-securities-appellate-tribunal-rules-2016-12f328a044-3f594556ee22]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. Short title and commencement.—(1) These rules may be called the Insurance (Appeal to Securities Appellate Tribunal) Rules, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions.—
+(1) In these rules, unless the context otherwise requires,-
+(a) "Act" means the Insurance Act, 1938 (4 of 1938);
+(b) "appeal" means an appeal preferred under section 110 of the Act;
+(c) "Appellate Tribunal" means the Securities Appellate Tribunal, as defined in clause (16C) of section 2 of the Act, established under section 15K of the Securities and Exchange Board of India Act, 1992 (15 of 1992);
+(d) “Authority” means the Insurance Regulatory and Development Authority of India as defined in clause
+(1A) of section 2 of the Act, established under sub-section (1) of section 3 of the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999);
+(e) "Form" means the form appended to these rules;
+(f) “Member” means a Member of the Securities Appellate Tribunal appointed under section 15L of the Securities and Exchange Board of India Act, 1992 (15 of 1992);
+(g) "party" includes both appellant and respondent in the appeal before the Appellate Tribunal;
+(h) "Presiding Officer" means the Presiding Officer of the Securities Appellate Tribunal appointed under section 15L of the Securities and Exchange Board of India Act, 1992(15 of 1992);
+(i) "Registrar" means the Registrar of the Appellate Tribunal;
+(j) "registry" means the registry of the Appellate Tribunal;
+(k) “section” means a section of the Act.
+(2) Words and expressions used in these rules and not defined, but defined in the Act or in the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999), shall have the meanings as assigned to them in those Acts.
+
+**Citation candidates**
+
+- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15L]]
+
+## Provision 3
+
+3. Form and procedure of appeal.—(1) A memorandum of appeal shall be in Form 1 and may be filed in person before the registry of the Appellate Tribunal or sent by registered post addressed to the Registrar.
+(2) A memorandum of appeal sent by post shall be deemed to have been presented in the registry on the day it was received in the registry.
+
+## Provision 4
+
+4. Appeal to be in writing.—(1) Every appeal, application, reply, representation or any document filed before the Appellate Tribunal shall be typewritten, cyclostyled or printed neatly and legibly on one side of good quality paper of foolscap size in double space and separate sheets shall be stitched together and every page shall be consecutively numbered and filed in the manner provided in sub-rule (2).
+(2) The appeal under sub-rule (1) shall be presented in five sets in a paper book along with an empty file size envelope bearing full address of the respondent and in case the respondents are more than one, then sufficient number of extra paper books together with empty file size envelope bearing full addresses of each respondent shall be furnished by the appellant.
+(3) Every appeal shall be verified by the party as provided in Form-2
+
+## Provision 5
+
+5. Presentation and scrutiny of memorandum of appeal.—(1) The Registrar shall endorse on every appeal the date on which it is presented under rule 3 or deemed to have been presented under that rule and shall sign endorsement.
+(2) If, on scrutiny, the appeal is found to be in order, it shall be duly registered and given a serial number.
+(3) If an appeal on scrutiny is found to be defective and the defect noticed is formal in nature, the Registrar may allow the appellant to rectify the same in his presence and if the said defect is not formal in nature, the Registrar may allow the appellant such time to rectify the defect as he may deem fit and where such appeal has been sent by post and found to be defective, the Registrar may communicate the defects to the appellant and allow the appellant such time to rectify the defect as he may deem fit.
+(4) If the appellant fails to rectify the defect within the time allowed in sub-rule (3), the Registrar may, by order, and for reasons to be recorded in writing, decline to register such memorandum of appeal and communicate the order to the appellant within seven days thereof.
+(5) An appeal against the order of the Registrar under sub-rule (4) shall be made within fifteen days of receiving of such order to the Presiding Officer concerned in his chamber, whose decision thereon shall be final.
+
+## Provision 6
+
+6. Fee.—(1) Every memorandum of appeal shall be accompanied with a fee as provided in sub-rule (2) and such fee may be remitted in the form of crossed demand draft drawn on any nationalized bank in favour of "The Registrar, Securities Appellate Tribunal" payable at the station where the registry is located.
+(2) The amount of fee payable shall be –
+(i) in respect of appeal against an order made by the Authority by way of adjudication under the Act, as provided in the Table below, namely:-TABLE Amount of fees payable Sl. No. Amount of penalty imposed
+(1) (2)
+(3)
+1. Less than rupees one lakh Rupees five thousand.
+2. Rupees one lakh or more but less Rupees ten thousand. than Rupees fifty lakh
+3. Rupees fifty lakh and more Rupees ten thousand plus Rs. 5000 for every additional one lakh of penalty or fraction thereof subject to a maximum of rupees one lakh fifty thousand;
+(ii) in respect of an appeal against any other order made by the Authority under the Act, or the rules or regulations made thereunder, or under the Insurance Regulatory and Development Authority Act 1999 (41 of 1999), shall be rupees five thousand only.
+
+## Provision 7
+
+7. Contents of memorandum of appeal.—(1) Every memorandum of appeal filed under rule 3 shall set forth concisely under distinct heads, the grounds of such appeal without any argument or narrative, and such ground shall be numbered consecutively and shall be in the manner provided in sub rule (1) of rule 4.
+(2) It shall not be necessary to present separate memorandum of appeal to seek interim order or direction if in the memorandum of appeal, the same is prayed for.
+
+## Provision 8
+
+8. Documents to accompany memorandum of appeal.—(1) Every memorandum of appeal filed in five sets shall be accompanied with copies of the order, one of which shall be certified copy, against which the appeal is filed.
+(2) Where a party is represented by authorised representative, a copy of the authorisation to act as the authorised representative and the written consent thereto by such authorised representative shall be appended to the appeal.
+
+## Provision 9
+
+9. Plural remedies.—A memorandum of appeal shall not seek relief or reliefs therein against more than one order unless the reliefs prayed for are consequential.
+
+## Provision 10
+
+10. Notice of appeal to the respondent.—(1) A copy of the memorandum of appeal and paper book shall be served by the Registrar on the respondent as soon as they are registered in the registry, by hand delivery, or by Registered Post or Speed Post.
+
+## Provision 12
+
+12. Date of hearing to be notified.—The Appellate Tribunal shall notify the parties the date of hearing of the appeal in such manner as the Presiding Officer may by general or special order direct.
+
+## Provision 13
+
+13. Hearing of appeal.—(1) On the day fixed or on any other day to which the hearing may be adjourned, the appellant shall be heard in support of the appeal and the Appellate Tribunal shall, then, if necessary, hear the respondent Authority or its authorized representative against the appeal, and in such case the appellant shall be entitled to reply and during the course of the hearing of appeal, the written arguments could be supplemented by time-bound oral arguments.
+(2) In case the appellant does not appear in person or through an authorized representative when the appeal is called for hearing, the Appellate Tribunal may dispose of the appeal on merits:
+Provided that where an appeal has been disposed of as provided above and if the appellant appears afterwards and satisfies the Appellate Tribunal that there was sufficient cause for his non-appearance when the appeal was called for hearing, the Securities Appellate Tribunal may, by order, set aside the ex-parte order and restore the appeal.
+
+## Provision 14
+
+14. Dress regulations for the representatives of the parties.—(1) Every authorized representative, other than a relative or regular employee of the party shall appear before the Appellate Tribunal in his professional dress if any, and if there is no such dress, a male, in a suit or buttoned-up coat over a pant or national dress that is a long buttoned up coat on dhoti or churidar pyjama or in any other sober dress, and a female, in a coat over white or any other sober coloured saree, or in any other sober dress.
+(2) All other persons appearing before the Appellate Tribunal shall be properly dressed in sober attire.
+
+## Provision 15
+
+15. Order to be signed and dated.—(1) Every order of the Appellate Tribunal shall be signed and dated by the Presiding Officer and other Members constituting the Bench.
+(2) The Appellate Tribunal shall have powers to pass interim orders or injunctions, subject to reasons to be recorded in writing, which it considers necessary in the interest of justice.
+(3) The order shall be pronounced in the sitting of the Appellate Tribunal by the Presiding Officer or by the Member if so authorised.
+
+## Provision 16
+
+16. Publication of orders.—The orders of the Appellate Tribunal, as are deemed fit for publication in any authoritative report or the press may be released for such publication on such terms and conditions as the Presiding Officer may lay down.
+
+## Provision 17
+
+17. Communication of orders.—A certified copy of every order passed by the Appellate Tribunal shall be communicated to the Authority and to the parties.
+
+## Provision 18
+
+18. Orders and directions in certain cases.—The Appellate Tribunal may make such orders or give such directions as may be necessary or expedient to give effect to its orders or to prevent abuse of its process or to secure the ends of justice.
+
+## Provision 19
+
+19. Fee for inspection of records and obtaining copies thereof.—(1) A fee of rupees twenty, for every hour or part thereof of inspection subject to a minimum of rupees one hundred shall be charged for inspecting the records of a pending appeal by a party thereto.
+(2) A fee of rupees five for a folio or part thereof not involving typing and a fee of rupees ten for a folio or part thereof involving typing of statement and figures shall be charged for providing copies of the records of an appeal, to a party thereto.
+
+## Provision 20
+
+20. Seal and emblem.—The official seal and emblem of the Appellate Tribunal shall be such as the Central Government may specify. F. No. 12018/1/2015-Ins.II ALOK TANDON, Jt. Secy. FORM 1 (See Rule 4) Memorandum of appeal For use in Appellate Tribunal’s office Date of presentation in the registry Date of receipt by post Registration number Signature Registrar Before the Securities Appellate Tribunal In the matter of the Insurance Act 1938 (4 of 1938) and In the matter of appeal against the order made on ________ by __________ In the matter of appeal against the order made on ______________ by _________ … A. B. Appellant C.D. and other – … Respondent(s) Details of appeal:
+1. Particulars of the appellant:
+(i) Name of the appellant
+(ii) Address of registered office of the appellant
+(iii) Address of service of all notices
+(iv) Telephone/Fax Number and e-mail address, if any
+2. Particulars of the respondent(s):
+(i) Name of the respondent(s)
+(ii) Office address of the respondent(s)
+(iii) Address of respondent(s) for service of all notices
+(iv) Telephone/Fax Number and e-mail address, if any
+3. Jurisdiction of the Appellate Tribunal The appellant declares that the matter of appeal falls within the jurisdiction of the Appellate Tribunal
+4. Limitation The appellant further declares that the appeal is within the limitation period, as specified in the Act, from the date on which a copy of the order against which the appeal is filed, is received by the appellant.
+5. Facts of the case and the details of the order against which appeal is filed: The facts of the case are given below (Give here a concise statement of facts and grounds of appeal against the specified order in a chronological order, each paragraph containing as neatly as possible as separate issue, fact or otherwise).
+6. Relief(s) sought In view of the facts mentioned in paragraph 5 above, the appellant prays for the following relief(s) Specify below the relief(s) sought, explain the grounds for relief(s) and the legal provisions, if any, relied upon.
+7. Interim order, if prayed for Pending final decision of the appeal, the appellant seeks issue of the following interim order: (Give here the nature of the interim order prayed for with reasons).
+8. Matter not pending with any other court etc. The appellant further declares that the matter regarding which this appeal has been made is not pending before any court of law or any other authority or any other Tribunal.
+9. Particulars in respect of the fee paid in terms of rule 9 of these rules--
+(1) Amount of fees
+(2) Name of the Bank on which Demand Draft is drawn
+(3) Demand draft number
+10. Details of Index An index containing the details of the documents to be relied upon is enclosed.
+

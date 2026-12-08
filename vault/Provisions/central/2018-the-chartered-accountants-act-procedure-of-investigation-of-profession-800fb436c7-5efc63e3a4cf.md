@@ -1,0 +1,47 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2018-the-chartered-accountants-act-procedure-of-investigation-of-profession:5efc63e3a4cf"
+source_text_sha256: "5efc63e3a4cfd425cad3cd82be67818e03e8b41c073f73bf149033c9523613f5"
+---
+
+# The Chartered Accountants Act(Procedure of Investigation of Professional and Other Misconduct and Conduct of Cases)Amnendment Rules, 2018 (1.32 MB)
+
+Original: [[Statutes/central/2018-the-chartered-accountants-act-procedure-of-investigation-of-profession-800fb436c7-5efc63e3a4cf]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 4T
+
+4T. 44.fr 348(31).—44<=bi<, 4wft 4ffr fryfrrtr, 1980 (1980 47T 56) °cTPT 21 fr 44-4RT (4) 3frr STPT 21 *4 fr 44-4HT (2) 3fr TT-4RT (4) 47 4PT Tffr STFT 38 47 fr 34-444 (2) (4) sfr 44 (4) 444 444 STfrfr 47 44T4 47fr |TT 44'frl frfr (^447 3fr 344 314MH 4? 3M4Ur 3ffT 4T44T 47 4f44T) frPT, 2007, 44 sftr 4fr-T4 4fr 47 frTT frp 44Trft # 3pfr: -
+1. (1) 44 frfrf 44 4T44 4T4 47Pfrf frfr (^447 3T4 3T4T 3144H 47 3Jr^qu| 3fr Hh4| ^7 44T44 fr 4f4>4T) f444, 444 frw, 2018 | I
+(2) 4 O4M4 4 4447 44444 f^fr 44 444 4PT I
+2. 44frr fr (4f447 sfrr 344 3T44R 47 3lfrqu| sfr 4T44T 47 44414 yrffrrT) frT4, 2007, 47 f444 17 4, 44-f444 (1), "4T4 444 3TST4 sfr eqpp? 37 p>jpr rp; ^fpr 744' 747 ^|IM|||
+44. 4. 1/12/2007-34#.75ff.*ft7*l f t3nf 3T^4T4 314J4M, 4547 4^4 frw; 434 f444 4T74 47 44444, WJF4, 4T4 II. *44 3, 44-W (i) 4 3rf^J44T frs4T TTT.44.fr. 111 (4), 4#P4 27 44 c 7), 2007 £RT Wlfr frfrTT 44T 4T sfr 45dT447fT 49444 3Tfr?J44T 4W
+4T. 47T.fr. 314(4), 4frP4 23.04.2015 £F4 ffrTT 44TI OX GI/ OI (I)
+MINISTRY OF CORPORATE AFFAIRS
+NOTIFICATION New Delhi, the 9th April, 2018 G.S.R. 348 (E).—In exercise of the powers conferred by clauses (c) and (d) of sub-section (2) of section 29A read with sub-section (4) of section 21 and sub-sections (2) and (4) of section 21B of the Chartered Accountants Act, 1949 (38 of 1949). the Central Government hereby makes the following rules further to amend the Chartered Accountants (Procedure of Investigations of Professional and Other Misconduct and Conduct of Cases) Rules. 2007, namely:-
+1. (I) These rules may be called the Chartered Accountants (Procedure of Investigations of Professional and Other Misconduct and Conduct of Cases) Amendment Rules, 2018
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. In the Chartered Accountants (Procedure of Investigation of Professional and Other Misconduct and Conduct of Cases) Rules. 2007, in rule 17. in sub-rule (1), for the words “five thousand rupees”, the words “ten thousand rupees" shall be substituted. F.No. 1/I2/2007-IGC/PI1 ANURAG AGARWAL, Jt. Secy. Note: The principal rules were published in the Gazette of India, Extraordinary. Part II. Section 3, Sub-section (i) vide notification number G.S.R. I 12(E), dated the 27'1’ February, 2007 and subsequently amended vide notification numbers G.S.R. 226(E). dated the 22nd March. 2011 and G.S.R. 141(E), dated the 4,h March. 2014. arffcRJPTT PI.4T.Pl. 349(30.—f^tp H-P-H, PTT? pRtfppr, 1949 (1949 f 38) ft tpt 21 ft PT-TPT (4) TP TFT 21 P ft TT-TPT (2) PF Tjq-.ypT (4) f TPT TtfrT TPT 29 ft TT-TPT (2) f PT (T) PF PT (P) pFT TTP ^rfpPT f TTPT TFP ^TT, PTPT l P.I did (^ffp 3TP 3FT TPPP f 3P4MU| 3TP TIHP^ f TPTPP ft Uff 4I) fFPT, 2007, PT TP TPIPP TPP f^pT fpFT PTTft t 3pifr(: -
+1. (1) TP PP-lHl TT ffpT PTT PTT# 'npiPPP (^fpT TP 3PT TPPF f PPPP 3Tp HI HPT f HPIPd ft TffPT) TPPT, fftUP fPPT, 2018 £ I
+(2) f f Tpf TFPTP ft fpfP ft TPT pff I
+2. PTdf N+l j2d (^PT fP PPT PPPP f 31AM<J| PP TTTPT f PPIPP ft yfsMl) f^PT, 2007, f fFPT 17 f, FT-TPPT (1) T, "TTP TPF WT" P8P PP PTTP f ’PTT T7", "FT FTP PTT" PTTPH tt. t. 1/12/2007- sni.ft.’ft.tftarf PpPPT 3PJ4IP, T^P Tfpp ftPTP: TP fpFT TFT f PPTP, PTTTPP, TTP II, PP 3.PT-PP (i) T pfr^PPT FFPT TT.FT.ff. 112(P), pfk 27 TTP^t, 2007 TFT TPlf^Fr ffPT W >TT3jk PPTFpft Tartar pf^PjFFT TFPTPT TT.PT.ff. 226(P), PT^FF 22 TTP, 2011 pfc TT.PT.ff 141 (P), PT^tP 04.03.2014 TPT ffPTPPTI 4n 11-7 3(i) 'HKd 471: 3777T4TRT 3
+NOTIFICATION New Delhi, the 9 April, 2018 G.S.R. 349(E).—In exercise of the powers conferred by clauses (c) and (d) of sub-section (2) of section 38A read with sub-section (4) of section 21 and sub-sections (2) and (4) of section 21B of the Cost and Works Accountants Act. 1959 (23 of 1959), the Central Government hereby makes the following rules further to amend the Cost and Works Accountants (Procedure of Investigations of Professional and Other Misconduct and Conduct of Cases) Rules, 2007, namely:-I- (I) These rules may be called the Cost and Works Accountants (Procedure of Investigations of Professional and Other Misconduct and Conduct of Cases) Amendment Rules, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. In the Cost and Works Accountants (Procedure of Investigation of Professional and Other Misconduct and Conduct of Cases) Rules. 2007. in rule 17, in sub-rule (I), for the letters and figures “Rs. 1000”, the words “ten thousand rupees” shall be substituted. IF. No. 1/12/2007-IGC/PI ANURAG AGARWAL, Jt. Secy. Note:The principal rules were published in the Gazette of India. Extraordinary, Part II. Section 3. Sub-section (i) vide notification number G.S.R. 113(E), dated the 27lh February. 2007. 3fPl d i 4n.44.fr. 350(3i).—ffhr 4K+K, rrrt 3tR wf ^IMIH 1959 (1959 38) ^t ottt 21 ^t 3tr(4) strtert ?rWfr trtrt4R4ttrrt 3tr4^4 (^47 3fk 3R4 srrtr4? ^qui str HUM I T -H4H4 ff srf^RTT) pRRT, 2007, 44 3TR RSffSET 4RR PfR PyPlf^d PpRT cRTTcft | 31^: -^4 UpPTT) pRRT, H?fhRT PPRT, 2018 | I
+(2) 4 RWTd 4 744? 44444 ^t fWPr 44 444 4RT I
+2. 4RT4 3TR 4474 4RT4T4 (^47 4R 3R4 3RT4R’ 4? 3RWI 3TR 4RR4 47 44Hd ^t 4TCT) pRRT, 2007, pRRT 17 4, RR-pRRT (1) 4, " 44? 44R 74TT" 3TSR- 3TR 3444 47 44T4 4^, "44 44R R4T ^|U,4II
+44. 4. 1/12/2007- 3TTf.3ff.4t. /ffsTlf 3RRT4 3T44T4, 4^ 4pf4 pRPT: ^4 f444 4R4 47 Wf, 3T4T4T44, 4T4 II, *47 3, 74-744 (i) 4 4Wp34T HW 4T.44.f. 113(3T), dl’Q'sl 27 4)<4/I, 2007 4R4 444pRT fW 44T 4T I
+NOTIFICATION New Delhi, the 9th April, 2018 G.S.R. 350(E).—In exercise of the powers conferred by clauses (c) and (d) of sub-section (2) of section 38A read with sub-seclion (4) of section 21 and sub-sections (2) and (4) of section 21B of the Company Secretaries Act, 1980 (56 of 1980). the Central Government hereby makes the following rules further to amend the Company Secretaries (Procedure of Investigations of Professional and Other Misconduct and Conduct of Cases) Rules, 2007, namely:-
+1. (1) These rules may be called the Company Secretaries (Procedure of Investigations of Professional and Other Misconduct and Conduct of Cases) Amendment Rules, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. In the Company Secretaries (Procedure of Investigation of Professional and Other Misconduct and Conduct of Cases) Rules, 2007, in rule 17, in sub-rule (I), for the letters and figures “Rs.5000”, the words “ten thousand rupees” shall be substituted. F. No. 1/12/2007-IGC/PI ANURAG AGARWAL, Jt. Secy. Note: The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i) vir/e notification number G.S.R. 111(E), dated the 27'1' February. 2007 and subsequently amended vide notification number G.S.R. 314(E). dated the 23rd April. 2015.
+SARVESH KUMAR
+KUMAR SRIVASTAVA ♦O ' O'
+
+**Citation candidates**
+
+- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 21B]]
+- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 21B]]
+

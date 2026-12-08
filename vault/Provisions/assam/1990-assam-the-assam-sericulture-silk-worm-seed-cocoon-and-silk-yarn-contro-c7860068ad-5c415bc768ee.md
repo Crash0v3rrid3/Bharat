@@ -1,0 +1,47 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1990-assam-the-assam-sericulture-silk-worm-seed-cocoon-and-silk-yarn-contro:5c415bc768ee"
+source_text_sha256: "5c415bc768ee942bc6f0f462259139eab3df19f60e4735064ac9c06171b31b53"
+---
+
+# The ASSAM SERICULTURE (SILK-WORM SEED, COCOON AND SILK YARN CONTROL) ACT, 1987
+
+Original: [[Statutes/assam/1990-assam-the-assam-sericulture-silk-worm-seed-cocoon-and-silk-yarn-contro-c7860068ad-5c415bc768ee]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 10
+
+10. Power of iQspcctio.—(1) The licencing authority or any officer authorised by the licencing authority in writing on his behalf may with a view to securing com pliance with this Act or with any rules or order made thertunder:-- ·
+(a) Require any person licensed under this Act to furnish such information as may be specified.
+(b) Inspect or cause to be inspected any return document or account book in the possession of a person, licensed under this Act. ( c) at All reasonable -times enter and inspect any land, building, vessel, vehicle_ or plac~ or a person licensed under this Act.
+(d) At all reasonable times enter and search any land, building, vessel, vehicle or place wherein or in any part of which silkworm seed or cocoon or silk yarn is stored or is being transported, and seize or authorise any person to seize any silk worm seed or cocoon or silk yarn inclu ding any vessel, receptacle, apparatus, packages or covering in which such seed o.r cocoon or silk yarn is contained if the licencing authority has the konwledge or information given by any p~rson and taken down by him in writing that a contravention of this Act or of any rule SAM GAZETTE. EXTRAORDINARY, AUG. S, or order made thereunder has been or is being committed by a person licensed under this Act. (~) Every owner, occupier or other person in charge of any suc'h -land, building, vessel, vehicle or place ~hall give all reasonable facilities to the licencing authority or the officer aforesaid in carr ying out his inspection under this section.
+
+## Provision 11
+
+11. Penalties.—Any person who contravenes or fails to com-ply with all or any of the provisions of this Act or any rule or order made there under shall be punishable with imprisonment which may extend to 3 months or with fine which shall not be less than five hundred rupees but shall not exceed one thousand rupees or both. The court trying any such contravention may direct that silkworm seed or cocoon or silkyarn or any vessel, receptacle, apparatus, package or covering containing the sam·e in respect of which the court is satisfied shall be forfeited to Government.
+
+## Provision 12
+
+12. Compoun ding of offences.—(1) The Director or such officer as may be prescribed, may-
+(a) accept by way of composition, from any person who committed or in respect of whom it can be reasonably inferred that he has committed, any offence under the provisions of this Act or the rules made thereunder, such sum of money not excee ding tLc amount of fine payable for such offences as may be determined by the Director or sucJ-1 officer, ' (b; in all cases in which any property has been seized and is liable to confiscation under this Act, shall be released on pay men t of the value thereof as estimated by the Director or such officer.
+(2) On payment by such person the sum of money under sub-section (1) the person, if in cus tody, shall be set at liberty, and all the properties ======================~===========:::::::::: HE ASSAM GAZETTE. EXTRAORDINARY. AUG., seized may be released and no proceedings shall be instituted against such e•rson in any criminal court. If any proceedings ill; any criminal court have been instituted against sach person in respect of the offence the a.cceptance of composition shall be deemed to amount to an acquital, and in no case any further proceedings shall be taken ci.gainst such person or p1·operty, with reference to the same act or in respect of the same offence. s 13. No prosecution shall be instituted under for S ect. 0n l l. wi. t h out t h e previ. ous sanction of the Director. s -. ( ) Where a person committing any offence, ~a- punishable under this Act ' or any rule or order made thereunder is a Company or '1.n Association or a body of persons, whether incorporated or not every Director, Manager, Secretary, Agent or other officer or person concerned with the Management thereof, shall, unless he proved that the offence was committed without his knowledge or that he exercised all due deligence to prevent its commis1ion, be deemed to be guilty of such offence. Offences by companies:-
+(2) Where an offence under this Act has been committed by a company registered under the Com panies Act, 1956 every person who, at the time of offence was committed, was incharge of, and was responsible to the company for the conduct of the business of the company as well as the compariy, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
+Provided that nothing in this sub-section render any such person liable to any punishment if he · proves that the offence was committed without his knowledge or that he exercised all due deligence to prevent the commission of such offence. THE ASSAM GAZETTE, EXTRAORDINARY, AUG.,
+(3) Notwithstanding anything in sub-section ~l), where an offence under this Act has been commit ted by a company and it is proved that the offence has been committed with the consent or conni vance of or is attributable to any neglect on the part of any Director, Manager, Secretary o.r other to officer of the company, shall also be deemed be guilty of that offence and shall be liable to be pro ceeded against and punished accordingly. EXPLANATION For the purpose of this Section:-
+(a) ''Company" means anybody corporate and includes a firm or other association of individu als and-
+(b) "Director" in relation to a firm means a partner in the firm. Suscpaenncseilolan- 15 · (1) The Director if satisfied that any person t!on of holding a licence under this Act, has contravened icence. the provisions of this Act or the rules made there under or any other terms and conditions of the licence may, without prejudice to any punishment under Section 11, after giving the person concerned an opportunity of being heard, suspend or cancel the licence granted to such person. ( ) Any person aggrieved by the order of sus pension or cancellation of licences, may appeal to the Government within such time and such manner, as may be prescribed, and the decision of the Go vernment on such appeal shall be final. and.shall lie against officer or servant of the Go servanta- vernment for any act done or purporting to be done under thts Act without the previous sanction of the Government.
+(2) No officer or servant of the Government shall be liable in respect of any such act in any civil or criminal proceedings, if the act was done in good faith in the course of the execution of duties or the discharge of functions imposed by or under this Act.
+
+## Provision 17
+
+17. Exemption.—Nothing contained in this Act shall apply to any places where silkworm are reared and silk yarn produced by any Department of Government.
+18. (1) The Government may by nodftcation in t e 0 eta Gazette, make rules to carry out t e purposes of this Act.
+(2) In particular and without prejudice to the generality of the foregoing power, such rules may provide for:-
+(a) The fr,rm and manner in which applications for licences may be made and the fees for the grant of such licence.
+(b) The terms and conditions which may be included in any Hence as well as the grant of duplicate lieences and the renewal of licences and the fees for the same.
+(c) Apper ls from any order under this Act, the authority to whc m such appeals shall lie the time within whiclr such appeals shall be made and the procedure for dealing with such appeals. Cd) The manner of constituting the market committees ard the powers, functions and duties of such committ ·~es and the Market Officer and the sitting fee ai.d other allowance payable to the members of t! c committees.
+(e) The of the silkworm setd or co coons and siJkyc1rn or tJ•.e vr ssel, receptacle, appa ratus, packag1_ or covering cc ntaining the same. ( f) The:market fee payable by the rearers and the licenced b:;.yers in respect of cocoons and silk yarn sold and pmchased in the markets, such fee not exceeding two percent of the price amount of SSAM GAZETTE, EXTRAORDINARY ALO., the cocoons and silk-yarn and the purposes for which the fees may be utilised.
+(3) Every rule under this Section sh<>.11 be laid as soon as may be after it is made befnre the Assr.m Legislative Assembly while it is in Sessh n for a total period' of 14 days which may be comprisl d in one Session or two successive Sessic, ns, <'.nd if before the expiry of the Sefsion in which ic is so laid or the Session immediately falling, the Assam Legislative As1embly agiee 1n making any modifi cation in the Rule and the Assam Legislative Assem bly agree th~t the Rules ~hould not be made, the rule shall thereafter have effect only in such mo dified form or no effect as the cr.se may be, 2.nd any such modification or annulment shall be witLout prejuJice Ly the validity of anything previously done under that rule. K. LASKAR. Sccr~tary to the Govt. of Assam, Le gisla ti vc Department·
+

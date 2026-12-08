@@ -1,0 +1,28 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2018-bihar-the-bihar-appropriation-no-2-act:d97ede6777d4"
+source_text_sha256: "d97ede6777d4a40b9482da0571c5ba718bdc6abea76d37f9627832547421b2eb"
+---
+
+# The BIHAR APPROPRIATION (No.-2) ACT, 2018
+
+Original: [[Statutes/bihar/2018-bihar-the-bihar-appropriation-no-2-act-5e4ebb3db2-d97ede6777d4]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. Short title, extent and commencement.—(1) This Act may be called the Bihar Appropriation (No.-2) Act, 2018.
+(2) It shall extend to the whole of the state of Bihar.
+(3) It shall come into force with effect from 1st April 2018.
+
+## Provision 2
+
+2. Withdrawal of Rs. 177533,28,58,000 (One Lakh seventy seven Thousand five Hundred thirty three Crore twenty eight Lakh fifty eight Thousand) out of the Consolidated Fund of the State of Bihar for the year ending on the 31st March 2019.—From and out of the Consolidated Fund of the Bihar, there may be paid and applied amount not exceeding those mentioned in column 6 of the Schedule amounting in the aggregate to the sum of Rs. 177533,28,58,000 (One Lakh seventy seven Thousand five Hundred thirty three Crore twenty eight Lakh fifty eight Thousand), only towards defraying the several charges which will come in course of payment during the year ending on the thirty first day of March 2019, in respect of the services specified in column-2 of the Schedule.
+
+## Provision 3
+
+3. Appropriation.— The amount authorized to be paid and applied from and out of the Consolidated Fund of the State of Bihar by this Act shall be appropriated for and in respect of the services and purposes mentioned in the Schedule in relation to the year ending on the thirty first day of March,2019. Schedule (See Sections 2 and 3) 3 4 5 6 Revenue 27,01,77,93,000 0 27,01,77,93,000 Capital 48,00,00,000 0 48,00,00,000 Revenue 7,18,50,96,000 0 7,18,50,96,000 Revenue 7,66,93,42,000 0 7,66,93,42,000 Capital 31,93,67,35,000 0 31,93,67,35,000 Revenue 3,55,17,84,000 0 3,55,17,84,000 Capital 19,73,14,000 0 19,73,14,000 Revenue 0 20,07,43,000 20,07,43,000 Revenue 1,08,89,54,000 0 1,08,89,54,000 Revenue 36,73,73,000 0 36,73,73,000 Revenue 1,39,11,86,000 0 1,39,11,86,000 Revenue 7,32,47,24,000 0 7,32,47,24,000 Capital 74,03,75,000 0 74,03,75,000 Revenue 44,42,55,11,000 0 44,42,55,11,000 Capital 58,15,10,80,000 0 58,15,10,80,000 Revenue 15,12,01,14,000 0 15,12,01,14,000 Capital 12,50,00,000 0 12,50,00,000 Revenue 2,70,38,93,000 7,75,18,15,000 10,45,57,08,000 Capital 44,50,00,000 0 44,50,00,000 Revenue 0 1,07,63,49,64,000 1,07,63,49,64,000 Capital 0 73,26,41,24,000 73,26,41,24,000 Revenue 1,58,16,40,20,000 12,40,97,000 1,58,28,81,17,000 Schedule (See Sections 2 and 3) 3 4 5 6 Revenue 99,54,39,55,000 0 99,54,39,55,000 Capital 1,00,00,000 0 1,00,00,000 Revenue 1,54,63,98,000 0 1,54,63,98,000 Revenue 13,47,07,21,000 0 13,47,07,21,000 Capital 40,30,83,000 0 40,30,83,000 Revenue 3,58,03,89,000 0 3,58,03,89,000 Capital 55,04,80,000 0 55,04,80,000 Revenue 66,98,59,24,000 0 66,98,59,24,000 Capital 10,95,22,28,000 0 10,95,22,28,000 Revenue 3,16,85,53,73,000 0 3,16,85,53,73,000 Capital 4,40,10,02,000 0 4,40,10,02,000 Revenue 82,51,95,63,000 0 82,51,95,63,000 Capital 3,63,69,99,000 0 3,63,69,99,000 Revenue 6,07,94,37,000 0 6,07,94,37,000 Capital 14,10,00,000 0 14,10,00,000 Revenue 2,35,08,83,000 0 2,35,08,83,000 y Revenue 1,75,13,66,000 0 1,75,13,66,000 Capital 60,00,00,000 0 60,00,00,000 Revenue 7,21,97,05,000 0 7,21,97,05,000 Capital 20,00,01,000 0 20,00,01,000 Revenue 8,87,20,29,000 0 8,87,20,29,000 Revenue 0 1,55,27,01,000 1,55,27,01,000 Revenue 51,44,44,000 0 51,44,44,000 Revenue 1,97,76,35,000 0 1,97,76,35,000 Capital 2,40,00,00,000 0 2,40,00,00,000 Revenue 1,92,74,000 0 1,92,74,000 Schedule (See Sections 2 and 3) 3 4 5 6 Revenue 1,75,24,66,000 1,14,34,000 1,76,39,00,000 Revenue 6,39,95,64,000 6,19,06,000 6,46,14,70,000 0 0 0 Revenue 0 24,45,78,000 24,45,78,000 Revenue 5,71,42,05,000 0 5,71,42,05,000 Capital 12,48,26,52,000 0 12,48,26,52,000 Revenue 9,06,92,33,000 0 9,06,92,33,000 Capital 21,25,84,00,000 0 21,25,84,00,000 Revenue 12,02,57,45,000 0 12,02,57,45,000 Capital 93,05,97,00,000 0 93,05,97,00,000 Revenue 1,84,75,23,000 0 1,84,75,23,000 Revenue 12,18,15,36,000 0 12,18,15,36,000 Capital 2,00,00,000 0 2,00,00,000 Revenue 7,01,46,28,000 0 7,01,46,28,000 Capital 27,95,23,000 0 27,95,23,000 Revenue 14,15,91,83,000 0 14,15,91,83,000 Capital 54,73,21,00,000 0 54,73,21,00,000 Revenue 1,53,20,03,62,000 0 1,53,20,03,62,000 Capital 1,51,01,00,000 0 1,51,01,00,000 Revenue 1,50,56,86,000 0 1,50,56,86,000 t Capital 94,00,00,000 0 94,00,00,000 Revenue 13,82,44,46,000 0 13,82,44,46,000 Capital 4,00,00,000 0 4,00,00,000 Revenue 1,22,89,91,000 0 1,22,89,91,000 Schedule (See Sections 2 and 3) 3 4 5 6 Revenue 45,44,74,000 0 45,44,74,000 Capital 1,08,01,21,000 0 1,08,01,21,000 Revenue 79,69,08,000 0 79,69,08,000 Capital 43,00,00,000 0 43,00,00,000 Revenue 44,13,58,67,000 0 44,13,58,67,000 Revenue 10,42,46,44,000 0 10,42,46,44,000 Capital 24,54,91,70,000 0 24,54,91,70,000 Revenue 3,74,98,74,000 0 3,74,98,74,000 Capital 1,55,40,00,000 0 1,55,40,00,000 Revenue 66,46,23,90,000 0 66,46,23,90,000 Capital 1,93,58,22,000 0 1,93,58,22,000 tal Revenue 125524,46,11,000 11758,22,38,000 137282,68,49,000 Total Capital 32924,18,85,000 7326,41,24,000 40250,60,09,000 Grand Total 158448,64,96,000 19084,63,62,000 177533,28,58,000 By order of the Governor of Bihar,
+SURENDRA PRASAD SHARMA, Secretary to the Government. ebsite: http://egazette.bih.nic.in
+

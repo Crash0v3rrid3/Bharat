@@ -1,0 +1,27 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1965-west-bengal-the-west-bengal-appropriation-no-2-act:db3190c4c3bc"
+source_text_sha256: "db3190c4c3bc315dded0c4a8ab9bfd3020bf227c116e903e9427247959bb50c1"
+---
+
+# The West Bengal Appropriation ( No. 2 ) Act, 1965
+
+Original: [[Statutes/west-bengal/1965-west-bengal-the-west-bengal-appropriation-no-2-act-8a0df0987e-db3190c4c3bc]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. Short title.—This Act may be called the West Bengal Appropria-tion (No. 2) Act, 1965.
+
+## Provision 2
+
+2. Issue of Rupees 38,68,13, 321 out of the Con- solidated Fund of West Bengal for the year 1964-65. Appropria- tion.—From and out of the Consolidated Fund of West Bengal there may be paid and applied sums not exceeding those specified in column 3 of the Schedule amounting in the aggregate to the sum of rupees thirty-eight crores. sixty-eight lakhs, thirteen thousand and three hundred and twenty-one towards defraying the several charges which will come in course of payment during the year ending on the thirty-first day of March, 1965, in respect of the services and purposes specified in column 2 of the. Schedule.
+3. The sums authorised to be paid and applied from and out of the Consolidated Fund of West Bengal by this Act shall be appropriated for the services and purposes expressed in the Schedule in relation to the year ending on the thirty-first day of March, 1965. 'The West Bengal Appropriatio,n, (No.'.2) Act, 1968. West Ben. Act (Schedule.)
+SCHEDULE. (See sections 2 and 3.) 8unas not exceeding Grant Service's' and purposes. Voted by the Charged on the Total. No. Assembly.(cid:9) Fund. Rs: • Rs. Rs. 1(cid:9) 47-Taxes on Income other than 22,000 22,000 CorpOration Tax. 2(cid:9) 9—Land Revenue 66,000 66,000 3(cid:9) 10--State Excise Duties 4,84,000 4,84,000 6 12—Sides Tax 1,23,000 1,23,000 6 13—Other Taxes and Duties 1,05,000 1,05,000 7 14--Stamps 1,73,000 1,73,000 8(cid:9) 15-41egiStratiOn Fees 3,87,600' 3,87;600 11(cid:9) 18--Parliament, State and Union 1,91,000 36,000 9,27,000 Territory Legislatures. 12(cid:9) 19—General Administration 32,75;000 81,000 33,56,009 13(cid:9) 21—Administration of Justice.. 11,45,000 2,95,009 14,40,000 14 22--Jails 20,34,000 20,34,000 16 23—Police 2,21,48,000 8,04,100 2,24,52,100 17 26—Miscellaneous Departments— 92,57,000 2,000 92,59,000 Excluding Fire Services. 18 27—Scientific Departments 1,000 1,000 19 28--Education 4,20;46;000 4,20,46,000 20 29—Medical 55,74,000 6,500 55,80,500 21, 30--Public Health 2,090 2,000 22 31—Ag,rioulture—Agriculture 601 601 24 23—Animal Husbandry 1,441 1,441 26 95A—Capital Outlay en Consumer 6,15,000 6,15,000 - Co-operatives. r 35—Industries—Industries 93,638 93,639 26 96—Capital Outlay ©n Industrial J Development. (cid:9) Total—Grant No. 26.. 93,638 93,630 The f est./lengal Appropriat7on (No. 2) Act, 196,5. 1/1 of 1965.1 (Sc110241.) 1 2 3 Sams not exceeding Grant: Services and purposes. No: Voted by the Charged on the Legislative iConsolidated T taL Assembly.(cid:9) Fund. Rs.(cid:9) h (cid:9) Ils. Rs. 27 36—Industries—Cottage 1,449 1,44 Industries. • 28 35--Industries--Cinchona(cid:9) • • 3,12,000 3,12,000 31 39—Miscellaneous Social and 3,80. 8,000 Developmental Organisations —Welfare of Scheduled Tribes and Castes and Other Backward Classes. • 32 39—Miscellaneous Social and 18,90,000 18,90,000 Developmental Organisations —Excluding Welfare of Scheduled Tribes and Castes and Other Backward Classes. 33 42—Multipurpose River Schemes 1,98,23,000 1,96,23,000 34 50—Public Works 2,29,84,000 2,909 2,29,86,090 5IA—Greater Calcutta Develop. meat Scheme. 34A 1,46,12,000 1,46,12,094 106A—Capital Outlay on Greater. Calcutta Development Scheme. TOtal—Grant No. 34A. 1,46,12,000 ' 1,46,12,000 36(cid:9) 53L—Ports and Pilotage 5,11,000 5,11,000 37(cid:9) 64,—Famine Relief 2,47,29,000 2.47,29,000 38(cid:9) 65—Pensions and Other Retire- 29,999 20,000 ment Benefits.
+
+## Provision 4
+
+4. 0(cid:9) 66—Stationery and Printing 2,48,000 2,48,000 ' 4i"(cid:9) 70—FOrieSt ' 2,900 2,000 a 71—Miscellaneous— 39,40,000(cid:9) 38,09 39,66,000 Contributions. f 71—Miscellaneous—Other Miscellaneous Expenditure. 3,24,999 3,24,000 1 109 —Capital Outlay on Other L •(cid:9) Works. Total—Grant No. 43... 3,24,999 3,24,000 (cid:9)(cid:9) (cid:9) 4 Th rest Berved Aenymprica—tp o n (N.. 2) Ad, 190. Mee Bee. Act VI et tees.) (&laka& ) I 3 Snore not exceeding Grant Services sad purpneea. No. Voted by the !Charged on the Legislative Consolidated Total. Assembly.(cid:9) Fond. Ile. I 7I—ilisnaBanaoug--Bxpenditure on displaced persons. 109—Capital Outlay on Other Works—Expencliture(cid:9) on 44 displae.ed persons. 1,20,68,000 1,20,68,000 Loans and Advances by State and Union Territory Govern-ments—Loans and Advances to displaced. persona. Total—Giant No. 44 1;20,0,000,20,68,000 46 78--Pre-partition payments.. 26,000 26,000 49 103—Capital Outlay on Public 2,96,000 2,90,000 Works.. 50 124—Capital Outlay on &heroes 18,41,05,00 12,000 18,41,17,000 of Government Trading. Public Debt Floating Debt 1,26,12,000 1,26,12,000 ij Loans from Central Govern-ment (excluding loans for Community Development Projects, etc., and displaced persons).(cid:9) J Total—Grant No. 51 1,26,12,000(cid:9) 1,26,12,000 Grand Total(cid:9)..(cid:9) 37,26,28,601 3,41,84,720(cid:9) 38,68,13,321 WBC4P-65/66-2019A-514
+

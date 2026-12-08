@@ -1,0 +1,22 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2019-chhattisgarh-the-chhattisgarh-appropriation-no-1-act:7bb6a86dd87f"
+source_text_sha256: "7bb6a86dd87f10a3373cd5d56db3fbcab3b5f920c89914bcb1e7147c4613770a"
+---
+
+# The Chhattisgarh Appropriation (No.1) Act, 2019
+
+Original: [[Statutes/chhattisgarh/2019-chhattisgarh-the-chhattisgarh-appropriation-no-1-act-d2fc9cf1df-7bb6a86dd87f]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 2
+
+2. Rs. 00 t of ted tate cial.—From and out of the Consolidated Fund of the State ofChhattisgarh there may be paid Issue of and applied sums not exceeding those specified in column (3) of the Schedule, including the sums specified in column (3) of the Schedule of the Chhattisgarh Appropriation Act, 2019, amounting in the aggregate to the sums of Ten Thousand Fund of the Three Hundred Ninty Five Crore Fifty Eight Lakh Twenty Five Thousand Four Hundred for the Fina Rupees towards defraying the several charges which will come in the course of payment during the financial year 2018-2019 in respect of services specified in column (2) of the Schedule.
+3. The sums authorised to be paid and applied from and out of the Consolidated Fund of Appropriation. the State of Chhattisgarh by this Act, shall be appropriated for the services and purposes expressed in the Schedule in relation to the said financial year.
+THE SCHEDULE (See Section 2 and 3) No.of Services and Sums not exceeding Vote purposes Voted by the Charged on Total Legislative Consolidated Assembly Fund
+(1) (2) (3) Rs. Rs. Rs. 01 General Administration Revenue 7,30,00,000 0 7,30,00,000 02 Other expenditure pertaining Revenue 95,00,000 0 95,00,000 to General Administration Department 03 Police Revenue 100 0 100 Capital 100 0 100 04 Other expenditure pertaining Revenue 2,00,00,000 0 2,00,00,000 to Home Department 06 Expenditure pertaining Revenue 12,23,54,85, 100 0 12,23,54,85,100 to Finance Department 07 Expenditure pertaining Revenue 2,50,200 0 2,50,200 to Commercial Tax Department ( )
+(l) (2) (3) Rs. Rs. Rs. 10 Forest Revenue 0 28,11,000 28,11,000 Capital 12,00,00,000 0 12,00,00,000 12 Expenditure pertaining to Revenue 32,90,00,000 0 32,90,00,000 Energy Department 13 Agriculture Revenue 20, 10, 14,03,000 0 20, l 0, 14,03,000 14 Expenditure pertaining Revenue 76,60,00, l 00 0 76,60,00, l 00 to Animal Husbandry Department 16 Expenditure pertaining to Revenue 24,27,000 0 24,27,000 Fisheries Department 17 Co-operation Revenue 15,02,00,00,000 0 15,02,00,00,000 Capital 98,00,00,100 0 98,00,00, l 00 21 Expenditure pertaining to Capital 50,00,000 0 50,00,000 Housing and Environment Department 23 Water Resources Capital 100 0 100 Department 26 Expenditure pertaining to Revenue 100 0 100 Culture Department 27 School education Revenue 5, 75,90,40,000 0 5,75,90,40,000 29 Administration of Justice Revenue 300 0 300 and Elections 30 Expenditure pertaining to Revenue 0 14,52,000 14,52,000 Panchayat and Rural Capital 25,00,00,000 0 25,00,00,000 Development Department 32 Expenditure pertaining to Revenue 60,00,00,000 0 60,00,00,000 Public Relations Department 33 Expenditure pertaining to Revenue 6,76,21,00,000 0 6,7 6,21,00,000 Tribal Welfare Department 39 Expenditure pertaining to Revenue 1,53,90,000 0 1,53,90,000 Food, Civil Supplies and Consumer Protection Department 41 Tribal Areas Sub-plan Revenue 28,07,43,33,200 0 28,07,43,33,200 Capital 33,24,37, 100 0 33,24,37,100
+(5) (I) (2) (3) Rs. Rs. Rs. 44 Expenditure pertaining Revenue 100 0 100 to Higher Education Department 58 Expenditure on Relief on Revenue 500 0 500 account of Natural Calamities and Scareity 64 Scheduled Caste Sub Revenue 7,30,95,96,100 0 7,30,95,96,100 Plan. Capital 6,00,00,000 0 6,00,00,000 66 Welfare of Backward Revenue 8,88,26,000 0 8,88,26,000 Classes and Minorities 67 Public Works-Buildings Capital 100 0 100 69 Expenditure pertaining to Revenue 2,I0,32,73,000 0 2,10,32,73,000 Urban Administration and Development Department-Urban wellfare 71 Electronics and Information Revenue 100 0 100 Technology Department 80 Financial assistance to Revenue 2,16,37,00,000 0 2,16,37,00,000 Three tier Panchayati Raj Institutions. 81 Financial assistance to Revenue 70,47,00,000 0 70,47,00,000 Urban bodies Capital 6,61,00,000 0 6,61,00,000 Total- Revenue 1,02,13,80,24,900 42,63,000 1,02, 14,22,87,900 Capital 1,81,35,37,500 0 1,81,35,37,500 Grand Total 1,03,95,15,62,400 42,63,000 1,03,95,58,25,400
+

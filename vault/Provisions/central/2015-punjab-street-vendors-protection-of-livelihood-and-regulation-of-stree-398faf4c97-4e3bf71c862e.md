@@ -1,0 +1,105 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2015-punjab-street-vendors-protection-of-livelihood-and-regulation-of-stree:4e3bf71c862e"
+source_text_sha256: "4e3bf71c862efab6487afa754e008b9a34470eabde48eb8795086b21e47469d3"
+---
+
+# Punjab Street Vendors (Protection of Livelihood and Regulation of Street Vending) (Maharashtra) Rules, 2015
+
+Original: [[Statutes/central/2015-punjab-street-vendors-protection-of-livelihood-and-regulation-of-stree-398faf4c97-4e3bf71c862e]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 3
+
+3. Serticn,s 4 and 36.—Age for street vending.· No person shall be issued a certificate of vending under section 4. unless he has completed the age of eighteen years.
+4. Appeal ftom decision of Town Vending Committee.- (1) Any person. who is aggrieved by any decision of the Town Vending Committee with respect to issue of certificate of vending under section 6 or cancellation or suspension of certificale of,ending under section 10, may file an appeat to the local authority concerned, in \Wiling by way of application, in Form I on plain paper, within a period of thi · days from the date of such decision.
+(2) A self attested copy of toe d. i:;:;iibn under appeal shall be annexed with the application of appeal by the a ''.>'- ant.
+(3) No appeal shall be entertai.-,<i!o by the local authority unless a fee of rupees fifty is deposited in cash in the office of the local authority against a receipt and a copy thereof is also annexed with the application of appeal.
+(4) Any appeal filed after the expiry of the stipulated period specified in sub­ rule ( 1) shall not be entertained:
+Provided that the local authority may, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time, entertain an appeal, after the expiry of the period stipulated for preferring appeal under this rule.
+(5) The appeal filed before a loca I authority under sub-rule ( 1) or entertained by a local authority under sub-rule (4) shall be disposed of by it within a period of thirty days from the datf, of receipt of such appeal:
+Provided that before dispo�ing of the appeal, an opportunity of hearing shall be provided to the appellan '..
+5. Dispute Redressal Committee.- (1) In each District. there shall be a Sections 20 committee to be known as the Dispute Redressal Committee consisting of illld.�I, the following·-
+(a);i Chairperson. wi has been a civil judge or a judicial magistrate;
+(b) two Members, on� a retired officer. who had experience of Sections20 and 36 s e rv i n g i n a M u n i c i;:, a l C o r p o r a t i o n o r a M u n i c i p a l C o u n c i l o r a Nagar Panchayat for at/east ten years and the second. a social worker. who had t�en doing social work for more than ten years, who are nominated as such by the Regional Deputy Director Urban Local Bodies concerned.
+(2) In each Municipal Corporation there shall be such number of Dispute Redressal Committees as may be determined by the Director from time to time keeping in view the density of population and the largeness of the area of that Corporation and all these Dispute Redressal Committees shall consist of the persons mentioned in sub-rule (1), and their jurisdiction shall be such as is determined by the Director:
+Provided that in the case of a Municipal Corporation, the persons mentioned in clause (b) shall be nominated by the Director.
+(3) A Street Vendor, who has any grievance or dispute, may apply. in writing, by way of application in Form Ii on plain paper, to the respective Dispute Redressal Committee.
+(4) On receipt of application 1.;.. der sub-rule (3), the Dispute Redressal Committee may provide an opportunity of hearing to the applicant and, if need be, also to the authority or· person against whom that grievance or dispute has been raised.
+(5) If need be, the cause and subject matter of the dispute may be physically verified by the Dispute Redressal Committee, either by deputing one of its members or by deputing an official of the local authority and the member or official so deputed shall submit his report to the Dispute Redressal Committee on the same day on which he was deputed or in case of failure to do so then definitely on the next day.
+(6) After considering the report submitted under sub-rule (5), the Dispute Redressal Committee shall redress the grievance or resolve the dispute to the best satisfaction of the appellant as per its ability and judgment immediately or not exceeding fifteen days from the receipt of the application under sub rule (3).
+6. Application against Ole decl;jion of Dispute Redressal Committee.­
+(1) Any person who is aggrieved by the decision of the Dispute Redressal Committee may prefer an appeal to' the local authority concerned within a period of thirty days of the said r.'JCiaion, in writing by way of application in Form IIl on a plain paper.
+(2) A self attested copy of the decision under appeal shall be annexed with the application of appeal by the appellant.
+(3) No appeal shall be entertained by the local authority unless a fee of rupees fifty is deposited in cash by the appellant in the office of the local authority against a receipt and a copy thereof is also annexed with the application of appea I.
+(4) Any appeal filed after the expiry of the stipulated period specified in sub­ rule ( 1) shall not be entertained:
+Provided that the local authority may, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time, entertain an appeal after the expiry of the period stipulated for preferring appeal under ' ' this rule.
+(5) The appeal filed before a loca; &uthorfty under sub-rule (1) or entertained by a local authority under sub-rq!e (4) shall be disposed of by it within a period of thirty days from the dale 'of r4ceipt of such appeal:
+Provided that before dispo�ing of the appeal, an opportunity of hearing shall be provided to the appellant.
+
+## Provision 7
+
+7. Section� 22. 23.34 and 36.—Manner of constitution, term and the Members of Town Vending Committees.- (1) Within the juri�; ·;!'.:tion of each local authority. there shall be a Town Vending Committee heal:ad by the Commissioner of the Corporation in the case of a Municipal Corporation and by the Executive Officer in the case of a Municipal Council or a Nagar Panchayat. as Chairperson
+(2) The tenure of the Town Vending Committee shall be for a period of five years:
+Provided that the tem, of the Town Vending Committee shall be eo­ terminus with the tenure of the local authority concerned:
+Provided further that after the expiry of the tenure of the Town Vending Committee or ihe temiination of the tenure earlier with the tennination of the tenure of the local authority. as the case may be. it would be reconstituted in the manner prescribed in this rule.
+(3) Besides its chairperson, the Town Vending Committee shall be constituted by the local authority concerned and shall consist of fifteen 1 members to be nominated by the ocal authority from amongst the following, namely:-1_,;(i) two persons out of the elected members of the local authority. to be elected by the �eneral house of the said local authority by show of hands in the presence of the Chai erson; '(ii) one person out of 'IA1 •. 1icipal Health Officers, Chief Sanitary Inspectors, Sanitary Inspectors or any other officials connected with sanitation of the said local authority; , (iii) one person out ot Police force or traffic police to be recommended by the District Police organization; Jw)' one person out of market associations or trader associations or other such associations, recommended by such associations; �f two persons out of Non Governmental organizations to be recommended by such organizations; ,.(vi) one person out of residents welfare associations or any such associations recommended by such associations;
+(yii)' one person out of banks or insurance companies, recommended by th.:.; bank authorities or insurance companies, as the case may be: , (viii) six representatives c:�+ of Street Vendors (two of which shall be women) having representation from scheduled castes, backward classes, d.is.fuled etc., which shall be elected in accordance with sub ·tlll.J (4).
+(4) The Street Vendors shall elect out of themselves such number of representatives as are mentioned in clause (viii) of sub-rule (3) as members of the Town Vending Committee by show of hands in the presence of the Chairperson of the Town Vending Committee or an officer deputed by him.
+(5) The meetings of the Town Vending Committee shall be held once in six months (in the months of January and July), but special meetings may be called by the chairperson at any time, if it is considered necessary.
+(6) The place for holding meetings of the Town Vending Committees shall be the office of the Chairperson.
+(7) The quorum for meetings of the Town Vending Committee shall be one/fourth of its total members.
+(8) The procedure for transaction of business in the meeting of the Town Vending Committee shall be such 'as may be decided by the Chairperson from time to time:
+Provided that any member of iile Town Vending Committee may raise o' any objection with the permission t;,e chairperson or may raise any issue for discussion, that too with the permission of the chairperson.
+(9) If the quorum, specified in sub-rule (7) is not complete in any meeting. ii shall be adjourned to any next date:
+Provided that no quorum shall be necessary for a meeting held for an adjourned meeting for want of quorum.
+(10) The decisions shall be taken by Town Vending Committee by majority of members present in the meeting.
+(11) The Chairperson and each member of Town Vending Committee shall be entitled to lumpsum amount of rupees five hundred per meeting of the Town Vending Committee, the expenditure whereof shall be borne by tho local authority
+8. Functions of the Town Vending Committee.- The functions of the Town Vending Committee shall be to.
+(a) conduct survey of street vendors within the area under its jurisdiction and subsequent survey to be carried out atleast once in every five years under section 3;
+(b) issue of certificates ot vending under section 4;
+(c) carry out draw of lots for issue of space for vending, if need arises under sub-s� _ \ion (3) of section 4;
+(d) issue of identity cam: to street vendors;
+(e) cancel certificate of vending, if necessary, under section 10;
+(f) make recommenda:.,ms to the local authority for identifi ca tion of 'no vending zones';
+(g) maintenance of record of street vendors; and
+(h) do any other function. which the local authority may assign to it.
+9. Temporary association of persons with Town Vending Committee. -(1} A Town Vending Committee may, with the consent of the chairperson, temporarily associate with itself any person, it may desire, for assistance or advice, for carrying out its functions property and adequately in accordance with provisions of the Act and these rules.
+(2) The person(s) temporarily associated under sub-rule (1) shall be paid similar amount as is paid to mem�rs of the Town Vending Committee under sub-rule ( 11) of rule 7 for alter.ding a meeting.
+10. Employees for Town Vendirig Committee. - (1) Every Town Vending Committee shall be provided s;;il number of employees from the local authority, as may be determine... by the Chairperson from time to time keeping in view the workload to be hi:. • 1dled by the Town Vending Committee.
+(2) The employees determined under sub-rule ( 1) shall be provided out of the existing strength of the employees of the local authority, who shall be paid salaries etc. out of the fund of the local authority.
+11. Maintenance of record of Street Vendors.- Every Town Vending Committee shall maintain up to date record of registered street vendors and street vendors to whom certificate of vending has been issued in a register containing serial number, name, father's name, address, mobile number etc, stall allotted, nature of business carried out, category of street vending, along with other such details of the street vendors as may be considered necessary, in a register to be maintained by it.
+(2) The register mentloned in sub-fule (1) shall be maintained in the office of Town Vending Committee and shall be open to inspection by the public.
+12. Returns.- Every Town Vendi11g Committee shall furnish the following i. ',!'.! returns to the State Government to the local authority within one month of closure of a financial year:-(i} the details of meetings helci, along'with proceedings of each meeting; and
+(ii) the details of the functions p;.:rfc,rmed during the financial year under review.
+13. Manner of publication of summary of scheme by local authority.­ The summary of scheme finalized and notified under section 38, besides its publication in two newspapers of Punjabi language having wide circulation in the locality, shall be notified at the notice board of the local authority.
+14. Interpretation and removal of difficulties.- For the purposes of interpretation of the provisions of these rules or removing any difficulty in implementing the provisions of these rules. the Director. in the case of a Municipal Corporation and respec,tive Regional Deputy Director of Urban Local Government in the case of �Aunicipal Councils or Nagar Panchayats shall be the authority to interpret orJ9 resolve the difficulty. FORM I see rule 4 APPLfCAT ION OF APPEAL No....... of...........• )()(}( Appellant Versus Respondent Particulars
+1. Name
+2. Age alongwith proof of date of birth
+3. Father's Name
+4. Residential Address
+5. Subject matter of appeal Prayer for relief Verification It is hereby certified that the above given particulars are correct and nothing has be.:n concealed therefrom. Date:................. Signature of the appellant Place:................ <JRM II see rule SJ BEFORE THE Dispute Redressal Committee-----·----------APPLICATION No................. of.............. xxx Versus YYV. Respondent I. I ••••••• I. I •• I I • •• I • • • • •I •••••• • • •••••••• I. I •••••••• Particulars
+1. Name
+2. Father's Name
+3. Residential Address
+4. Vending Certification No. and date of issue
+5. Nature of Street Vending activity
+6. Whether mobile ventior or stationery vendor
+7. Location of vending zone
+8. Sub j ect matter of dispute
+9. Brief facts leading to the application 1 O. Prayer for rellef Verification tt is hereby certified ti 1at the above given particulars are correct and nothing has been concealed therefrom. C>cl.tf:!i:............... Signature of the applicant Place:.............. FORM Ill see rule 6 A P P L I C A T I O N O F A P P E A L N o.... •.. •......... o f.............. XXX................................................................. Appellant Versus yyy Particulars
+1. Name
+2. Father's Name
+3. Residential Address
+4. Vending Certificatior. �11,o. and date of issue
+5. Nature of Street Vending activity
+6. Whether mobile vendor or stationery vendor
+7. Location of vending zone
+8. Subject matter of dispute
+9. Brief facts leading to the application
+10. Prayer for relief Verification It is hereby certified that the above given particulars are correct and nothing has been concealed therefrom. Date: Signature of the appellant Place;................ Place Chandigarh. ASHOK KUMAR GUPTA, Dated February, 2015. Secretary to Government Punjab, Department of Local Government. A copy, with a spare copy, is forwarded to the Controller. Printing & Stationery, Punjab. Mohali, with the request to publish the notification in the Extraordinary Gazette of Punjab Government and supply 200 spare copies of the same for official use. Special Secretary Local Government. A copy each is forwarded to the following for information and necessary action:-( ) Private Secretary to Local Government Minister. Punjab.
+(3) Private Secretary to Secretary Local Government. Punjab. ( ) Director, local Government. Punjab. (5} Chief Executive Ottioor, Punjab Water Supply & Sewerage Board, Chandigarh. ( ) Chief Executive Officer, Punjab Municipal Infrastructure Development Company ( ) All Officers in the Local Government Department, Punjab. (8} Commissioners of all Municipal Corporations in the State.
+(9) All Regional Deputy Director of Local Government in the State. ( ) Superintendents of all Branche;:; at Local Government Secretariat/Directorate. ( ) Executive Officers of all Municipal Councils/Nagar Panchayats in the State. Special Secretary Local Government.
+

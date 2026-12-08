@@ -1,0 +1,354 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2008-rajasthan-the-jayoti-vidyapeeth-women-s-university-jaipur-act:ccf9af881693"
+source_text_sha256: "ccf9af8816939086da08653a1e052bd19ea1526372533004fb79df461e05398e"
+---
+
+# The jayoti vidyapeeth women’s university, jaipur, act, 2008 (Rajasthan)
+
+Original: [[Statutes/rajasthan/2008-rajasthan-the-jayoti-vidyapeeth-women-s-university-jaipur-act-20b645a8f5-ccf9af881693]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 3
+
+3. Incorporation –
+(1) The first Chairperson and the first President of the University and the first members of the Board of Management and the Academic Council and all persons who may thereafter become such officers or members, so long as they continue to hold such office or membership, are hereby constituted a body corporate by the name of Jayoti Vidyapeeth Women’s University, Jaipur.
+(2) The movable and immovable property specified in the Schedule I shall be vested in the University and the Sponsoring Body shall, immediately after commencement of this Act, take steps for such vesting.
+(3) The University shall have perpetual succession and a common seal and shall such and be sued by said name.
+(4) The University shall situate and have its headquarters at village Jharna, Tehsil Mozamabad, Sub-Division Dudu,
+
+## Provision 4
+
+4. The objects of the University District Jaipur. – The objects of the University shall be to undertake research and studies in the disciplines specified in Schedule II and such other disciplines as the University may with the prior approval o the State Government, determine from time to time and to achieve excellence and impart and impart disseminate knowledge in
+
+## Provision 5
+
+5. Powers and Functions of the University the said disciplines. – The University shall have the following powers and functions, namely: -
+(a) to provide for instruction in the disciplines specified in Schedule II and to make provisions for research and for the advancement and dissemination of knowledge.
+(b) to grant, subject to such conditions as the University may determine, diplomas or certificate, and confer degrees or other academic distinctions on the basis of examinations, evaluation or any other method of testing on persons, and to withdraw any such diplomas, certificates, degrees or other academic distinctions for good and sufficient causes;
+(c) to organize and to undertake extra-mural studies and extension service;
+(d) to confer honorary degrees or other distinctions in the manner prescribed;
+(e) to provide instruction, including correspondence and such other courses, as it may determine;
+(f) to institute Professorship, Readerships, Lecturerships and other teaching or academic posts required by the University and to make appointment thereto;
+(g) to create administrative, ministerial and other posts and to make appointments thereto;
+(h) to appoint persons working in any other university or organization having specific knowledge permanently or for a specified period;
+(i) to co-operate, collaborate or associate with any other university or authority or institution in such manner and for such purpose as the University may determine;
+(j) to establish study centers and maintain schools, institutions and such centers, specialized laboratories or other units for research and instructions as are in the opinion of the University, necessary for the furtherance of its object;
+(k) to institute and award fellowships, scholarships, studentships, medals and prizes;
+(l) to establish and maintain hostels for students of the University;
+(m) to make provisions for research and consultancy, and for that purpose to enter into such arrangements with other institutions or bodies as the University may deem necessary;
+(n) to determine standards for admission into the University, which may include examination, evaluation or any other method of testing;
+(o) to demand and receive payment of fees and other charges;
+(p) to supervise the residences of the students of the University and to make arrangements for the promotion of their health and general welfare;
+(q) to make special arrangements in respect of women students as the University may consider desirable;
+(r) to regulate and enforce discipline among the employees and students of the University and take such disciplinary measures in this regard as may be deemed necessary by the University;
+(s) to make arrangements for promoting the health and general welfare of the employees of the University;
+(t) to receive donations and acquire, hold, manage and dispose of any movable or immovable property;
+(u) to borrow money with the approval of the Sponsoring Body for the purposes of the University;
+(v) to mortgage or hypothecate the property of the University with the approval of the Sponsoring Body;
+(w) to establish examination centers;
+(x) to ensure that the standard of degrees, diplomas, certificates and other academic distinctions are not lower than those laid down by AICTE, NCTE, UGC, MCI, PCI and other similar bodies established by or under any law for the time being in force for the regulation of education;
+(y) to set up o*ff campus centre within the State, subject to the provisions of any other law for the time being in force; and
+(z) to do all such other acts and things as may be necessary, incidental or conductive to the attainment of all or any of
+
+## Provision 6
+
+6. Unitvheer osibtjye ctots boef tsheelf U-fninivaenrcsietdy. – The University shall be self-financed and shall not be entitled to receive any grant or
+
+## Provision 7
+
+7. No power of affiliation other financial assistance from the State Government. – The University shall have no power to affiliate or otherwise admit to its privileges any
+
+## Provision 8
+
+8. Endowment Fund other institution. – (1) There shall be established an Endowment Fund, as soon as may be after coming into force of this Act with an amount of rupees one crore which has been deposited by the Sponsoring Body with the State Government.
+(2) The Endowment Fund shall be used as security deposit to ensure that the University complies with the provisions of this Act and functions as per provisions of this Act, Statutes and Ordinances. The State Government shall have the powers to forfeit in the prescribed manner, a part or whole of the Endowment Fund in case the University or the Sponsoring Body contravenes any of the provisions of this Act of Statutes, Ordinances, Regulations or rules made there under.
+(3) Income from the Endowment Fund ma be utilized for development of infrastructure of the University but shall not be utilized to meet out the recurring expenditures of the University.
+(4) The amount of the Endowment Fund shall be invested and kept invested until the dissolution of the University in long term securities issued to guaranteed by the State Government or deposited and kept deposited until the dissolution of the University in the interest bearing Personal Deposit Account of the Sponsoring Body in the Government Treasury.
+(5) In case of investment in long term security, the certificates of the securities shall be kept in the safe custody of the State Government and in case of deposit in the interest bearing Personal Deposit Account in Government Treasury, the deposit shall be made with the condition that the amount shall not be withdrawn without the permission of the State
+9. General Fund Government. - The university shall establish a fund, which shall be called the General Fund to which following shall be credited, namely:
+(a) fees and other charges received by the University;
+(b) any contributions made by the Sponsoring Body;
+(c) any income received from consultancy and other work undertaken by the University in pursuance of its objectives;
+(d) trusts, bequests, donations, endowments and any other grants, and
+(e) all other sums received by the University.
+
+## Provision 10
+
+10. Application of General Fund – The General Fund shall be utilized for meeting all expenses, recurring or non-recurring in connection with the affairs of the University:
+Provided that no expenditure shall be incurred by the University in excess of the limits for total recurring expenditure and total non-recurring expenditure for the year, as may be fixed by the Board of Management, without the prior approval of the Board of Management.
+
+## Provision 11
+
+11. Officers of the University # – The following shall be the officers of the University, namely:
+(i) The Chairperson;
+(ii) The President;
+(iii) The Pro-President;
+(iv) The Provost;
+(v) The Proctor;
+(vi) The Deans of Faculties;
+(vii) The Registrar;
+(viii) The Chief Finance and Accounts Officer; and
+(ix) Such other officers as may be declared by the Statutes to be the officers of the University.
+
+## Provision 12
+
+12. The Chairperson* – (1) The Chairperson shall be appointed by the Sponsoring Body with the consent of the State Government for a period of five years from the date on which he enters upon his office.
+Provided that a Chairperson shall notwithstanding the expiration of his term continue to hold office until his successor enters upon the office.
+(2) Any vacancy in the officer of Chairperson shall be filled within six months from the date of such vacancy.
+(3) The Chairperson shall, by virtue of his office, be the head of the University.
+(4) The Chairperson shall, if present, preside at the meetings of the Board of Management and at the convocation of the University for Conferring Degrees, diplomas or other academic distinctions.
+(5) The Chairperson shall have the following powers, namely:
+(a) to call for any information or record in connection with the affairs of the University;
+(b) to appoint the President;
+(c) to remove the President in accordance with the provisions of sub-section (8) of section 13; and
+
+## Provision 13
+
+13. The President* –
+(d) such other powers as may be prescribed by the Statutes.
+(1) The President shall be appointed by the Chairperson from a panel of not less three and not more than Five persons recommended by the Board of Management.
+(2) No Person shall be eligible to appoint as President unless he is distinguished academician having a minimum of ten years experience as Professor in a University or College or ten Years of experience in an equivalent position in a reputed research and/ or academic administrative Organization.
+(3) The Term of Office of the President shall be three years from the date on which he enters upon his office or until he attains the age of Seventy Years, whichever is earlier:-
+Provided that the same Person shall be Eligible for Reappointment:
+Provided further that a President shall, notwithstanding the expiration of his term, continue to hold office until his successor enters upon the office.
+(4) For the Purpose of Selection of the President, the Board of Management shall invite applications from eligible persons through a public notice and while considering the names of persons through a Public Notice and while considering the names of persons to be appointed as President, the Board of management shall give proper Weightage to academic excellence, exposure to the higher education system in the country and adequate experience in academic and administrative governance and record its findings in writing and enclose the same with the panel to be submitted to the Chairperson.
+(5) Any vacancy in the office of President shall be filled within six months from the date of such vacancy.
+(6) The President shall Preside at the convocation of the University in the absence of the Chairperson.
+(7) The President shall preside at the convocation of the University in the absence of the Chairperson.
+(8) If, in the opinion of the President, it is necessary to take immediate action on any matter for which powers are conferred on any other authority by or under this Act, he may take such action as he deems necessary and shall at the earliest opportunity thereafter report his action to such officer or authority as would have in the ordinary course detail with the matter:
+Provided that if, in the opinion of the officer or authority concerned, such action should not have been taken by the President then such case shall be referred to the Chairperson, whose decision thereon shall be final:
+Provided further that where any such action taken by the President affects any person in the service of the University, such person shall be entitled to prefer, within three months from the date on which such action is communicated to him, an appeal to the Board of Management and the Board of Management may confirm or modify or reverse the action taken by the President.
+(9) If, in the opinion of the President, any decision of any authority of the University is outside the powers conferred by this Act or Statutes, Ordinances, Regulations or rules made thereunder or is likely to be prejudicial to the interests of the University, he shall direct the authority concerned to revise its decision within fifteen days from the date of its decision and in case the authority refuses or fails to revise such decision, then such matter shall be referred to the Chairperson and his decision thereon shall be final.
+(10) The President shall exercise such other powers and perform such other duties as may be prescribed by the Statutes or the Ordinances.
+(11) If the Chairperson is satisfied, on an enquiry made or caused to be made on a representation made to him or otherwise, that the continuance of President in his office is prejudicial to the interests of the University or the situation so warrants, he may, by an order in writing and stating the reasons therein for doing so, ask the president to relinquish his office from such date as may be specified in the order:
+Provided that before taking an action under this sub-section, the President shall be given an opportunity of being heard”.
+14. The Pro-President:-
+(1) The Pro- President shall be appointed by the Chairperson in consultation with the President.
+(2) The Pro- President shall hold office for a period of three years and shall be eligible for re-appointment for a second term.
+(3) The conditions of service of the Pro- President shall be such as may be prescribed by the Statutes.
+(4) If the Chairperson is satisfied, on an enquiry made or caused to be made on a representation made to him or otherwise, that the continuance of Pro-President in his office is prejudicial to the interest of the University or the situation so warrants, he may, by an order in writing and stating the reasons therein for doing so, ask the Pro-President to relinquish his office from such date as may be specified in the order.
+Provided that before taking an action under this sub-section, the Pro- President shall be given an opportunity of being heard.
+(5) The Pro- President shall assist the President in such matters as are assigned to him by the President from time to time and shall exercise such powers and perform such functions as may be delegated to him by the President.
+15. The Provost:-
+(1) The Provost shall be appointed by the President for such period and in such manner as may be prescribed by the Statutes.
+(2) The Provost shall ensure discipline in the University and shall keep the various unions of the teachers and employees advised of the various policies and practices in the University.
+(3) The Provost shall exercise such other powers and perform such other duties as may be prescribed by the Statutes.
+16. The Proctor:-
+(1) The Proctor shall be appointed by the President for such period and in such manner as may be prescribed by the Statutes.
+(2) The Proctor shall be responsible for the maintenance of discipline among the students and keep the various students unions advised of the various policies and practices in the University.
+(3) The Proctor shall exercise such other powers and perform such other duties as may be prescribed by the Statutes.
+17. The Dean of Faculty:-
+(1) There shall be a Dean of each Faculty who shall be appointed by the President for a period of three years in such manner as may be prescribed by the Statutes.
+(2) The Dean shall convene meetings of the faculty, as and when required, in consultation with the “President” and shall preside over the same. He shall formulate the policies and development programme of the faculty and present the same to the appropriate authorities for their consideration.
+(3) The Dean of Faculty shall exercise such other powers and perform such other duties as may be prescribed by the Statutes.
+18. The Registrar:-
+(1) The Registrar shall be appointed by the Chairperson, in such manner as may be prescribed by the Statutes.
+(2) All contracts shall be signed and all documents and records shall be authenticated by the Registrar on behalf of the University.
+(3) The Registrar shall be the Member Secretary of the Board of Management and Academic Council but he shall not have a right to vote.
+(4) The Registrar shall exercise such other powers and perform such other duties as may be prescribed by the Statutes.
+19. The Chief Finance and Accounts Officer:-
+(1) The Chief Finance & Accounts Officer shall be appointed by the President in such manner as may be prescribed by the statutes.
+(2) The Chief Finance and Accounts Officer shall exercise such powers and perform such duties as may be prescribed by the Statutes.
+20. Other Officers:-
+(1) The University may appoint such other officers as may be necessary for its functioning.
+(2) The manner of appointment and powers and functions of such officers shall be such as may be prescribed by the Statutes.
+21. Authorities of the University:-The following shall be authorities of the University, namely:-
+(i) the Board of Management;
+(ii) the Academic Council;
+(iii) the Faculties; and
+(iv) such other authorities as may be declared by the Statutes to be the authorities of the University.
+22. The Board of Management
+(1) The Board of Management of the University shall consist of the following namely:-
+(a) the Chairperson;
+(b) the Chairperson;
+(c) five persons nominated by the sponsoring body out of whom two shall be eminent educationists;
+(d) one expert of management or information technology from outside the University, nominated by the Chairperson;
+(e) one expert of finance, nominated by the Chairperson;
+(f) commissioner, College Education or his nominee not below the rank of Deputy Secretary; and
+(g) two teachers, nominated by the President.
+(2) The Board of Management shall be the principal executive body of the University. All the movable and immovable property of the University shall vest in the Board of Management. It shall have the following powers, namely:-
+(a) to provide general superintendence and directions and to control the functioning of the University by using all such powers as are provided by this Act or the Statutes, Ordinances, Regulations or rules made thereunder;
+(b) to review the decisions of other authorities of the University in case they are not in conformity with the provisions of this Act or the Statutes, Ordinances, Regulations or rules made thereunder;
+(c) to approve the budget and annual report of the University;
+(d) to lay down the policies to be followed by the University;
+(e) to recommend to the Sponsoring Body about the voluntary liquidation of the University if a situation arises when smooth functioning of the University does not remain possible, in spite of all efforts; and
+(f) such other powers as may be prescribed by the Statutes.
+(3) The Board of Management shall meet at least three times in a calendar year.
+(4) The quorum for meeting of the Board of Management shall be
+23. fTivhee. Academic Council:-
+(1) The Academic Council shall consist of the President and such other members as may be prescribed by the Statutes.
+(2) The President shall be the Chairperson of the Academic Council.
+(3) The Academic Council shall be the principal academic body of the University and shall, subject to the provisions of this Act and the rules, Regulations, Statutes or Ordinances, made thereunder, co-ordinate and exercise general supervision over the academic policies of the University.
+(4) The quorum for meetings on the Academic Council shall be such as may be prescribed by the Statutes. 24 Other authorities: -. The composition, constitution, powers and functions of other authorities of the University shall be such as may be p2r5e.scriDbeisdq buya tlhifeic Sattaitounte fso. r membership of an authority :- A person shall be disqualified for being a member of any of the authorities of the University, if he –
+(a) is of unsound mind and stands so declared by a competent court;
+(b) is an undischarged insolvent;
+(c) has been convincted of any offence involving moral turpitude;
+(d) is conducting or engaging himself in private coaching classes; or
+(e) has been punished for indulging in or promoting unfair practice
+26. Vacancies not to invalidate the proceedings of any authority in the conduct of any examination, in any form, anywhere. of the University:-No act or proceeding of any authority of the University shall be invalid merely by reason of any vacancy or defect in t2h7e. conFsitliltiuntgio nu pth oefr eeomf. ergent vacancies:-Any vacancies occurred in the membership of authorities of the University due to death, resignation or removal of a member or due to change of capacity in which he was appointed or nominated, shall be filled up as early as possible by the person or the body who had appointed or nominated such a member;
+Provided that the person appointed or nominated as a member of an authority of the University on an emergent vacancy, shall remain member of such authority for only the remaining period of the member, i2n w. hosCeo pmlamceit hteee i s: -appointed or nominated. The authorities or officers of the University may constitute such committees with such terms of reference as may be necessary for specific tasks to be performed by such committees. The constitution of such committees and their duties shall be such as may be prescribed by the Statutes.
+29. The Statutes:-
+(1) Subject to the provisions of this Act, the Statutes of the University may provide for all or any of the following matters, namely:-
+(a) the constitution, powers and functions of the authorities of the University as may be constituted from time to time;
+(b) the terms and conditions of appointment of the President and his powers and functions;
+(c) the manner and terms and conditions of appointment of the Registrar and Chief Finance and Accounts Officer and their powers and functions;
+(d) the manner in which and he period for which the Provost and the Proctor shall be appointed and their powers and functions;
+(e) the manner in which the Dean of Faculty shall be appointed and his powers and functions;
+(f) the manner and terms and conditions of appointment of other officers and teachers and their powers and functions.
+(g) the terms and conditions of service of employees of the University and their functions;
+(h) the procedure for arbitration in case of disputes between officers, teachers, employees and students;
+(i) the conferment of honorary degrees;
+(j) the provisions regarding exemption of students from payment of tuition fee and for awarding to them scholarships and fellowships;
+(k) provisions regarding the policy of admissions, including regulations of reservation of seats;
+(l) provisions regarding fees to be charged from students;
+(m) provisions regarding number of seats in different courses;
+(n) creations of new authorities of the University;
+(o) accounting policy and financial procedure;
+(p) creation of new departments and abolition or restructuring of existing departments;
+(q) institution of medals and prizes;
+(r) creation of posts and procedure for abolition of posts;
+(s) revision of fees;
+(t) alteration of the number of seats in different syllabi; and
+(u) all other matters which under the provisions of the Act are required to be, or may be, prescribed by the Statutes.
+(2) The Statutes of the University shall be made by the Board of Management and shall be submitted to the State Government for its approval.
+(3) The State Government shall consider the statutes, submitted by the University and shall give its approval thereof within two months from the date of its receipt with such modifications, if any, as it may deem necessary.
+(4) The University shall communicate its agreement to the Statutes as approved by the State Government, and if it desires not to give effects to any or all of the modifications made by the State Government under sub-section (3), it may give reasons therefor and after considering such reason, the state Government may or may not accept the suggestions made by the University.
+(5) The State Government shall publish the Statutes, as finally approved by it, in the Official Gazette, and thereafter, the Statutes shall
+30. The Ordinances:-come into force from the date of such publication.
+(1) Subject to the provisions of this Act or Statutes made thereunder, the Ordinances may provide for all or any of the following matters, namely:-
+(a) the admission of students to the University and their enrolment as such;
+(b) the courses of study to be laid down for the degrees, diplomas and certificates of the university;
+(c) the award of the degree, diplomas, certificates and other academic distinctions, the minimum qualifications for the same and the measures to be taken relating to the granting and obtaining of the same;
+(d) the conditions for award of fellowships, scholarships, stipends, medals and prizes;
+(e) the conduct of examinations, including the terms of office and manner of appointment and the duties of examining bodies, examiners and moderators;
+(f) fees to be charged for the course, examinations, degrees and diplomas of the University;
+(g) the conditions of residence of the students of the University;
+(h) provision regarding disciplinary action against the students;
+(i) the creation, composition and functions of any other body which is considered necessary for improving the academic life of the University;
+(j) the manner of co-operation and collaboration with other Universities and institutions of higher education; and
+(k) all other matters which by this Act or Statutes made thereunder are required to be provided by the Ordinances.
+(2) The Ordinances of the University shall be made by the Academic Council which after being approved by the Board of Management, shall be submitted to the State Government for its approval.
+(3) The State Government shall consider the Ordinances submitted under sub-section (2) within two months from the date of their receipt and shall either approve them or give suggestions for modifications therein.
+(4) The Academic Council shall either modify the Ordinances incorporating the suggestion of the State Government or give reasons for not incorporating any of the suggestions made by the State Government and shall return the Ordinances alongwith such reasons, if any, to the State Government and on receipt of the same, the State Government shall consider the comments of the Academic Council and shall approve the Ordinances of the
+31. Regulations:-University with or without such modifications. The authorities of the University may, subject to the prior approval of the Board of Management, make regulations, consistent with this Act and the rules, Statutes and the Ordinances made thereunder, for the conduct of their own
+32. Admissions:-business and that of the committees appointed by them.
+(1) Admission in the University shall be made strictly on the basis of merit.
+(2) Merit for admission in the University may be determined either on the basis of marks or grade obtained in the qualifying examination and achievements in co-curricular and extra-curricular activities or on the basis of marks or grade obtained in the entrance test conducted at the State level either by an association of the universities conducting similar courses or by any agency of the State:
+Provided that admission in professional and technical courses shall be made only through entrance test.
+(3) Reservation in admission to the University for scheduled castes, scheduled tribes and other backward classes, women and handicapped persons shall be
+33. Fee Structure:-provided as per the policy of the State Government.
+(1) The University may, from time to time, prepare its fees structure and sent it for approval of the committee constituted for the purpose.
+(2) The committee shall consider the fees structure prepared by the University and if it is satisfied that the proposed fees is:-
+(a) sufficient for:-
+(i) generating resources for meeting the recurring expenditure of the University; and
+(ii) the savings required for the further development of the University; and
+(b) not unreasonably excessive, it may approve the fees structure.
+(3) The fees structure approved by the committee under sub-section
+(2) shall remain in force for three years and the University shall be entitled to charge fees in the accordance with such fees structure.
+(4) The University shall not charge any fees, by whatever name called, other than that for which it is entitled under sub-
+34. Examinations:-section (3). At the beginning of each academic session and in any case not later than 30 of August of every calendar year, the University shall prepare and publish a schedule of examinations for each and every course conducted by it and shall strictly adhere to the schedule.
+Explanation:-“Schedule of Examinations” means a table giving details about the time, day and date of the commencement of each paper which is a part of a scheme of examinations and shall also include the details about the practical examinations.
+Provided that if, for any reason whatsoever, the University has been unable to follow this schedule, it shall, as soon as practicable, submit a report to the State Government incorporating the reasons for making a departure from the published schedule. The Government may, thereon, issue such directions as it may deem fit for the compliance of the Schedule.
+35. Declaration of results:-
+(1) The University shall strive to declare the results of every examination conducted by it within thirty days from the last date of the examination for that particular course and shall in any case declare the results latest within forty five days from such date:
+Provided that if, for any reason whatsoever, the University is unable to finally declare the results of any examination within the aforesaid period of forty-five days, it shall submit a report incorporating the reasons for such delay to the State Government. The State Government may, thereon issue such directions as it may deem fit.
+(2) No examination or the results of an examination shall be held invalid only for the reasons that the University has not followed the time schedule as stipulated in section 34 or, as
+36. Convocation:-the case may be in section 35. The convocation of the University shall be held in every academic year in the manner as may be prescribed by the Statutes for conferring degrees, diplomas or for any other purpose.
+37. Accreditation of the University:-The University shall obtain accreditation from the NAAC, as per the norms of the NAAC and inform the State Government and such other regulating bodies which are connected with the courses taken up by the University about the grade provided by the NAAC to the University. The University shall get renewed such accreditation
+38. University to follow rules, regulations, norms etc. of the from time to time as per the norms of the NAAC. regulating bodies:-Notwithstanding anything contained in this Act, the University shall be bound to comply with all the rules, regulations, norms etc. of the regulating bodies and provide all such facilities and assistance to such bodies as are required by them to discharge their d3u9t.iAesn annuda lc aRrerpy oorutt: t-heir functions.
+(1) The annual report of the University shall be prepared by the Board of Management which shall include among other matters, the steps taken by the University towards the fulfillment of its objects and copy of the same shall be submitted to the Sponsoring Body.
+(2) Copies of the annual report prepared under sub-section (1) shall
+40. Annual accounts and audit:-also be presented to the State Government.
+(1) The annual accounts including balance sheet of the University shall be prepared under the directions of the Board of Management and the annual accounts shall be audited at least once in every year by the auditors appointed by the University for this purpose.
+(2) A copy of the annual accounts together with the audit report shall be submitted to the Board of Management.
+(3) A copy of the annual accounts and audit report along with the observations of the Board of Management shall be submitted to the Sponsoring Body.
+(4) Copies of annual accounts and balance sheet prepared under sub-section (1) shall also be presented to the State Government. The advice of the State Government, if any, arising out of the accounts and audit report of the University shall be placed before the Board of Management. The Board of Management shall issue such directions, as may it may deem fit and compliance shall be reported to the State Government.
+41. Powers of the State Government to inspect the University:-
+(1) For the purpose of ascertaining the standards of teaching, examination and research or any other matter relating to the University, the State Government may cause an inspection, to be made in such manner as may be prescribed, by such perso or persons as it may deem fit.
+(2) The State Government shall communicate to the University its recommendations in regard to the result of such inspection for corrective action. The University shall adopt such corrective measures and make efforts so as to ensure the compliance of the recommendations.
+(3) If the University has failed to comply with the recommendations made under sub-section (2) within a reasonable time, the State Government may give such directions as it may deem fit for such compliance.
+42. Powers of the State Government to call for information:-
+(1) The State Government may call for information from the University relating to its working, functions, achievements, standards of teaching, examination and research or any other matters as it may consider necessary to judge the efficiency of the University in such form and within such time as may be prescribed by rules.
+(2) The University shall be bound to furnish the information as required by the State Government under sub-section (1) within the prescribed time.
+43. Dissolution of the University by the Sponsoring Body:-
+(1) The Sponsoring Body may dissolve the University by giving a notice to the effect in the prescribed manner to the State Government and the employees and the students of University at least one year in advance:
+Provided that dissolution of the University shall have effect only after the approval of the State Government and the last batches of students of the regular courses have completed their courses and they have been awarded degrees, diplomas or awards, as the case may be.
+(2) On the dissolution of the University all the assets and liabilities of the University shall vest in the Sponsoring Body.
+44. Special powers of the State Government in certain circumstances:-
+(1) If it appears to the State Government that the University has contravened any of the provisions of this Act or the rules, Statutes or Ordinances made thereunder or has violated any of the directions issued by it under this Act or has ceased to carryout any undertakings given by it to the State Government or a situation of financial mismanagement or mal-administration has arisen in the University. It shall issue notice requiring the University to show cause within forty-five days as to why an order of its liquidation should not be made.
+(2) If the State Government, on receipt of reply of the University on the notice issued under sub-section (1), is satisfied that there is a prima facie case of contravening any of the provisions of this Act or the rules, Statutes or ordinances made under or of violating directions issued by it under this Act or of ceasing to carryout the undertakings given by it or of financial mismanagement or mal-administration, it shall make an order of such enquiry as it may consider necessary.
+(3) The State Government shall, for the purpose of any enquiry under sub-section (2), appoint an inquiry officer or officers to inquire into any of the allegations and to make report thereon.
+(4) The inquiry officer or officers appointed under sub-section (3) shall have the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (Central Act No. 5 of 1908) while trying a suit in respect of the following matters, namely:-
+(a) summoning and enforcing the attendance of any person and examining him on oath;
+(b) requiring the discovery and production of any such document or any other material as may be predicable in evidence; and
+(c) requisitioning any public record from any court or office.
+(5) The inquiry officer or officers inquiring under this Act shall be deemed to be a civil court for the purposes of section 195 and Chapter 26 of the Code of Criminal Procedure, 1973 (Central Act No. 2 of 1974)
+(6) On receipt of the enquiry report from the officer or officers appointed under sub-section (3), if the State Government is satisfied that the University has contravened any of the provisions of this Act or the rules, Statutes or Ordinances made thereunder or has violated any of the directions issued by it under this Act or has ceased to carryout the undertakings given by it or a situation of financial mismanagement and mal-administration has arisen in the University which threatens the academic standard of the University. It shall make orders for liquidation of the University and appoint an administrator and thereupon the authorities and officers of the University shall be subject to the order and direction of the administrator.
+(7) The administrator appointed under sub-section (6) shall have all the powers and he be subject to all the duties of the Board of Management under this Act and shall administer the affairs of the University until the last batch of the students of the regular courses have completed their courses and they have been awarded degrees, diplomas or awards as the case may be.
+(8) After having been awarded the degrees, diplomas or award, as the case may be, to the last batches of the students of the regular courses, the administrator shall make a report to the effect to the State Government.
+(9) On receipt of the report under sub-section (8), the State Government shall, by a notification in the Official Gazette, issue an order dissolving the University and from the date of publication of such notification the University shall stand dissolved and all the assets and liabilities of the University shall vest in the Sponsoring Body from such date.
+45. Power to make rules:-
+(1) The State Government may, by notification in the Official Gazette, make rules to carry out the purposes of this Act.
+(2) All rules made under this Act shall be laid, as soon as may be, after they are so made, before the ‘House’ of the State Legislature, while it is a session, for a period of not less than fourteen days which may be comprised in one session or in two successive sessions and if before the expiry of the session in which they are so laid or of the session immediately following, the House of the State Legislature makes any modification in any such rules or resolves that any such rules should not be made, such rules shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modifications or annulment shall be without prejudice to the
+46. Power to remove difficulties:-validity of anything previously done thereunder:
+(1) If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by order published in the Official Gazette, make provisions, not inconsistent with the provisions of this Act, as appear to it to be necessary or expedient for removing the difficulty:
+Provided that no order under the section shall be made after the expiry of a period of two years from the date of commencement of this Act.
+(2) Every order made under this section shall, as soon as may be after it is made, shall be laid before the House
+47. The Act to have overriding effect:-of the State Legislature. The provisions of this Act and the rules, Statutes, Ordinances made thereunder shall have effect notwithstanding anything to the contrary contained in any other law, for the time being in force, relating to the matters in respect of which the State Legislature has exclusive power to make laws. Schedule-I Infrastructure
+1. Land: 30 Acres of Land comprising in Khastra Nos. 1044, 1045 & 1046 of village Jharna, Tehsil Mozamabad, Sub-Divison Dudu, District
+2. Building: Jaipur
+(i) AdmCiantiesgtroartyiv oef B Uloncikts: No. of U2n1its
+(a) President’s Office 1 PS to VC 1 Advisor to Chairperson Office 1 PS to AC 1 Registrar Office 1 Finance Controller Office 1 Examination Controller Office 1 Director Distance Education Office 1 Accounts Department 1 Programme Co-ordinator Office 3 Exam. Secrecy Department 1 Front Office Reception 1 Deputy Exam Controller Distance 1 Regional Service Division Office 1 Deputy Registrar (Distance) Office 1 Dean’s Office & Secretariat 3 Pantry 1
+(ii) Academic Block:
+(b) Measurement of the total covered area: 1336.09 Sq. Mtr. (Bal) oNcku m1sbt e(Ar &) F Caactuegltoyr yo fo Ef nUgniintse e: 3ri Bnlgo Sckcise wnicteh &53 T Uecnhitnsology Category of Units No. of Units Class Room – Theatre Type 3 Class Room – General Type 2 Tutorials Rooms 2 Laboratories 8 Faculty Room 2 Block 1st (B) Faculty of Pharmaceutical Science Common Hall 1 Class Room – Theatre Type 1 Class Room – General Type 1 Tutorials Room 1 Laboratories 4 Block IInd (A) Faculty of Architecture & Applied Arts Faculty Room 2 Class Room –Theatre Type 1 Class Room – General Type 1 Art Studio 1 Design Studio 2 Block IInd (B) Directorate of Distance Education Auditorium 1 Counselling Room – Theatre Type 1 Counselling Room – General Type 2 Information Centre (RSD) 1 Self Learning Material Preparation Block IInd (C) Central Library Distribution Room 1 Front Office 1 Reception 1 Librarian Room 2 Library Cum Reading Room 3 Audio Visual Library (Theatre Type) 1 Block IIIrd Work Shop & Training Centre Faculty Reading Room 1 (For Architecture & Engineering Students) Laboratories 5 Faculty Room 1
+(b) Measurement of Total Covered Area: 9519.39 Sq. Mtr.
+(iii) Residential Block:
+(a) Teacher/Officer Residence:
+(i) Number & Category of Units: 1 Category of Units No. of Units Faculty Residence: 1
+(b) Student Residence:
+(ii) Total area of Faculty Residence: 65 sq. mtr. Number of Category of Units: 7 Cateogory of Units No. of Units 120 Seats Hostel - 1 Warden Residence - 1 Visitor Room - 1 Medical Room - 1 Indoor Game Room - 1 Gymanasium - 1 Mess - 1 (Tioi) tMale Bausuilrde mupe nAtr oefa T:o 1ta5l C5o7v.e3r6e dS qA.r Meat r:. 4134.88 Sq. Mtr.
+3. Faculties: (Appointment subject to Notification of the University) Professor Associate Professor Assistant Professor & Other Academic & Ministerial Staff should be as per rules of
+4. Academic Facilities: statutory bodies, UGC & State Govt. Library: S.No. Branch Books Titles Encyclopedia
+1. Engineering & 2830 756 2 Technology
+2. Pharmacy 1020 193 1
+3. Architecture & 129 32 1 Applied Arts
+4. Social Science & 761 330 1 Environmental Science Total 4740 1311 5
+(ii) Laboratory: 20 Units
+1. Pharmaceutical Chemistry 1
+2. General Chemistry Laboratory 1
+3. Applied Physics Laboratory 1
+4. Electronic Circuit Laboratory 1
+5. Computer Laboratory-I 1
+6. Computer Laboratory-II 1
+7. Anatomy & Physiology Laboratory 1
+8. Biology Laboratory 1
+9. Design Studio 2
+10. Art Studio 1
+11. Engineering Drawing Laboratory 1
+12. Workshop-Laboratory 5
+13. Pharmaceutical Analysis 1
+14. Pharmacognosy 1
+15. Physical Pharmacy 1 20
+(iii) Reading Room: Availiability of Reading Material (Number/Category/Frequency) Category Number Frequency Reading Room: 4 News Papers 10 Daily (English & Hindi) Magazines 4 Weekly Magazines 10 Monthly
+(iii) Journals S.No. Branch Journals
+(iv)
+1. Engineering & Technology 15 India & 6 International
+2. Pharmacy 5 Indian & 2 International
+3. Architecture & Applied Arts 5 Indian & 2 International
+4. Social Science & 5 Indian & 2 International Environmental Sciencce
+(v) Other Facilities: Projector in Class Room Health Care Indoor Games Outdoor Games
+5. Facilities of Co-curricular Activities: Auditorium
+(i) Indoor Facilities: Table Tennis Chess OutdooCra rFoamcilities: Gymanasium
+(ii) Basket Ball Volley Ball Badminton
+SCHEDULE-II Yoga & Meditation Disc1ip. liEnnegs iinne werhiinchg U&n Tiveecrhisntoyl sohgayll undertake Study and Research. (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master Degree/Dual Degree/ Doctorate Degree/Research Degree) in subjects of: Biotechnology B.Tech. Computer Science B. Tech. Electronics & Communication B.Tech.
+2. Pharmaceutical Science Information Technology B. Tech.
+3. Architecture and Applied Arts Bachelor of Pharmacy B. Pharmacy (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master Degree/Dual Degree/ Doctorate Degree/Research Degree) in subjects of: Architecture B.Arch.
+4. Directorate of Distance Education Interior Design B.Sc. (Interior Designing) (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master Degree/Dual Degree/ Doctorate Degree/Research Degree) in subjects of: Computer Science and Information Technology Mode Open University System Distance Education System Virtual Education System
+5. Management Master in Business Administration in:-Finance Management Marketing Management Pharmaceutical Management Later Phases Human Resource Management
+1. Engineering & Technology (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master Degree/Dual Degree/ Doctorate Degree/Research Degree) in subjects of: Food Processing Dairy Science Bioinformatics Chemical Biomedical
+2. Pharmaceutical Science Pharmaceutical Bachelor of Ayurvedic Pharmacy B. Pharma (Ayurvedic) Bachelor of Homoeopathic Pharmacy B. Pharma (Homoeopathic) Bachlor of Science in Medicinal Plant B.Sc. (Medical Plant) Mater of Science in Medicinal Plant M.Sc. (Medical Plant) Master of Pharmacy M. Pharma
+3. Management Diploma/Certificate/Programme in Pharmacy (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master Degree/Dual Degree/ Doctorate Degree/Research Degree) in subjects of: Health Care Administration Banking & Finance Communication Management Tourism Management Hospital Management Retail Management. Hotel Management & Catering Technology (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master DAergcrheiet einc ttuher efi ealnd do fA Hpoptelil eMda Anargtesment and Catering Technology) (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master Degree/ Dual Degree/ Doctorate Degree/Research Degree) in subjects of: Drawing & Painting Applied Arts Graphics Visual Arts Sculpture Interior Design Land Scaping Title Designing EducatFioasnhion Designing Bachelor of Education B.Ed. Bachelor of Education (Child Development) B.Ed. (CD) Bachelor of Physical Education B.Phy.Ed. Bachelor of Elementary Education B.El. Ed. Dual Degree in B.A. B.Ed., B.Sc. B.Ed. MMaasstse rC oofm Edmucuantiiocnation & Journalism M.Ed. (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master Degree/Dual Degree/ Doctorate Degree/Research Degree) in subjects of: Print Journalism T.V. Journalism DirectoRraadtieo Joofu Drniasltiasmnce Education (Certificate/Diploma/Post Graduate Diploma/Bachelor & Master Degree/ Dual Degree/Doctorate Degree/Research Degree) in subjects of: Management Education Mass Communication Humanities Science & Technology HomoePoapraa-tMheicd iSacl iSecniecnece .BAaycuhrevloerd oifc H Socmieonecoepathic Medicine and Surgery - B.H.M.S. .BDaecnhtealol rS ocfi eAnyucervedic Medicine and Surgery:- B.A.M.S. .BMaecdheicloarl oSfc Dieenntcael Surgery B.D.S. Certificate/Diploma in Para-medical Science Bachelor of Medicine and Bachelor of Surgery M.B.B.S. .Nursing Science Bachelor of Science in Nursing B.Sc. (Nursing) .Yoga & Naturopathy Master of Science in Nursing M.Sc. (Nursing) (Certificate/Diploma/Bachelor degree in) in subjects of:-Yoga Science .Diagnosis & Allied Health Science: Naturopathy Science (Certificate/Diploma/Post Graduate Diploma/Bachelor/Master Degree) in subjects of:-Physiotherapy Optometry Medical Lab Technology Ophthalmology Medical Microbiology Medical Biochemistry Medical Biotechnology .Rural Technology Radiology Certificate Diploma in Organic Farming Certificate Diploma in Dairy Technology Certificate Diploma in Four wheeler and two wheeler mechanics Certificate Diploma in Horticulture Certificate Diploma in Agriculture Marketing Management Certificate Diploma in Animal & Fishery Business Management Certificate Diploma in Arts & Craft Certificate Diploma in Livestock Management Certificate Diploma in Watershed Management Certificate/Diploma/Post Graduate Diploma/Bachelor and Master Degree Programmes in Law Faculty. ,p-,l- lDlsuk Principal Secretary to the Government
+

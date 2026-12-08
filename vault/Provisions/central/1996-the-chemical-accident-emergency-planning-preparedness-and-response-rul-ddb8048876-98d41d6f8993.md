@@ -1,0 +1,468 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1996-the-chemical-accident-emergency-planning-preparedness-and-response-rul:98d41d6f8993"
+source_text_sha256: "98d41d6f89931453ab5894b1213caa440f5060518d34221fb5a7642f37fc6c31"
+---
+
+# The Chemical Accident(Emergency Planning, Preparedness and Response) Rules, 1996
+
+Original: [[Statutes/central/1996-the-chemical-accident-emergency-planning-preparedness-and-response-rul-ddb8048876-98d41d6f8993]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 91
+
+91. Chloroaniline, –2
+
+## Provision 92
+
+92. Chloroaniline,–4
+93. Chlorobenzene
+94. Chlorodiphenyl
+95. Chloroepoxypropane
+96. Chloroethanol
+97. Chloroethyl Chloroformate
+98. Chlorofluorocarbons
+99. Chloroform
+100. Chloroformyl,-4, Morpholine
+101. Chloromethane
+102. Chloromethyl Ether
+103. Chloromethyl Methyl Ether
+104. Chloronitrobenzene
+105. Chloroprene
+106. Chlorosulphonic Acid
+107. Chlorotrinitrobenzene
+108. Chloroxuron
+109. Chromium and Compounds
+110. Cobalt and Compounds
+111. Copper and Compounds
+112. Coumafuryl
+113. Comaphos
+114. Coumatetralyl
+115. Cresols
+116. Crimidine
+117. Cumene
+118. Cyanophos
+119. Cyanothoate
+120. Cyanuric Fluoride
+121. Cyclohexane
+122. Cyclohexanol
+123. Cyclohexanone
+124. Cycloheximide
+125. Cyclopentadiene
+126. Cyclopentane
+127. Cyclotetamethylenete-tranitramine
+128. Cyclotrimethylene Trinitramine
+129. DDT
+130. Decabromodiphenyl Oxide
+131. Demeton
+132. Di-Isobutyl Peroxide
+133. Di-n-propyl peroxydicarbonate
+134. Di-sec-Butyl Peroxydicarbonate
+135. Dialifos
+136. Diazodinitrophenol
+137. Diazomethane
+138. Dibenzyl Peroxydicarbonate
+139. Dichloroacetylene-o
+140. Dichloro obenzene-o
+141. Dichlorobenzene-p
+142. Dichloroethane
+143. Dichloroethyl Ether
+144. Dichlorophenol, 2,-4
+
+## Provision 401
+
+401. Trichloroethane, 1, 1 –1
+402. Trichloroethyl Silane
+403. Trichloroethylene
+404. Trichloromethanesulphenyl chloride
+405. Trichlorophenol, 2, 2, 6
+406. Trichlorophenol, 2, 4, 5
+407. Triethylamine
+408. Triethylenemelamine . Trimethyl Chlorosilane
+410. Triethylpropane Phosphite
+411. Trinitroaniline
+412. Trinitroanisole, 2, 2, 4, 6
+413. Trinitrobenzene
+414. Trinitrobenzoic Acid
+415. Trinitrocresol
+416. Trinitrophenetole, 2, 5, 6
+417. Trinitroresorcinol, 2, 4, 6 ( Styphnic Acid)
+418. Trinitrotoluene
+419. Triorthocresyl Phosphate
+420. Triphenyl Tin Chloride
+421. Turpentine
+422. Uranium & Compounds
+423. Vanadium & Compounds
+424. Vinyl Chloride
+426. Vinyl Toluene
+427. Warfarin The Chemical Accidents (Emergency Planning, Preparedness and Response) Rules, 1996 Xylene Xylidine Zinc & Compounds Zirconium & Compounds
+SCHEDULE -2 See rules 2(b), 2(e) 2(g) S.No. Chemicals Threshold Planning Quantities (M.T.) 1 2 3
+1. Acrylonitrile 350
+2. Ammonia 60
+3. Ammonium nitrate (c) 350
+4. Ammonium nitrate fertilizers (d) 1,250
+5. Chlorine 10
+6. Flammable gases as defined in Schedule 1, 50 paragraph (b) (i)
+7. Highly flammable liquids as defined in 10,000 Schedule 1, paragraph (b) (ii)
+8. Liquid oxygen 200
+9. Sodium chlorate 25
+10. Sulphur dioxide 20
+11. Sulphur troxide 15
+12. Carbonyl chloride 0.750
+13. Hydrogen Sulphide 5
+14. Hydrogen fluoride 5
+15. Hydrogen cyanide 5
+16. Carbon disulphide 20
+17. Bromine 50
+18. Ethylene oxide 5
+19. Propylene oxide 5
+20. 2-Propenal (Acrolein) 20
+21. Bromomethane (Methyl bromide) 20
+22. Methyl isocyanate 0.150
+23. Tetraethyl Lead or tetramethyl lead 5
+24. 1,2 Dirbromoethane (Ethylene dibromide) 5
+25. Hydrogen chloride (liquified gas).25
+26. Diphenyl methane di-isocyanate (MDI) 20
+27. Toluene di-isocyanate (TDI) 10 Note: (a) The threshold quantities set out above relate to each installation or group of installations belonging to the same occupier where the distance between installations is not sufficient to avoid, in foreseeable circumstances, any aggravation of major accident hazards. These threshold quantities apply in any case to each group of installations belonging to the same occupier where the between the installations is less than 500 metres.
+(b) For the purpose of determining the threshold quantity of a hazardous chemical at an isolated storage, account shall also be taken of any hazardous chemical which is:-
+(i) in that part of any pipeline under the control of the occupier having control of the site, which is within 500 metres of that site and connected to it;
+(ii) at any other site under the control of the same occupier any part of the boundary of which is within 500 metres of the said site; and
+(iii) in any vehicle, vessel, aircraft or hovercraft under the control of the same occupier which is used for storage purpose either at the site or within 500 metres of it; But no account shall be taken of any hazardous chemical which is in a vehicle, vessel, aircraft or hovercraft used for transporting it.
+(c) This applies to ammonium nitrate and mixtures of ammonium nitrate where the nitrogen content derived from the ammonium nitrate is greater than 28 per cent by weight and to aqueous solutions of ammonium nitrate where the concentration of ammonium nitrate is greater than 90 per cent by weight.
+(d) This applies to straight ammonium nitrate fertilizers and to compound fertilizers where the nitrogen content derived from the ammonium nitrate is greater than 28 per cent by weight ( a compound fertilizer contains ammonium nitrate together with phosphate and/or potash)
+SCHEDULE - 3 see rule 2(b), 2(e), 2(g) Named Chemicals S. Chemical Threshold CAS number No. quantity 1 2 3 4 Group 1-TOXIC CHEMICALS
+1. Aldicarb 100 kg 116-06-3
+2. 4-Aminodiphenyl 1 kg 96-67-1
+3. Amiton 1 kg 78-53-5
+4. Anabasine 100 kg 494-52-0
+5. Arsenic pentoxide, Arsenic (V) acid and salts 500 kg
+6. Arsenic trioxide, Arsenious (III) acid & salts 100 kg
+7. Arsine (Arsenic hydride) 10 kg 7784-42-1
+8. Azinpho-ethyl 100 kg 2642-71-9
+9. Azinpho-methyl 100 kg 86-50-0
+10. Benzidine 1 kg 92-87-5
+11. Benzidine salts 1 kg -
+12. Beryllium (powders & “compounds”) 10 kg -
+13. Bis(2-chloroethyl) Sulphide 1 kg 505-60-2
+14. Bis (chloromethyl) ether 1 kg 542-88-1
+15. Carbofuran 100 kg 1563-66-2
+16. Carbophenothion 100 kg 786-19-6
+17. Chlorfenvinphos 100 kg 470-90-6
+18. 4-(Chloroformyl) morpholine 1 kg 15159-40-7
+19. Chloromethyl methyl ether 1 kg 107-30-2
+20. Cobalt (metal, oxides, carbonates, sulphides, as 1000 kg -powders) S. Chemical Threshold CAS number No. quantity 1 2 3 4
+21. Crimidine 100 kg 535-89-7
+22. Cyanothoate 100 kg 3734-90-0
+23. Cycloheximide 100 kg 66-81-9
+24. Demeton 100 kg 8065-48-3
+25. Dialifos 100 kg 10311-84-9
+26. OO-Diethyl S-ethylsuphinylmethyl 100 kg 2588-06-8 phosphorothioate
+27. OO-Diethyl S-ethylsuphonylmethyl 100 kg 2588-06-9 phosphorothioate
+28. OO-Diethyl S-ethylthiomethyl phosphorothioate 100 kg 2600-69-3
+29. OO-Diethyl S-isopropylthiomethyl 100 kg -phosphorodithioate
+30. OO-Diethyl S- propylthiomethyl 100 kg 3309-68-0 phosphorodithioate
+31. Dimefox 100 kg 115-26-4
+32. Dimethylcarbamoyl chloride 1 kg 79-44-7
+33. Dimethylnitrosamine 1 kg 62-75-9
+34. Dimethyl phospho amidocyanidic acid 1000 kg 7781-6
+35. Diphacinone 100 kg 82-66-6
+36. Disulfoton 100 kg 298-04-4
+37. EPN 100 kg 2104-64-5
+38. Ethion 100 kg 563-12-2
+39. Fensulfothin 100 kg 115-90-2
+40. Fluenetil 100 kg 4301-50-2
+41. Fluoroacetic acid, 1 kg 144-49-0
+42. Fluoroacetic acid, salts 1 kg
+43. Fluoroacetic acid, esters 1 kg
+44. Fluoroacetic acid, amides 1 kg
+45. 4-Fluorobutyric acid 1 kg
+46. S-Fluorobutyric acid, salts 1 kg S. Chemical Threshold CAS number No. quantity 1 2 3 4
+47. 4- Fluorobutyric acid, esters 1 kg
+48. 4- Fluorobutyric acid 1 kg
+49. 4- Fluorocrotonic acid, 1 kg 37759-72-1
+50. 4- Fluorocrotonic acid, salts 1 kg
+51. 4- Fluorocrotonic acid, esters 1 kg
+52. 4- Fluorocrotonic acid, amides 1 kg
+53. 4-Fluoro-2-hydroxybutyric acid 1 kg
+54. 4-Fluoro-2-hydroxy butyric acid, salts 1 kg
+55. 4-Fluoro-2-hydroxybutyric acid, esters 1 kg
+56. 4-Fluoro 2-hyrdoxybutyric acid, amides 1 kg
+57. Glyconitrile (Hydroxyacetonitrile) 100 kg 107-16-4
+58. 1, 2, 3, 7, 8, 9,-Hexachlorodibenzo-p-dioxine 100 kg 19408-74-3
+59. Hexamethylphophoramide 1 kg 680-31-9
+60. Hydrogen selenide 10 kg 7783-07-5
+61. Isobenzan 100 kg 297-78-9
+62. Isodrin 100 kg 465-73-6
+63. Juglone (5-Hydroxynaphthalene) 1, 4-dioone) 100 kg 481-39-0
+64. 4, 4-Methylenebis (2-chloroaniline) 10 kg 101-14-4
+65. Methyl isocyanate 150 kg 624-83-9
+66. Mevinphos 100 kg 7786-34-7
+67. 2-Napthylamine 1 kg 91-59-8
+68. Nickel (metal oxides, carbonates, sulphide, as 1000 kg -powders)
+69. Nickel tetracarbonyl 10 kg 13463-39-3
+70. Oxydisulfoton 100 kg 2497-07-6
+71. Oxygen difluoride 10 kg 7783-41-7
+72. Paraoxan (Deithyl 4-nitrophenyl phosphate) 100 kg 311-45-5
+73. Parathion 100 kg 56-38-2 S. Chemical Threshold CAS number No. quantity 1 2 3 4
+74. Parathion-methyl 100 kg 298-00-0
+75. Pentaborane 100 kg 19624-22-7
+76. Phorate 100 kg 298-02-2
+77. Phosazetim 100 kg 4104-14-7
+78. Phosgene (carbonul chloride) 750 kg 75-55-5
+79. Phoshamidon 100 kg 13171-21-6
+80. Phosphine (Hydrogen phosphide) 100 kg 5836-73-7
+81. Promurit ( 1-(3, 4-Dichlorophenyl)-3 100 kg 5836-73-7 triazenethiocarboxamide
+82. 1, 3-Propanesultone 1 kg 1120-71-4
+83. 1-Propene-2-chloro-1, 3-diol diacetate 10 kg 10118-72-6
+84. Pyrazoxom 100 kg 108-34-9
+85. Selenium hexafluoride 10 kg 7783-79-1
+86. Sodium selenite 100 kg 10102-18-8
+87. Stibine (Antimony hydride) 100 kg 7803-52-3
+88. Sulfotep 100 kg 3689-24-5
+89. Sulphur dichloride 1000 kg 10545-99-0
+90. Tellurium hexafluoride 100 kg 7783-80-4
+91. TEPP (Tetraethyl pyrophosphate) 100 kg 107-49-3
+92. 2, 3, 7, 8-Tetrachlorodibenzo-p-dioxine (TCDD) 1 kg 1746-01-6
+93. Tetramethylenedisulphotetramine 1 kg 80-12-6
+94. Thionazine 100 kg 297-97-2
+95. Tirpate (2, 4-Dimethyl-1, 3-dithiolane- 100 kg 26419-73-8 2carboxaldehyde O-methylcarbarnoyloxime)
+96. Trichloromethanesulphenyl chloride 100 kg 594-42-3
+97. 1-Tri ( cyclohexyl)v stannyl IIH-1, 2, 3-triazole 100 kg 40183-11-8
+98. Triethylenemelamine 10 kg 51-18-3
+99. Warfarin 100 kg 81-81-2 S. Chemical Threshold CAS number No. quantity 1 2 3 4 GROUP 2- TOXIC CHEMICALS
+100. Acetone cycanohydrin (2-Cyanopropan-2-1) 200 T 75-86-5
+101. Acrolein (2-Propenal) 20 T 107-02-8
+102. Acrylonitrile 20 T 107-13-1
+103. Allylalcohol (Propen-1-01) 200 T 107-18-6
+104. Allamine 200 T 107-11-9
+105. Ammonia 50 T 7664-41-7
+106. Bromine 40 T 7726-95-6 10 7. Carbon disulphide 20 T 75-15-0
+108. Chlorine 10 T 7782-50-5
+109. Diphenyl methane di-isocyanate (MDI) 20 T 101-68-8
+110. Ethylene dibormide (1,2-Dibormoethane) 5 T 106-93-4
+111. Ethyleneimine 50 T 151-56-4
+112. Formaldehyde (Concentration >90%) 5 T 50-00-0
+113. Hydrogen chloride (liquified gas) 25 T 7647-01-0
+114. Hydrogen cyanide 5 T 74-90-8
+115. Hydrogen fluoride 5 T 7664-39-3
+116. Hydrogen sulphide 5 T 7783-06-4
+117. Methyl bromide ( bromomethane) 20 T 74-83-9
+118. Nitrogen oxides 50 T 11104-93-1
+119. Propyleneimine 50 T 75-55-8
+120. Sulphur dioxide 20 T 7446-09-5
+121. Sulphur trioxide 15 T 7446-11-9
+122. Tetraethyl lead 5 T 78-00-2
+123. Tetramethyl lead 5 T 75-74-1
+124. Toluene 2, 4, di-isocyanate (TDI) 10 T 584-84-9 S. Chemical Threshold CAS number No. quantity 1 2 3 4 GROUP 3- HIGHLY REACTIVE CHEMICALS
+125. Acetylene (ethyne) 5 T 74-86-2
+126. 1. Ammonium nitrate (c) 350 T 6484-52-2 II. Ammonium nitrate in the form of fertilisers(d) 250 T
+127. 2,2-Bis (tert-butylperoxy) butane (concentration 5 T 2167-23-9 >70%)
+
+## Provision 128
+
+128. 1,1-Bis (tert-butylperoxy) cyclohexane 5 T 3006-86-8 (concentration –80%)
+
+## Provision 129
+
+129. tert-Butyl peroxyacetate (concentation –70%) 5 T 107-71-1
+
+## Provision 130
+
+130. tert-Butyl peroxyisobutyrate (concentration – 5 T 109-13-7 80%)
+
+## Provision 131
+
+131. tert-Butyl peroxy isopropyl carbonate 5 T 2372-21-6 (concentration –80%)
+
+## Provision 132
+
+132. Terty-Butyl peroxymaleate 5 T 1931-62-0 (concentration –80%)
+
+## Provision 133
+
+133. Tert-Butyl peroxypivalate (concentration –70%) 50 T 927-07-1
+
+## Provision 134
+
+134. Dibenzyl peroxydicarbonate (concentration – 5 T 2144-45-8 90%)
+
+## Provision 135
+
+135. Di-sec. butyl peroxydicarbonate (concentration – 5 T 19910-65-7 80%)
+
+## Provision 136
+
+136. Diethyl peroxydicarbonate (concentration –30%) 50 T 1466-78-5
+
+## Provision 137
+
+137. 2,2-Dihydroperoxypropane (concentration – 5 T 2614-76-8 30%)
+
+## Provision 138
+
+138. Di-isobutryl peroxide (concentration –80%) 5 T 3437-84-1
+
+## Provision 139
+
+139. Di-n-propyl peroxydicarbonate (concentration – 5 T 16066-38-9 80%)
+140. Ethylene oxide 5 T 75-21-8
+141. Ethyl nitrate 50 T 625-58-1
+
+## Provision 142
+
+142. 3,3,6,6,9,9-Hexamethyl-1, 2, 3, 4,5-tetra- 5 T 22397-33-7 oxacyclononanane ( concentration – 75%)
+143. Hydrogen 2 T 1333-74-0
+
+## Provision 144
+
+144. Methyl ethyl ketone peroxide (concentration – 5 T 1339-23-4 60%)
+
+## Provision 147
+
+147. Peracetic acid (concentration –60%) 5 T 79-21-0
+148. Propylene oxide 5 T 75-56-9
+149. Sodium chlorate 25 T 7775-09-9 GROUP 4- EXPLOSIVE CHEMICALS
+150. Barium azide 50 T 18810-58-7
+151. Bis (2, 4, 6-trinitrophenyl amine) 50 T 131-73-7
+152. Chlorotrinitrobenzene 50 T 28260-61-9
+153. Cellulose nitrate (Containing 12.6% Nitrogen ) 50 T 9004-70-0
+154. Cyclotetramethylenetetra nitramine 50 T 2691-41-0
+155. Cyclotrimethylenetrinitramine 10 T 121-82-4
+156. Diazodinitrophenol 10 T 87-31-4
+157. Diethylene glycol dinitrate 50 T 693-21-0
+158. Dinitrophenol salts 10 T -
+159. Ethylene glycol dinitrate 10 T 628-96-6
+160. 1-Guanyl-4-nitrosaminoguanyl-1-tetrazene 50 T 109-27-3
+161. 2, 2, 4, 4, 6, 6-Hexanitrostilbene 50 T 20062-22-0
+162. Hydrazine nitrate 50 T 13464-97-6
+163. Lead azide 50 T 13424-46-9
+164. Lead styphnate (lead 2, 4 6-trinitroresorcinoxide) 10 T 15424-40-9
+165. Mercury fulminate 50 T 628-86-4
+166. N-Methyl-N,2, 4, 6-tetranitroaniline 10 T 479-45-8
+167. Nitroglycerine 50 T 55-63-0
+168. Pentaerythritol tetranitrate 50 T 78-11-5
+169. Picric acid (2, 4, 6-Trinitrophenol) 50 T 88-89-1
+170. Sodium picramate 50 T 831-52-7
+171. Styphnic acid (2, 4, 6- Trinitroesorcinol) 50 T 82-71-3 S. Chemical Threshold CAS number No. quantity 1 2 3 4
+172. 1, 3,5-Triamino-2, 4, 6-trinitrobenzene 50 T 3058-38-9
+173. Trinitroaniline 50 T 26952-42-1
+174. 2, 4, 6-Trinitroanisole 50 T 606-95-9
+175. Trinitrobenzene 50 T 9935-42-6
+176. Trnitrobenzoic acid 50 T 129-66-8
+177. Trinitrocresol 50 T 602-99-3
+178. 2, 4, 6-Trinitrophenitole 50 T 4732-14-3
+179. 2, 4, 6-Trinitrotoluene 50 T 118-96-7
+PART-II Classes of Substances not specially named in Part-I
+1. 2. 3. GROUP 5- FLAMMABLE CHEMICALS
+1. Flammable gases: Substances which in the gaseous state at normal pressure and mixed with air become flammable and the boiling point of which at normal pressure is 20oC or below; 15t
+2. Highly flammable liquids: Substances which have a flash point lower than 23oC and the boiling point of which at normal pressure is above 20oC; 1000t
+3. Flammable liquids: Substances which have a flash point lower than 65oC and which remain liquid under pressure, where particular processing conditions, such as high pressure and high temperature, may create major accident hazards. 25t
+(a) The quantities set-out above relate to each installation or group of installations belonging to the same occupier where the distance between the installations is not sufficient to avoid, in foreseeable circumstances, any aggravation of major accident hazards. These quantities apply in any case to each group of installations belonging to the same occupier where the distance between the installations is less than 500 metres.
+(b) For the purpose of determining the threshold quantity of a hazardous chemical in an industrial installation account shall be taken of any hazardous chemicals which is:-
+(i) in that part of any pipeline under the control of the occupier having control of the site, which is within 500 metres off that site and connected to it;
+(ii) at any other site under the control of the same occupier any part of the boundary of which is within 500 metres of the said site; and
+(iii) in any vehicle, vessel, aircraft or hovercraft under the control of the same occupier which is used for storage purpose either at the site or within 500 metres of it; but no account shall be taken of any hazardous chemical which is in a vehicle, vessels, aircraft or hovercraft used for transporting it.
+(c) This applies to ammonium nitrate and mixture of ammonium nitrate where the nitrogen content derived from the ammonium nitrate is greater than 28% by weight and aqueous solutions of ammonium nitrate where the concentration of ammonium nitrate is greater than 90% by weight.
+(d) This applies to straight ammonium nitrate fertilizers and to compound fertilizers where the nitrogen content derived from the ammonium nitrate is greater than 28% by weight ( a compound fertilizer contains ammonium nitrate together with phosphate and/or potash).
+SCHEDULE – See rule 2(c), 2(e)
+1. Installations for the production, processing or treatment of organic or inorganic chemicals using for this purpose, among other:
+(a) alkylation
+(b) Amination by ammonolysis
+(c) carbonylation
+(d) condensation
+(e) dehydrogenation
+(f) esterification
+(g) halogenation and manufacture of halogens
+(h) hydrogenation
+(i) hydrolysis
+(j) oxidation
+(k) polymerisation
+(l) sulphonation
+(m) desulphurization, manufacture and transformation of sulphur-containing compounds
+(n) nitration and manufacture of nitrogen-containing compounds
+(o) manufacture of phosphorous containing compounds
+(p) formulation of pesticides and of pharmaceutical products
+(q) distillation
+(r) extraction
+(s) solvation
+(t) mixing
+2. Installations for distillation, refining or other processing of petroleum or petroleum products.
+3. Installations for the total or partial disposal of solid or liquid substances by incineration of chemical decomposition.
+4. Installations for production, processing or treatment of energy gases, for example, LPG, LNG, CNG*.
+5. Installations for the dry distillation of coal or lignite.
+6. Installations for the production of metals or non-metals by a wet process or by means of electrical energy.
+SCHEDULE –5 See rule 3(2)
+COMPOSITION OF THE CENTRAL CRISIS GROUP
+(i) Secretary, Chairperson Govt. of India, Ministry of Environment & Forests
+(ii) Joint Secretary/Adviser (Environment & Forests) Member Secretary
+(iii) Joint Secretary (labour) Member
+(iv) Joint Secretary/ Adviser (Chemical & Pharmaceuticals) ”
+(v) Director General, Civil Defence
+(vi) Fire Advisor, Directorate General Civil Defence ”
+(vii) Chief Controller of Explosive ”
+(viii) Joint Secretary, (Deptt. of Industries ) ”
+(ix) Director General, Indian Council of Medical Research ”
+(x) Joint Secretary (Health) ”
+(xi) Chairman, Central Pollution Control Board ”
+(xii) Director General, Indian Council of ” Agriculture Research ”
+(xiii) Director General, Council of scientific & Industrial Research ”
+(xiv) 4 Experts (Industrial Safety and Health) ”
+(xv) Joint Secretary (Fertilizers) ”
+(xvi) Director General (Telecom) ”
+(xvii) 2 Representatives of Industries to be nominated by the Central Govt. ” (xviii) Joint Secretary (Surface Transport) ”
+(xix) General Manager (Rail safety) ”
+(xx) Adviser, Centre for environment and Explosive safety ”
+(xxi) One Representative of Indian Chemical Manufacturers Association to be nominated by the Central Govt. ”
+SCHEDULE-6 See rule 6(2)
+COMPOSITION OF THE STATE CRISIS GROUP
+(i) Chief Secretary Chairperson
+(ii) Secretary (Labour) Member Secy.
+(iii) Secretary (Environment) Member
+(iv) Secretary (Health) ”
+(v) Secretary (Industries) ”
+(vi) Secretary (Public Health Engg.) ”
+(vii) Chairman, State Pollution Control Board ”
+(viii) 4-Experts (Industrial Safety & Health) to ” be nominated by the State Government
+(ix) Secretary/Commissioner(Transport) ”
+(x) Director(Industrial Safety)/Chief ” Inspector of Factories
+(xi) Fire Chief ”
+(xii) Commissioner of Police ”
+(xiii) One Representative from the Industry to be ” nominated by the State Govt. ”
+SCHEDULE-7 See rule 8
+COMPOSITION OF THE DISTRICT CRISIS GROUP
+(i) District Collector Chairperson
+(ii) Inspector of Factories Member Secy.
+(iii) District Energy Officer Member
+(iv) Chief Fire Officer Member
+(v) District Information Officer ”
+(vi) Controller of Explosives ”
+(vii) Chief, Civil Defence ”
+(viii) One Representative of Trade Unions to be nominated by the District Collector ”
+(ix) Deputy Superintendent of Police
+(x) District Health Officer/Chief Medical Officer ”
+(xi) Commissioner, Municipal Corporations ”
+(xii) Representative of the Department of Public Health Engineering ”
+(xiii) Representative of Pollution Control Board ”
+(xiv) District Agriculture Officer ”
+(xv) 4 Experts (Industrial Safety & Health) to be ” nominated by the District Collector
+(xvi) Commissioner (Transport) ”
+(xvii) One Representative of Industry to be nominated ” by the District Collector (xviii) Chair-person/Member-Secretary of Local ” Crisis Groups
+SCHEDULE-8 See rule 8)
+COMPOSITION OF THE LOCAL CRISIS GROUPS
+(i) Sub-divisional Magistrate / District Chairperson Emergency Authority
+(ii) Inspector of Factories Member Secy.
+(iii) Industries in the District/Industrial area/ Member industrial pocket
+(iv) Transporters of Hazardous Chemicals ” (2 Numbers)
+(v) Fire Officer ”
+(vi) Station House Officer (Police) ”
+(vii) Block Development Officer ”
+(viii) One Representative of Civil Defence ”
+(ix) Primary Health Officer ”
+(x) Editor of local News paper ”
+(xi) Community leader/Sarpanch/Village ” Pradhan nominated by Chair-person
+(xii) One Representative of Non-Government ” Organisation to be nominated by the Chair-person
+(xiii) Two Doctors eminent in the Local area, to ” be nominated by Chair-person
+(xiv) Two Social Workers to be nominated by the ” Chair-person 3-15/91-HSMD VIJAI SHARMA, Jt. Sect.
+

@@ -1,0 +1,51 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1953-uttar-pradesh-the-u-p-sugar-and-power-alcohol-industries-labour-welfar:3fd632250b4a"
+source_text_sha256: "3fd632250b4a7c5e8209930901478d226eac32ee4b67d41e4acebfd88ef157bb"
+---
+
+# The U.P. Sugar and Power Alcohol Industries Labour Welfare and Development Fund Act, 1950 (Uttar Pradesh)
+
+Original: [[Statutes/uttar-pradesh/1953-uttar-pradesh-the-u-p-sugar-and-power-alcohol-industries-labour-welfar-249774bb87-3fd632250b4a]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 10
+
+10. U.P. Sugar and Power Alcohol Labour Housing Board.— (1) The State Government shall, by notification in the official Gazette, constitute a U.P. Sugar and Power Alcohol Labour Housing Board to prepare and to carry out, subject to the previous approval of the State Government, schemes financed from the Housing Account of the Fund for the provision of suitable housing accommodation for labour employed in the sugar and power alcohol industries and carry out the other functions of the Housing Board under this Act.
+(2) The Commissioner shall be the Chairman of the Housing Board, and the other members thereof shall be appointed by the State Government and shall be in such number and chosen In such manner as may be prescribed.
+(3) The Housing Board shall be a body corporate by the name of the U.P. (Sugar and Power Alcohol) Labour Housing Board, having perpetual succession and a common seal, with power to acquire property, both movable and immovable and shall, by the said name sue, and be sued.
+(4) No act done by the Housing Board shall be called in question on the ground merely of the existence of any vacancy in, or defect in the constitution of the Housing Board. 1-For Constitution of U.P. Sugar and Power Alcohol Housing Board, see Not. No. 2307 (LL)/XVIII-235(LL)-51, dated October 1, 1951. LAW RELATING TO SUGAR INDUSTRIES IN U.P.
+11. Condition for occupation of housing accommodation, - (1) The occupation by any person of any housing accommodation provided out of the Housing Account of the Fund shall be subject to compliance by the person at all times with such conditions relating to his occupation of such accommodation as may be prescribed.
+(2) Before any person occupies any such accommodation he shall be furnished with a copy of the conditions referred to in sub-section (1) and if he so desires the said conditions shall be explained to him in a language which he understands; and the Housing Board shall cause to be published, In such manner as it thinks best adapted for Informing the persons concerned, any changes which may from time to time be made in the said conditions.
+(3) If, in the opinion of the Housing Board any person In occupation of any such accommodation fails or ceases to comply with any of the conditions referred to in sub-section
+(1), it may, by notice in writing require him to vacate the accommodation on or before such date, not being less than thirty days after the service of the notice as may be specified in the notice, and the occupation of such accommodation by such person or any dependent of his after the date so specified shall be unlawful; and such person or dependant may be evicted from such accommodation in addition to any other, mode by an application inane In that behalf by the Housing Board to the District Magistrate or any other Magistrate authorised in that behalf by the District Magistrate, and then the District Magistrate or the Magistrate so authorized, may thereupon evict the person or the dependent from the accommodation:
+Provided that an employee in occupation of an accommodation shall not be evicted therefrom on his dismissal or removal notwithstanding anything in that behalf contained in the conditions prescribed under sub-section (1), until seven days next after the expiry of the period of limitation fixed for referring of the industrial dispute arising from such dismissal or removal for settlement in accordance with the law relating to settlement of Industrial disputes, and where the dispute has been so referred, until it has, been finally disposed of.
+(4) The Magistrate may, in evicting such person or his dependent under sub-section (3), use or cause to be used such force as may be necessary in getting the accommodation vacated.
+(5) There shall be payable in respect of the occupation of any such accommodation as aforesaid rent at such rate as may be prescribed:
+Provided that the Housing Board may remit, subject to compliance at all times with the conditions referred to in sub-section (1), either the whole or any part of the prescribed rent:
+Provided further that where, in case of any person who is by virtue of a remission under the first proviso paying either no rent or a reduced rent, the Housing Board has reason to believe that such person has contravened any of the said conditions It may by notice in writing require such person to pay, with effect on and after the expiry of seven days from the service of the notice. rent for the accommodation occupied by him at the full prescribed rate. THE U.P. SUGAR & POWER ALCO. IND. LAD. WEL. & DEV. FUND ACT,
+(6) All rent payable in respect of the occupation of such accommodation as aforesaid, whether at the full prescribed rate or at a lesser rate, shall be recoverable as an arrear of land revenue.
+12. Advisory Committee. (1) The State Government may, by notification' in the official Gazette, constitute an Advisory Committee, to advise on matters on which the State Government or the Housing Board is required by this Act to consult the Committee and on any other matters arising out of the administration of this Act which the State Government may refer to it for advise.
+(2) The members of the Advisory Committee shall be appointed by the State Government and shall be of such number and chosen in such manner as may be prescribed:
+Provided that the Advisory Committee shall include an equal number of members representing Government, the owners of sugar and power alcohol factories and workmen employed in them.
+(3) The Chairman of the Advisory Committee shall be appointed by the State Government.
+13. Appointment and powers of officers.- (1) The State Government may appoint a Labour Welfare Commissioner and such number of Inspectors, Welfare Officers and other staff, as it thinks fit, to supervise and carry out measures financed from the Fund.
+(2) Any person so appointed shall be deemed to be a public servant within the meaning of Section 21 of the Indian Penal Code.
+(3) The Commissioner or any Inspector or Welfare Officer may, with such assistance, if any, as he thinks fit, enter at all reasonable times any place which he considers it necessary to enter for the purpose of supervising or carrying out the measures financed from the Fund, and may do therein anything necessary for the proper discharge of his duties.
+14. Power to make rules.- (1) The State Government may, by notification in the official Gazette, and subject to the condition of previous publication, make rules to carry into effect the purposes of this Act.
+(2) Without prejudice to the generality of the foregoing power, rules made under this section may provide for-
+(i) the composition of the Housing Board, the manner in which its members shall be chosen, the term of office of its members, the allowances, if any, payable to them and the manner in which the Housing Board shall conduct its business, including the number of members necessary to form a quorum at a meeting thereof; LAW RELATING TO SUGAR INDUSTRIES IN U.P.
+(ii) the books of account to be maintained by the Housing Board, and the form of its financial estimates and statements of account.
+(iii) the composition of the Advisory Committee, the manner In which its members shall be chosen, the term of office of Its members. the allowances, if any, payable to them and the manner in which the Advisory Committee shall conduct Its business.
+(iv) the apportionment between the Housing Account, the General Welfare Account and the Development Account of the Fund, of the expenditure on the administration of the Fund and on the salaries and allowances of the Commissioner, Inspectors, Welfare Officers and other staff employed for the purposes of this Act;
+(v) the standard of dispensary service to be provided by owners to sugar power alcohol industries for the purposes of sub-section (2) of Section 4, and the Inspection and supervision of the dispensaries and other places at which such services are provided:
+(vi) the application by owners of sugar and power alcohol factories for grants-in-aids, the authority to whom, and the manner in which such applications shall be made, and the particulars to be specified in such applications;
+(vi) the conditions governing. the grant of money from the General Welfare Account of the Fund to a local authority. Housing Society or the owner,' agent or manager of a sugar and power alcohol factory:
+(viii) the rate of rent for housing accommodation provided out of the Housing Account of the Fund:
+(ix) the conditions of service and the duties of Inspectors. Welfare Officers and other officers appointed to supervise or carry out measures financed from the Fund;
+(x) the duties and functions of the Commissioner;
+(ix) the furnishing by owners, agents or managers of sugar and power alcohol factories of statistical or other information, and the punishment by fine not exceeding two hundred rupees on failure to comply with the requirements of any rules made under this clause; ".
+(xii) the matters which are to be and may be prescribed. Short Notes Rules have to be reasonable, fair and not grossly unjust if they are to survive the test of Articles 14 and 16 of the Constitution, State of U.P. v. Ram Gopal Shukla, 1981(2) SLR 3 SC: AIR 1983 SC 803. A rule made in exercise of the powers conferred by the Constitution may be enforceable as a statutory rule. The statutory rule or rules having the statutory force cannot be amended or superseded by issuing administrative Instructions but if the statutory rules are silent on any point. Government can fill up the gaps by issuing administrative instructions not inconsistent with the rules already framed. Sant Ram v. State of Rajasthan, AIR 1967 SC 1910.
+

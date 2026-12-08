@@ -1,0 +1,177 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1981-punjab-sind-bank-officer-employees-conduct-regulation-1981:40aed7c99317"
+source_text_sha256: "40aed7c9931733c9541f379a69756f1dbc92539538efc0200937caca6e598820"
+---
+
+# Punjab & Sind Bank Officer Employees’ Conduct Regulation, 1981
+
+Original: [[Statutes/central/1981-punjab-sind-bank-officer-employees-conduct-regulation-1981-ddbd4b82c7-40aed7c99317]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 3
+
+3. General.—(1) Every officer employee shall, at all times take all possible steps to ensure and protect the interests of the bank and discharge his duties with utmost integrity, honesty, devotion and diligence and do nothing which is unbecoming of an officer employee.
+(2) Every officer employee shall maintain good conduct and discipline and show courtesy and attention to all persons in all transactions and negotiations.
+(3) No officer employee shall, in the performance of his official duties or in the exercise of powers conferred on him, act otherwise than in his best judgment except when he is acting under the direction of his official superior.
+Provided wherever such directions are oral in nature the same shall be confirmed in writing by his superior official.“ (Amended Staff Circular No. 2639 Dated 31.12.2002.)
+(4) Every officer employee shall take all possible steps to ensure the integrity and devotion to duty of all persons for the time being under his control and authority.
+
+## Provision 4
+
+4. Observance of Secrecy.—Every officer employee shall maintain the strictest secrecy regarding the bank’s affairs and the affairs of its constituents and shall not divulge directly or indirectly any information of a confidential nature either to a member of the public or to a outside agency or to any other employee of the bank not entitled to such information unless-
+(i) divulging of such information is in accordance with the law or in accordance with the practices and usages customary amongst banks;
+(ii) he is compelled to divulge such information judicial or other authority;
+(iii) instructed to do so by a superior officer in the discharge of his duties.
+5. (1)No officer employee shall use his position or influence directly or indirectly to secure employment for any person related, whether by blood or marriage to the employee or to the employee’s wife or husband, whether such a person is dependent on the employee or not.
+(2) No officer employee shall, except with the prior permission of the competent authority permit his son, daughter or any other member of his family to accept employment in any private undertaking with which he has official dealings or in any other undertaking having to his knowledge official dealings with the bank;
+Provided that where the acceptance of the employment cannot await prior permission of the competent authority or is otherwise considered urgent the matter shall be reported to the competent authority within 3 months from the date of the receipt of offer of employment (Staff Circular No.2267 dated 28.7.93) and the employment may be accepted provisionally subject to the permission of the competent authority.
+(3) No officer employee shall, in the discharge of his official duties, knowingly grant or authorize the grant of any advance or banking facilities to or enter into or authorize entering into by or on behalf of the bank any contract, agreement, arrangement or proposal in any matter or given or sanction any contract or loan to any undertaking or person if any member of his family is employed in that undertaking or under that person or if he or any member of his family has interests in such matters or contracts in any other manner and the officer employee shall refer every such matter or contract or loan to his superior officer and the matter or contract or loan shall thereafter be disposed of according to the instructions of the authority to whom such reference is made. EXPLANATION: A person is not deemed to have any interest in an undertaking for the purpose of this sub-regulation, if he is only a shareholder having not more than 2 per cent of the paid up capital of the undertaking in his name.
+
+## Provision 6
+
+6. Taking up Outside Employment.—(1).No officer employee shall except with the previous sanction of the bank, engage directly or indirectly in any trade or business or undertake any other employment;
+Provided that an officer employee may, without such sanction undertake honorary work of a social or charitable nature or occasional work of a literary, artistic, scientific, professional, cultural, educational, religious or social character, subject to the condition that his official duties do not thereby suffer; but he shall not undertake, or shall discontinue such work if so directed by the competent authority after recording reasons for the same.. (Amended vide Staff Circular No. 2639 dated 31.12.2002) EXPLANATION: Canvassing by an officer employee in support of the business of insurance agency or commission agency, owned or managed by a member of his family shall be deemed to be a breach of this sub-regulation.
+(2) Every officer employee shall report to the bank if any member of his family is engaged in a trade or business or owns or manages an insurance agency or commission agency.
+(3) No officer employee shall, without the previous sanction of the bank, except in the discharge of his official duties, take part in the registration, promotion or management of any bank or other company which is required to be registered under the Companies Act, 1956 (1 of 1956) or any other law for the time being in force or any co-operative society for commercial purposes:
+Provided that an officer employee may take part in registration, promotion or management of a co-operative society registered under the Co-operative Societies Act, 1912 (2 of 1912) or any other law for the time being in force, or of a literary, scientific or charitable society registered under the Societies Registration Act, 1860 (21 of 1860) or any corresponding law in force.
+(4) No officer employee shall accept any payment in the form of fee, remuneration, honorarium and the like in cash or kind for any work done by him for any public body or any private person without the sanction of the competent authority. (Amended vide staff circular No.2639 dt. 31.12.2002)
+(5) No officer employee shall act as an agent of, or canvass business in favour of an Insurance Company or Corporations in his individual capacity.
+
+## Provision 7
+
+7. Contribution to Newspapers, Radio etc.—(1)No Officer employee shall except with the previous sanction of the competent authority, own wholly or in part or conduct or participate in the editing or management of any newspaper or any other periodical publication.
+(2) No officer employee shall except with the previous sanction of competent authority or except in the bonafide discharge of his duties participate in radio broadcast or contribute any article or write any letter either in his own name of anonymously or in the name of any other person to any newspaper or periodical or make public, or publish or cause to be published or pass on to others any document, paper or information which may come into his possession in his official capacity.
+(3) No officer employee shall except with the previous sanction of the competent authority publish or cause to be published any book or any similar printed matter of which he is the author or not or deliver talk or lecture in public meetings or otherwise:
+Provided that no such sanction is, however, required if such broadcast or contribution of publication is of a purely literary, artistic, scientific, professional, cultural, educational, religious or social character.
+
+## Provision 8
+
+8. Demonstration.—) No officer employee shall engage himself or participate in any demonstration which is prejudicial to the interests of the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality, or which involves contempt of court, defamation or incitement to an offence. 9).No officer employee shall join, or continue to be a member of an association, the objects or activities of which are prejudicial to the interest of the sovereignty and integrity of India or public order or morality.
+
+## Provision 10
+
+10. Giving Evidence.—(1)Save as provided in sub-regulation (3) no officer employee shall, except with the previous approval of the competent authority, give evidence in connection with any enquiry conducted by any person, committee or authority.
+(2) Where any approval has been accorded under sub-regulation(1), no officer employee giving such evidence shall criticize the policy or any action of the Government or of a State Government or of the bank.
+(3) Nothing in this regulation shall apply to any evidence given-
+(a) at an enquiry before an authority appointed by the Government, State Government, Parliament or a State Legislature; or
+(b) in any judicial enquiry; or
+(c) at any departmental enquiry ordered by the competent authority.
+11. (1) No officer employee shall, except with the previous sanction of the competent authority, receive any complementary or valedictory ion address or accept any testimonial or attend any meeting or entertainment held in his honor, or in the honor of any other employee of the bank:
+Provided that nothing in this sub-regulation shall apply to –
+(a) a farewell entertainment of a substantially private and informal character held in honor of the officer employee or any other employee of the bank on the occasion of his retirement or transfer or any person who has recently quitted the service of the bank; and
+(b) the acceptance of simple and inexpensive entertainment arranged by association of employees of the bank.
+(2) (a) No officer employee shall either directly or indirectly exercise pressure on influence or any employee of the bank to induce or compel him to subscribe towards any farewell entertainment.
+(b) No officer employee shall collect subscription for farewell entertainment from any immediate or lower grade employee for the entertainment of any employee belonging to any higher grade.
+
+## Provision 12
+
+12. Seeking of Influence.—No officer employee shall bring or attempt to bring any political or other outside influence to bear upon any superior authority to further his interests in respect of matters pertaining to his service under the bank.
+13. (1) No officer employee shall absent himself from his duty or be late in attending office or leave the station without having first obtained the permission of the competent authority:
+Provided that in the case of unavoidable circumstances where availing of prior permission is not possible or is difficult, such permission may be obtained later subject to the satisfaction of the competent authority that such a permission could not have been obtained.
+(2) No officer employee shall ordinarily absent himself in case of sickness or accident without submitting a proper medical certificate.
+Provided that in the case of temporary indisposition or sickness of a casual nature, the production of a medical certificate may, at the absolute discretion of the competent authority, be dispensed with.
+14. (1) Save as otherwise provided in these regulations, no officer employee shall accept or permit any member of his family or any person acting on his behalf to accept any gift. EXPLANATION: The expression `gift’ shall include free transport, boarding, lodging or other service or any other pecuniary advantage when provided by any person other than a near relative or a personal friend having no official dealings with the officer employee. Note: A casual meal, lift or other social hospitality shall not be deemed to be a gift.
+(2) On occasions such as marriages, anniversaries, funerals or religious functions when the making of gifts is in conformity with the prevailing religious or social practice, an officer employee may accept gifts from his near relatives but he shall make a report to the competent authority if the value of the gifts exceeds Rs.500/-.
+(3) On such occasions as specified in sub-regulation (2) an officer employee may also accept gifts from his personal friends having no official dealings with him but he shall make a report to the competent authority if the value of such gifts exceeds Rs.200/-.
+(4) In any other case, the officer employee shall not accept any gifts without the sanction of the competent authority if the value of the gifts exceeds Rs.75/-.
+Provided that when more than one gift has been received from the same person or concern within a period of 12 months, the matter shall be reported to the competent authority if the aggregate value thereof exceeds Rs.500/-.
+(5) No officer employee shall -
+(i) give or take or abet the giving or taking of dowry; or
+(ii) demand, directly or indirectly from the parents or guardian or a bride or bridegroom, as the case may, any dowry. EXPLANATION: For the purpose of this regulation “Dowry” has the same meaning as in the Dowry Prohibition Act, 1961 (28 of 1961). Note: As a normal practice an officer employee shall not accept any gift from any person or institution having official dealings with the officer employee.
+
+## Provision 15
+
+15. Lending and Borrowings.—No officer employee shall, in his individual capacity -
+(i) borrow or permit any member of his family to borrow or otherwise place himself or a member of his family under a pecuniary obligation to a broker or a money lender or a subordinate employee of the bank or any person, association of person, firm, company, or institution, whether incorporated or not having dealing with the bank;
+(ii) buy or sell stocks, shares or securities of any description without funds to meet the full cost in the case of a purchase or scrips or delivery in the case of a sale;
+(iii) incur debts at a race meeting;
+(iv) lend money in private capacity to a constituent of the bank or have personal dealings with such constituent in the purchase or sale of bills of exchange, Government paper or any other securities; and
+(v) guarantee in his private capacity the pecuniary obligations of another person or agree to indemnify in such capacity another person from loss except with the previous permission of the competent authority;
+Provided that an officer employee may, give to or accept from a relative or personal friend a purely temporary loan of a small amount free of interest, or operate a credit account with a bonafide tradesman or make an advance of pay to his private employee:
+Provided further that an officer employee may obtain a loan from a cooperative credit society of which he is a member or stand as a surety in respect of a loan taken by another member from a cooperative credit society of which he is a member.
+
+## Provision 16
+
+16. Advance drawl of Salary.—No officer employee shall draw his salary in advance or over draw his account with the bank against security or otherwise, without the previous sanction of the competent authority.
+17. No officer, employee shall, except with the previous sanction of the competent authority, ask for or accept contribution to or otherwise associate himself with the raising of any funds or other collections in cash or in kind in pursuance of any objective whatsoever.
+
+## Provision 18
+
+18. Speculations in Stocks and Shares & Investments.—No officer employee shall speculate in any stock, share or securities or commodities or valuables of any descriptions or shall make investments which are likely to embarrass or influence him in the discharge of his duties:
+Provided that nothing in this regulation shall be deemed to prohibit an officer employee from making a bonafide investment of his own funds in such securities as he may wish to buy. NOTE: Frequent purchase or sale or both of share or securities or other investments shall be deemed to be speculation for the purpose of this regulation.
+
+## Provision 19
+
+19. Indebtedness.—An officer employee shall so manage his private affairs as to avoid habitual indebtedness or insolvency. An officer employee against whom any legal proceedings are instituted for the recovery of any debt due from him or for adjudging him as an insolvent shall forthwith report the full facts of the legal proceedings to the bank.
+
+## Provision 20
+
+20. (1) Every officer employee, on his first appointment, and every other employee of the bank, on promotion to a post of an officer employee in the bank, shall submit a return of his assets and liabilities giving full particulars regarding –
+(a) the immovable property inherited by him or owned or acquired by him or held by him on lease or mortgage, either in his name or in the name of any member of his family or in the name of any other person;
+(b) shares, debentures and cash including bank deposits inherited by him or similarly owned or acquired or held by him;
+(c) other movable property inherited by him or similarly owned or acquired or held by him; and
+(d) debts and other liabilities incurred by him directly or indirectly;
+Provided that in the case of an officer employee who is already in service in the bank on the date these regulations come into force, shall submit a return in terms of this regulation within three months of coming into force of these regulations, the return being with reference to the assets and liabilities as enumerated above of the officer employee on the date these regulations come into force.
+(2) Every officer employee shall, every year submit a return on his, movable, immovable and valuable property including liquid assets like, Shares, Debentures as on 31st March of that year to the Bank before the 30th day of June of that year. (Staff circular No.2267 dated. 28.07.93)
+(3) No officer employee shall except with the previous knowledge of the competent authority acquire or dispose of any immovable property by lease, mortgage’ purchase, sale, gift or otherwise, either in his own name or in the name of any member of his family:
+Provided that the previous sanction of the competent authority shall be obtained by the officer employee if any such transaction is –
+(a) with a person having official dealings with the officer employee;
+(b) other wise than through a regular or reputed dealer.
+(4) Every officer employee shall report to the Competent Authority every transaction concerning movable property owned or held by him either in his own name or in the name of a member of his family if the value of such a property exceeds Rs.25000/-. (Staff circular No.2640 dated. 31.12.2002)
+Provided that the previous sanction of the competent authority shall be obtained if any such transaction is –
+(a) with a person having official dealings with the officer employee or
+(b) otherwise than through a regular or reputed dealer.
+(5) The bank may at any time, by general or special order, require an officer employee to furnish within a period to be specified in the order a full and complete statement of such movable or immovable property held or acquired by him or on his behalf or by any member of his family as may be specified in the order. Such a statement shall, if so required by the bank, include the details of the means by which or the sources from which such property was acquired.
+
+## Provision 21
+
+21. Vindication of Act and Character of the Officer Employee.—No officer employee shall, except with the previous sanction of the bank, have recourse to any court or to the press for the vindication of any official act which has been the subject matter of adverse criticism or an attack of a defamatory character:
+Provided that nothing in this regulation shall be deemed to prohibit an employee from vindicating his private character or any act done by him in his private capacity and where any action for vindicating his private character or any act done by him in private capacity is taken, the officer employee shall submit a report to his immediate superior within a period of three months from the date such action is taken by him. (Staff Circular No. 2118 dated 9.11.90)
+
+## Provision 22
+
+22. Restrictions Regarding Marriage.—(1) (i) No officer employee shall enter into, or contract, a marriage with a person having a spouse living and
+(ii) No officer employee, having a spouse living, shall enter into, or contract, a marriage with any person:
+Provided that the bank may permit an officer employee to enter into, or contract, any such marriage as is referred to in clause (i) or (ii) if it is satisfied that –
+(a) such marriage is permissible under the personal law applicable to such officer employee and the other party to the marriage; and
+(b) there are other grounds for so doing.
+(2) An officer employee who has married or marries a person other than of Indian Nationality shall forthwith intimate the fact to the bank.
+23. An officer employee shall -
+(a) strictly abide by any law relating to intoxicating drinks or drugs in force in any area in which he may happen to be for the time being;
+(b) not be under the influence of any intoxicating drinks or drugs during the course of his duty and shall also take due care that the performance of his duties at any time is not affected in any way by the influence of such drink or drug;
+(c) refrain from consuming any intoxicating drink or drug in a public place;
+(d) do not appear in a public place in a state of intoxication;
+(e) not use any intoxicating drink or drug to excess.
+Explanation: For the purpose of this rule `public place’ means any place or premises (including clubs, even exclusively meant for members where it is permissible for the members to invite non-members as guests, bars and restaurants, conveyance) to which the public have or are permitted to have access, whether on payment or otherwise.
+
+## Provision 24
+
+24. Acts of Misconduct.—A breach of any of the provisions of these regulations shall be deemed to constitute a misconduct punishable under the Punjab & Sind Bank Officer Employees’ (discipline and Appeal) Regulations, 1981.
+24A. (1) No officer employee shall indulge in any action of Sexual harassment of any woman at her work place.
+(2) Every officer employee who is in-charge of a work place shall take appropriated steps to prevent sexual harassment to any woman at such work place.
+Explanation For the purpose of this regulation, “sexual harassment” includes such un-welcome sexually determined behaviour (whether directly or otherwise) as –
+(a) physical contact and advances;
+(b) a demand or request for sexual favours;
+(c) sexually coloured remarks;
+(d) showing pornography; or
+(e) any other unwelcome physical, verbal or non-verbal conduct of a sexual nature. (Ref. Staff Cir. No. 2599 dated. 28.02.2001) Model Policy and Procedure to Prevent Sexual Harassment at Work Place of Punjab & Sind Bank which has been made effective from January 1, 2005 is attached here with.
+
+## Provision 25
+
+25. Interpretation.—If any question arises as to the application or interpretation of any of these regulations, it shall be referred to the Board for its decision.
+26. (1)Every rule, regulation, bye-law or every provision in any agreement or resolution corresponding to any of the regulations herein contained and in force immediately before the commencement of these regulations and applicable to the officer employees to whom these regulations are applicable is hereby repealed:
+(2) Notwithstanding such repeal any order made or action taken under the provisions so repealed shall be deemed to be made or taken under the corresponding provisions of these regulations.
+COMPETENT AUTHORITY UNDER PUNJAB & SIND BANK OFFICER EMPLOYEES’ (CONDUCT) REGULATIONS 1981 GIST OF STAFF CIRCULAR NO.2339, 2343 DATED: 20.05.95 & 03.06.95 In supersession to Staff Circular No.1611 dated 03.11.1986. In exercise of power conferred by Regulation 2(e) of Punjab & Sind Bank officers Employees’ (Conduct) Regulations, 1981 Board of Directors of the bank have appointed the following as Competent Authority for the purpose of the said Regulations: Regulation Regarding Competent Authority for Officers in
+JMGS I SMGS IV TEGS TEGS
+MMGS II AND V VI VII
+MMGS III 5 Employment of ZM or AGM GM & above E.D. C.M.D. members of family & above of Bank officers in firms enjoying the Bank clientage & credit facilities to Concerns. 6 Taking outside employment. ZM or AGM GM & above E.D. C.M.D. & above. 7 Contribution to Newspaper, Radio etc. ZM or AGM M & above E.D. C.M.D. & above 10 Giving Evidence ZM or AGM GM & above E.D. C.M.D. & above 11 Public demons-tration in honour ZM or AGM GM & above E.D. C.M.D. of Bank Officers & above Regulation Regarding Competent Authority for Officers in
+JMGS I SMGS IV TEGS TEGS
+MMGS II AND V VI VII
+MMGS III 13 Absence from duty. Leave Leave Leave Leave Sanctioning Sanctioning Sanctioning Sanctioning Authority Authority Authority Authority 14 Accepting of Gifts ZM or AGM GM & above ED CMD & above 15Lending & Borrowing. ZM or AGM GM & above ED CMD & above
+16. Advance Withdrawal of Salary ZM or AGM GM & above ED CMD & above
+17. Subscription ZM or AGM GM & above ED CMD & above 20 Movable/Immovable & Valuable Property ZM or AGM GM & above ED CMD & above
+21. Vindication of Acts ZM or AGM GM & above ED CMD and Character of Officer & above Employee 22 Restriction regarding ZM or AGM GM & above ED CMD marriage & above
+

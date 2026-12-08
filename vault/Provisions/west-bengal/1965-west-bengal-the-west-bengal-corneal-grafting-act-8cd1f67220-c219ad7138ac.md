@@ -1,0 +1,30 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1965-west-bengal-the-west-bengal-corneal-grafting-act:c219ad7138ac"
+source_text_sha256: "c219ad7138ac3e7e1a40f5445da62fbecae2c3e394a75594671b2212a03c3ea5"
+---
+
+# The West Bengal Corneal Grafting Act, 1965
+
+Original: [[Statutes/west-bengal/1965-west-bengal-the-west-bengal-corneal-grafting-act-8cd1f67220-c219ad7138ac]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 3
+
+3. Authority for rem°. v,1 of eyes of deceased persons.—. Save as hereinafter otherwise provided in this Act,—
+(1) if -any person, either in writing at any time or orally in the presence of two or more witnesses during his last illness, has expressed a request that his eyes be used for therapeutic purposes then, after his death, the person lawfully in possession of the body of the deceased person may, unless he has reason to believe that such request was subsequently withdrawn, authorise the removal of the eyes from the body of the -deceased -for use for those purposes;
+(2) without prejudice to the provisions of clause (1), the person.lawfully in possession of the body of a deceased person may authorise the removal of the eyes from the body of the deceased for use for the purposes aforesaid unless such person has reason to believe—
+(a) that the deceased had expressed an objection to his eyes being so dealt with after his death and had not withdrawn such objection; or
+(h) that a near relative of the deceased objects to the deceased's eyes being so dealt with. Exptanation.—In this section the expression "person lawfully in possession of the body" of a deceased person does not include a person who has been entrusted with the body of a deceased person solely for the purpose of its interment, burial. .cremation or disposal in any other way but includes, in the case of the body of a deceased person lying in any. hospital, prison, nursing home or other institution and not claimed by The West Bengal Corneal Grafting Act, 1965.(cid:9) 3 x x ot1965, (Sections 4-8. ) any near relative of the deceased person within such time as may be prescribed, the person having the control and management of such hospital, prison, nursing home or other institu-tion, as the case may be.
+4. Authority for the 'removal of the eyes from the body Authority of any deceased person shall not be given under section 3 not to be if the person empowered thereunder to give such authority revretsniomeir: knows or has reason to believe that an inquest may be eamsta, required to be held on the body in accordance with the ees. provisions of any law for (cid:9) time being in force in that behalf.
+5. (1) Subject to the provisions of sub-section (2) an Removal authority given under the provisions of this Act in respect of eyes, of any deceased person shall be sufficient warrant for the removal of the eyes from the body of. such deceased person and for the use of the eyes so removed for the purposes aforesaid.
+(2) No removal of eyes from the body of any deceased person under an authority given under this Act shall be effected except by an authorised medical practitioner who must have satisfied himself by a personal examination of the body that life is extinct.
+(3) Any eye removed from the body of a deceased person under an authority given under this Act shall, after such removal, be made over by the authorised medical practi-tioner removing the eye to the nearest approved institution and shall be kept therein for use for therapeutic purposes.
+6. If any person contravenes, or abets the contravention of, any of the provisions of this Act, he shall, on conviction before a Magistrate, be punishable with imprisonment which may extend to- six months or with fine which may extend to five hundred rupees or with both.
+7. (1) Nothing in this Act shall be construed as render-ing unlawful any dealing with, or with any part of, the body of any deceased person which would have been lawful it this Act had not been passed.
+(2) Notwithstanding anything contained in section 297 of the Indian Penal Code, an authority for the removal of the eyes from the body of a. deceased person given in accord-ance with. the provisions of this Act or the removal of the eyes from the body of the deceabRd person in pursuance of such authority shall not be deemed to be an offence punish-able under the said section.
+8. (1) 'The State Government may, by notification in the Official Gazette, make such rules as may be necessary for make rules. carrying out the purposes of this Act.
+(2) In - particular and without prejudice to the generality of the provisions of this Act such rules may be made in respect of any matter which is required to be or may be prescribed. . / - A- M
+

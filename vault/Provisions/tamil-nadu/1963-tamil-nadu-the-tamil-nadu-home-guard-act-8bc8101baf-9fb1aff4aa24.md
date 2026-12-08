@@ -1,0 +1,52 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1963-tamil-nadu-the-tamil-nadu-home-guard-act:9fb1aff4aa24"
+source_text_sha256: "9fb1aff4aa24f6aab89359fdb9d5cde1a263680583d68f22ab00ac3149571ecf"
+---
+
+# The Tamil Nadu Home Guard Act, 1963, Act 3 of 1963
+
+Original: [[Statutes/tamil-nadu/1963-tamil-nadu-the-tamil-nadu-home-guard-act-8bc8101baf-9fb1aff4aa24]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 4
+
+4. Appointment c members of Home Guard* I.—(1) Subject to the provisions of this Act and the rules made thereunder, any person willing to serve as a member of the Home Gcard and possessing such qualifi-cations as m a y be prescribed may be appointed a member of the Home Guard in such manner and by such autho-rity as may bz prescribed.
+(2) Every member of the Home Guard shall receive on his appointment a certificate in the prescribed under the seal of the Commissioner of Police in the of Madras and the Superintendent 3f Police in a dis by virtue of which the m#mber aforesaid shall be veste with the powers, functions and privileges of a member tub Yome Guard. H ~ n l eG amd Every member of the Home Guard shall recclk ining during such hours and for such period as prescribed including training in-
+(a) police dutics like c o n w l of trafiic and crowds 8
+(b) rescue operations, first-aid and fire fighting;
+(c) map reading, fieldcraft, wireless oprration and
+Provided that it shall not be necessaly for sb,cha utho-to disclose the ground of discharge if such authority siders such disclosure to be against the public interest. ( ) The order of discharge under sub-section ( ) shall The Commissioizer of the City of Madras the Superintendent of Police in a distfict may by order any time call out in the prescribed mannzr any member of Holne Guard for tr lining or for exercising the powers, arging the dutics and performing the functions assi-to the Home Guard by the provisions of this Act and rules made thereunder. I__--Home Guard I963: T.N. Act 3
+
+## Provision 8
+
+8. Control by officers of police force.—A member of the Home Guard, when called out by an order under section 6 in aid of the police force, shall be under the control of officers of the police force in such Panner and to such extent as may be prescribed.
+
+## Provision 9
+
+9. Reinstate- ment in civil employ of persons d l e d out under section 6.—( ) It shall be the duty of every employer by whom a person called out by an order under section 6 is employed to grant him snch leave as may be necessary and to reinstate him in his employment on the termination of the period during which he has been so called out in an occupation and under conditions not less favourable to him than those which would have been applicable to him had he not been so called out:
+Provided that if the employer refuses to reinstate such person cr denies his liability to reinstate such person or if for any reason the reinstatement of' such person is repre-sented by the employer to be impracticable, either party may refer the matter to the prescribed authority and that authority shall, after considering all matters which may be put before it and after making such further inquiry into the matter as may be prescribed, pass an order-
+(a) exempting the employer from the provisions of this section, or ( b ) requiring him to re-employ such person on such terms as that authority thinks suitable, or
+(c) requiring him to pay to such person by way of compensation for failure or inability t o re-ernplop, a sum ~ o exceeding an amount equal to six months' remuneration at the rate at which his. last remuneration was payable to him, by the employer.
+(2) If any employer fails to obey the order of any such authority as is referred to in the proviso to sub-section (11, he shaU be p&Mle wit fine which n a y extend to one thousand rupees, and the court by which an employer is convicted under this section shall order him (if he has not 4 already been so required by he said al-lthority) to pay to the y s w n w t ~het h as failed s tcemploy a sum equd to si?r montl~s'r ernunere~ona t the m e t WZPich his I ~ S rPen luneTa* tion was payable to him by the employer, and any amount so required to be paid either by the said authority or by the court shall be recoverable as if it were a fine impoced by s ~ chou rt, f l o ~ Ge z (urd ceeding under this section it shall be a r an employer to prove that the persor. formerly did not apply to the employer for reillstatement wo u~onthsf rom the tern~inatiouo f t l ~ e he was callecYout by an order ullder posed by sub-section (1) upou au ycr to grant lcave to such person as is referred to in reinstate him in his employmerit shall towane mployer who, before such person is a:tualiy out by an order under section 6, terninates his employ-tancc:~a s to indicate an inten,ioa to imposed by that sub-section, imd such inten-d until the contrary is proved if the e issue of an order relating When any person called out by an order under section P any rights under any provident fund or superannua- o nd or other scheme fbr the benefit of employees main- ri in connection with the employment he relinquishes, p be shall continue during the period for which he has been .sa d e d. o ut and if he is reinstated, until such reinstatement se ander the provisions of this Act, to have in respect of ~h fund or scheme such rights as may be prescribed. r of the Home Guard shall, during P ng or service in the Home Guard, al vernment such allowances as may be Where any such member was in any employment ately before he is called out for training or service by 6, the employer shall be liable to pay owances as if such member had not r refuses or fails to pay any such llowances as provided in sub-section allowances may, on application by the s ci~be d a ~ ~ t h otyr, jb e recovereci from manner as may be prescribed.
+
+## Provision 12
+
+12. rrender of ms, liforms, ctc.—( ) Every person who for any reason a:ises to be n S $ember of the Hon~e Guard shall within ten days of so a *sing deliver up his certificate of appointment, arms, utrements, clothing and other articles supplied to him Home Guatd iu i t ~A.ct as a inember of the Home Guard to the Commissioner of Police in the City of Madras and the Superintendent of Police in a district or to such person and at such place as such Co.mmissioner or Superintendent may specify.
+(2) The officero r person receiclng under sub-section (I) any certificate of appointment, arms, accoutrements, cloth-ing and other articles shall give a receipt for the same to the person delivering such certificate, arms, accoutrements, clothing and articles.
+(3) Acy Magistrate and, for specidl reasons recorded in writing, any police oflice; not below the rank of a Deputy Commissioner of Police or Assistant or Deputy Su2erinten-dent of Police may issue a warrant to search for and seize ' wherever they may be found the certificate, arms, accoutre-ments, clothing or other articles not delivered up in accor-dance with the provisions of sub-section (1). Every warrant so issued shall be executed in accordance with the provisions of the *Code of Criminal Procedure, 1898 (Central Act V of ), by a police officer or if the Magistrate or the police officer issuing the warrant so directs, by any other 2erson.
+(4) Nothing in "this section shall be deemed to apply to any article which'under the orders of the Commissioner of Police in the City of Madras or the Superintendent of Police in a district has become the property of the person to wuuin it was supplied in accordance with the rules made, under this Act.
+
+## Provision 13
+
+13. Suspension or removal=.—(1) The Commissioner of Police in the City of Madras and the Superinteadent of Police in a district may by order in writing suspend or remove from the Home Guard any member of the Hone Guard under his control,-$
+(a) who on being called out by an order under se tion 6 without reasonable cause neglects or refuses--
+(i) to obey such order, or 8":
+(ii) to exercise the powers:, discharge the duties an perform the functions as a member of the Home GIX or U74h *&$ j/ . $ ii) to obey any lawful order or direction ~ v e tno owerb, discharge of ihc duties ions as a meml;cr of the o order under sub-section (1) shall be passed member of the Home Guard affected by such en an opportunity to be hzard in his defence, member of the member may be liable under any other e time being in force. spector-General of I'olice in ent may make rules to carry out all the purposes of this Act. required or allowed by this qualification, appointment, s, accoutrements and clothing, owers, duties and functions of
+(c) the exercise by m y p olice officer or any officer of the Home Guard of the powers conferred by section 6 on the Commissioner of Police in the City of Madras, or the Superintendent of Police concerned in a district; (9 the exercise of control by officers of the Police over the Home Guard when acting in aid of the police force;
+(e) the exercise by a member of the Home Guard of any of the powers exercisable under sub-section (1) of section 7;
+(f) the constitution of the autl~orityfo r the purpose of section 9 and the manner in which such authority may conduct any inquiry under this Act.
+(3) All rules made under this Act shall be published in th:: *Fort St, George Gazette and,urile;ss they am expressed to come into force on a particular day, shall come into force on the day on which they are so published. . (4) Every nderr?+ i.+or thic Act shall, as soon as possibir after it is made, be ph%d on the tabk of both HGUL"o~Z~t te Lerrislamm, and it; before the expiry of the session ir,,hich;t is so placed or the next session, both Houses agree in making any modification in any such rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in slicb modified form or be of nc effc-cl, as the case may be, so however, that any snch modi fica i on or annulment shall be wirllout prejudice to the validi; y of;:ny!hi ng previously done undur that rule. . A ntcmhcr of the Hol~le Guard:wing under rl~i Act shall be ciee~nedt o be a public servant within the mes3-ing of section of the Indian Penal Code (Central Act XLV of 1860). Home Gunrd Removal he Madras Home Guards Act, (Madras 1948) and the Madras Home Guard Ordinance, dras Ordinance 2 of ), are hereby repealed.
+

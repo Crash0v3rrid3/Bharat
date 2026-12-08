@@ -1,0 +1,40 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1988-assam-the-assam-rural-development-cess-act:9cd4f0f2d387"
+source_text_sha256: "9cd4f0f2d3875fe3c4ac5942f501c05a869e7f1999e75e8d7c998fe735243fdf"
+---
+
+# The ASSAM RURAL DEVELOPMENT CESS ACT, 1988
+
+Original: [[Statutes/assam/1988-assam-the-assam-rural-development-cess-act-e9aadfcc10-9cd4f0f2d387]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 8
+
+8. Appeal.—) Any pe~son, who is aggrie~ed oy any order of the Commissioner under this Act, may file an appeal before such persoh ·or authori ty, in such manner, within.such time, and on payment of such fees, as may be prescri bed.
+(2) The appeal· shaH be heard and decided in such manner as may be prescribed. -. ( ) The State Government. rna~ of its own of motion or on the application any aggrie ved person call for and ex~n:riine the record of any proceeding_u nder.·.-thts Act, for the purpose of satisfying itself ·as to the legality or propriety. of any order passed therein by the Commissioner or by. the person or _ authority referred to in suq-s~ection (l) of section 8 and if 'it shall appear to it that any order passed therein requires to he modified,: annulled or reversed, it may after giving the person affected by, or interested in, such order an opportunity of..' being heard and after making or causing to be · made such inquiry as it deems necessary, pass such order. thereon as. the circumstances of. the case justify including an order directing fresh proceedings:
+Provided that no record of any procee ding of the Commissioner shall be called for-{i) in a case where an appeal from the order passed therein bas been, filed, when such appeal is pending, and "'946 THE ASSAM GAZETTE. EXTRAO'RDJNARY, DEC.,' " a has
+(ii) in case where an appeai not been filed from such order' before the expiry of the ·_ _t ime prescribed for filing ~uch appeal. {2) No order shall be revised under sub-sec-- - tio:n: (1) by the State Govermnent of its own motion and no application under that· sub section by any aggrieved person for the revision of any order shall be entertained by the Government after the expiry of two . years from the date of such order. Eiplariaiion.--In computing the p~riod of limita t!on for the purpose of sub-seCtion { ),---·
+(a) any period during which the record of any proceeding shall not be called for under the proviso to sub-section ( ), and
+(b) any period during which any. proceeding_ or · under this section is stayed by an oraer injunction of any court, shaU be e}i:duded. MlSCELLANEOUS M:'-. a- inteII Jo. Every person liaDle to pay cess under this Act lUIJlCC of 'shall keep and maintain accounts and regis t~S· respect of quant ity of mineral oils produced _. By him from speclfied land and the sale proc~eds thereof receivea by him. n. Tile Pi>we~s to Commissioner or any officer empowered order -pr-e· - ~ 1h' tlHs behalf by_ the State Government by an order in writing requlr'e any person liable to pay cess under this Ac.t, to produce "to furnish such inJormation · relating to the fi~'d land or the sale pr-oceeds thereof received in by him, as ·may be sp-ectfied t'he order. anc:f all p~pe~tiJb. Government in this behalf may at reaso nable times enter into, inspect and search, any specified land arid any place where the 'Rerson liable to pay Gess under this Act ~)rdi{larily keeps books Of accounts, regis ter§ and. docu.rnents relqting to.. e,Xcavation {pr obtairifug iriiner~l oils 'from such land, the -for purpose 'of verifying. whether the prov.isions of this Act or any rules made thereunder are being complied with. . of ( ) All searches made under sub;_section ' ti) , Shqll be in aCGordance with the prOVlSlOnS of the · Co_de of Criminal Procedure, 1973. 13 Wh
+(a) f.ails to pay cess within the time stipula ted therefor, or
+(b) fails to keep and m~intain accounts and registers as required by section 10, or
+(c) fails to comply with an order made under. section 11, or
+(d) kpowii}gly produces false ac.counts, regis- _ ters or documents or knowingly furnishes incorrect information, ' or
+(e) obstructs any ·offi.cer mak~g an entry, inspection or.sear_ch under. section I2, _s hall, on ·conviction be punished with.f ine which may extend - to_ one.th_q~-~ari:<t rupees. " py 14. (1) _Where an offence under this Act has ompanies. bee'n, committed by a, company, eyerv person· who at the time the offence was committed was in charge of, and was responsible · to, the company for.tl)e conduct of the.business of the company, as THE ASSAM GAZETTE. EXTRAORDINARY, DEC., !S well as the company shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
+Provided that nothing contained ·in this sub section shall render any such person liable to any punishment provided in this Act ir he.. proves that the offence was coJ:nmitted without his. know-. ledge or that he exercised all due diligence to prevent the commission of such offence..
+(2) Notwithstanding anything contained in. sub-section ( ) where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to anv neglect on the part of any director, manager, secretary or other officer of the company, such . director, m·anager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and puni shed. · Explanation:- For the purpose of this sec...
+(a) cccompany" means a body corporate, and includes a firm or other association of. · persons or body of individuals, and ~.. " "_.{;~-~~ partner in the firm. the State Government or any officer of the State G overnment or any t h 1 ' ng w ·h. I C h I S I n goo d f ru ' t l done or intended io be done in pursuance of this Act or any rules made thereunder.
+
+## Provision 16
+
+16. · Power t make rules.—( ') The State Governfnent may, by notifj.ca.:. out tion in the Official Gazette, make rules to carry
+(2) In particular and without prejudice to the generality of the foregoing provision, the. State _ Government mav make rules for all oc any of the following matters, namely:-
+(a) the_ manner in which and conditions sub ject to which the amount in the Assam Rural Development Fund shall be expen ded under section 5'; · (bJ the manner of payment of_ cess and the intervals at, the authority to and the JTianner and form in · which r-eturns shall be furnished under section 6;
+(c) the person br authority before which, the manner in which, the time within which and the fee on payment of which the appeal may be filed and the manner in which, such appeal shall be heard and decided, under section 8;·
+(d) the form in which accounts and registers shall be maintained under section 10 i
+(e) any other matter which is required or allowed by this Act, to be prescribed.
+(3) The power to make rules conferred by thi~ section shall except on the first occasion of the exercise thereof, b.e subject to the condition of the rules being made after previous publication. HE ASS.AM GAZETTE. EXTHAORDINAKY, DEC., (4 ) Every.rule made under this· Act shall be laid as soon as may be after it.is made, before the Assam Legislative AsSembly while it is in session for a total period of fourteen days, which may be comprised in one session or in two successive ses sions, and if, before the expiry of the session in which it is so laid or the session immediately . following, the Assam Legislative Assembly agree in making.a ny modification in the rule or the Assam Legislative agree that the rule should· not made. the rule shall.t hereafter nave effect only in such modified form or be·of no effect, as the case may be; so however, that any: sucli modification or annulment shall be without pre jud!Ge to the validity of anything previously done or omitted to be done under that rule. K. D. PHUKAN,
+

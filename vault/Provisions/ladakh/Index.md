@@ -1,0 +1,17 @@
+# ladakh
+
+- [[Provisions/ladakh/1901-ladakh-the-jammu-and-kashmir-excise-act-da12bcf325-2dcaf3f1b073|The JAMMU AND KASHMIR EXCISE ACT, 1958 (Ladakh)]]
+- [[Provisions/ladakh/1963-ladakh-the-jammu-and-kashmir-state-town-planning-act-178ae12623-c60393caa1b1|The Jammu and Kashmir State Town Planning Act, 1963 (Ladakh)]]
+- [[Provisions/ladakh/1973-ladakh-the-jammu-and-kashmir-sikh-gurdwaras-and-religious-endowment-ac-83eab2203d-7cce8550c91c|The Jammu and Kashmir Sikh Gurdwaras and Religious Endowment Act, 1973 (Ladakh)]]
+- [[Provisions/ladakh/1977-ladakh-the-probate-and-administration-act-503aa18e3a-43bbdcbaf036|The Probate and Administration Act, 1977 (Ladakh)]]
+- [[Provisions/ladakh/1987-ladakh-the-jammu-and-kashmir-fruit-nurseries-licensing-act-217ba808a6-fa61153fcd72|The Jammu and Kashmir Fruit Nurseries (Licensing) Act, 1987 (Ladakh)]]
+- [[Provisions/ladakh/1988-ladakh-the-jammu-and-kashmir-control-of-building-operations-act-a40c19bec6-6dc769496999|The JAMMU AND KASHMIR CONTROL OF BUILDING OPERATIONS ACT, 1988 (Ladakh)]]
+- [[Provisions/ladakh/2000-ladakh-the-ladakh-budhists-succession-to-property-act-a8ed8606e7-9568813796e9|The Ladakh Budhists Succession to Property Act, 2000]]
+- [[Provisions/ladakh/2002-ladakh-the-jammu-and-kashmir-aerial-ropeways-act-f564a34e19-05327ef799cd|The Jammu and Kashmir Aerial Ropeways Act, 2002 (Ladakh)]]
+- [[Provisions/ladakh/2002-ladakh-the-jammu-and-kashmir-school-education-act-013ad070f6-74825a39a9ba|The Jammu and Kashmir School Education Act, 2002 (Ladakh)]]
+- [[Provisions/ladakh/2005-ladakh-the-egress-and-internal-movement-control-ordinance-844112bc00-7fb5d992ce29|The Egress and Internal Movement (Control) Ordinance, 2005 (Ladakh)]]
+- [[Provisions/ladakh/2006-ladakh-the-jammu-and-kashmir-home-guards-act-2ea915a3d5-bc506134dc04|The Jammu and Kashmir Home Guards Act, 2006 (1949 A.D.) (Ladakh)]]
+- [[Provisions/ladakh/2011-ladakh-the-jammu-and-kashmir-natural-calamities-destroyed-areas-improv-2e97a9b019-ef80aab17f9e|The JAMMU AND KASHMIR NATURAL CALAMITIES DESTROYED AREAS IMPROVEMENT ACT, 2011 (1954 A.D.) (Ladakh)]]
+- [[Provisions/ladakh/2011-ladakh-the-jammu-and-kashmir-prohibition-of-ragging-act-ea51895008-bf62316ad5e4|The Jammu and Kashmir Prohibition of Ragging Act, 2011 (Ladakh)]]
+- [[Provisions/ladakh/2018-ladakh-the-jammu-and-kashmir-fisheries-act-4c9acd6829-eee21a665b9a|The JAMMU AND KASHMIR FISHERIES ACT, 2018 (Ladakh)]]
+- [[Provisions/ladakh/2018-ladakh-the-jammu-and-kashmir-road-safety-council-act-a13e9cc288-d97a8a407502|The Jammu and Kashmir Road Safety Council Act, 2018 (Ladakh)]]

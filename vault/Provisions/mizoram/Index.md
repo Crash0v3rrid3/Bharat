@@ -1,0 +1,18 @@
+# mizoram
+
+- [[Provisions/mizoram/1994-mizoram-the-mizoram-survey-record-operations-act-f0435adeff-17e265ecd0da|The Mizoram Survey & Record Operations Act, 1994]]
+- [[Provisions/mizoram/1995-mizoram-the-mizoram-professions-trades-callings-and-employments-taxati-5d9269658d-2feb690b9f75|The MIZORAM PROFESSIONS TRADES, CALLINGS AND EMPLOYMENTS TAXATION ACT, 1995]]
+- [[Provisions/mizoram/2011-mizoram-the-mizoram-establishment-of-independent-local-body-ombudsman-79374b9c07-c05ed96bb07d|The MIZORAM (ESTABLISHMENT OF INDEPENDENT LOCAL BODY) OMBUDSMAN ACT, 2011]]
+- [[Provisions/mizoram/2012-mizoram-the-mizoram-police-act-29b67f335c-1ca7b8bd36f6|The Mizoram Police Act, 2011]]
+- [[Provisions/mizoram/2012-mizoram-the-mizoram-street-vendor-protection-of-livelihood-regulation-34da68993a-38e8245e3d0b|The Mizoram Street Vendor (Protection of Livelihood & Regulation of Street Vending) Act, 2011]]
+- [[Provisions/mizoram/2013-mizoram-the-mizoram-animal-slaughter-act-ffb30fe24b-011db1517919|The Mizoram Animal Slaughter Act, 2013]]
+- [[Provisions/mizoram/2013-mizoram-the-mizoram-entertainment-tax-act-61b0c39a00-225a86a619c5|The Mizoram Entertainment Tax Act, 2013]]
+- [[Provisions/mizoram/2013-mizoram-the-mizoram-fire-service-act-30e3e35ec3-1f18660cf2ff|The Mizoram Fire Service Act, 2013]]
+- [[Provisions/mizoram/2013-mizoram-the-mizoram-land-revenue-act-d6fb7679c6-6d8d6126e27b|The Mizoram (Land Revenue) Act, 2013 (Act No. 5 of 2013)]]
+- [[Provisions/mizoram/2014-mizoram-the-mizoram-liquor-prohibition-and-control-act-b9c075ee58-bd81d0e399fb|The Mizoram Liquor (Prohibition and Control) Act, 2014]]
+- [[Provisions/mizoram/2014-mizoram-the-mizoram-lokayukta-act-92c5c281bb-e2e924a53a00|The MIZORAM LOKAYUKTA ACT, 2014]]
+- [[Provisions/mizoram/2015-mizoram-the-mizoram-animal-control-taxation-act-e61945930b-8390df862649|The Mizoram Animal (Control & Taxation) Act, 2014]]
+- [[Provisions/mizoram/2016-mizoram-the-mizoram-land-acquisition-rehabilitation-and-resettlement-a-4849c4efa4-724d71ef3a9c|The MIZORAM (LAND ACQUISITION, REHABILITATION AND RESETTLEMENT) ACT, 2016.]]
+- [[Provisions/mizoram/2017-mizoram-the-mizoram-goods-and-services-tax-act-cb6d3e5135-4c560c132c8c|The Mizoram Goods and Services Tax Act, 2017]]
+- [[Provisions/mizoram/2023-mizoram-the-mizoram-ground-water-control-and-regulation-ordinance-056d39ebff-bc0d36fea600|The Mizoram Ground Water (Control and Regulation) Ordinance, 2023]]
+- [[Provisions/mizoram/2023-mizoram-the-mizoram-land-revenue-act-46303aa8d4-b9b66ceb4ae2|The Mizoram Land Revenue Act, 2013]]

@@ -1,0 +1,57 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2010-west-bengal-the-west-bengal-motor-transport-workers-welfare-cess-act:e02e2c38b0f5"
+source_text_sha256: "e02e2c38b0f513eac367c563a82cb9c92dfba511ebae18d72ca3327c69b3b7b5"
+---
+
+# The west bengal motor transport workers' welfare cess act, 2010
+
+Original: [[Statutes/west-bengal/2010-west-bengal-the-west-bengal-motor-transport-workers-welfare-cess-act-b60062ea3b-e02e2c38b0f5]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 4
+
+4. Incidence of' cess. rale thereof, collec1ion of cc~s. assessment of i:es$ and furnishing of rc1urn.—( 1) There shall be levied and collected, for the purposes of this Act, a cess to be paid by every owner of motor vehicle registered in West Bengal for carrying passengers or goods by road for hire or reward at the appropriate measure or rate as may be notified by the State Government subject to the provisions of the Schedule.
+(2) The person paying the cess shall be granted a cess token io such form and containing such particulars as may be prescribed in addjtion to a receipt for the cess paid.
+(3) Every person to whom cess token is delivered under sub-section (2) shall cause it to be exhibited in the prescribed manner on the vehicle in respect of which the cess is paid.
+(4) The cess leviable under sub-section (1) shall be paid by every owner of a motor vehicle in such manner, at such time and at such interval as may be prescribed and different intervals. different times and different manners of payment may be prescribed for different motor vehicles or for different classes of motor vehicles:
+Provided that the provisions of sub-section (3) and sub-section (4) of section 4 of the West Bengal Motor Vehicles Tax Act, 1979 shall apply mutatis mutandis to West Ben. Acl IX cess payable under this Act.
+(5) The proceeds of the cess paid under sub-section (2) shal be deposited in the account of the Board by the cess authorities notified under section 3 of this Act, in such manner as may be prescribed. (6 ) Every owner of a motor vehicle on wlhich cess is leviable shall furnish a return to the prescribed authority in such form, in such manner, at such time and at such interval, as may be prescribed. ( ) The cess leviable under sub-section () shall be in addition to any tax or duty, by whatever name called, leviable on the motor vehicles under any other law for the time being in force in West Bengal. 4 THE KOLKATA GAZETIE, EXTRAORDINARY, MAY 5, 2010 PART Welfare Cess Act, 2010. (Chapter 1/J.-lncidence and levy of cess, rate of cess and payment of cess.-Section 5.-Chapter IV.- Powers of officers, interest on cess, penalty on cess, recovery of cess.-Sections -.) Manner of 5. The provision of section 13 of the West Bengal Motor Vehicles Tax Act, 1979 West Ben. Act shall apply mutatis mutandis to the manner of claiming refund of cess under this Act.
+CHAPTER IV Powers of officers, interest on ce.ss, penalty on cess, recovery of cess. Power of officer 6. Any officer or authority of the State Government specially empowered in this section for (a) with such assistance, if any, as he or it may think fit and necessary, enter at any reasonable time any place where he or it considers it necessary to enter for carrying out the purposes of this Act, including verification of the correctness of any particulars furnished by any owner of a private carrier under section 4;
+(b) do within such place anything necessary for the proper discharge of his or its duties under this Act;
+(c) carry out search and seizure in the manner prescribed and require the driver of a motor vehicle on which cess is leviable to 'stop the motor vehicle and cause it to remain stationary for the purpose of satisfying himself or it that cess has been duly paid in respect of such vehicle;
+(d) dispose of commodities in seized motor vehicles in such manner as may be prescribed; and
+(e) exercise such other powers as may be prescribed. Interest payable 7. If an owner of a motor vehicle on which cess is leviable fails to pay any amount of cess payable under section 4 within the time prescribed, such owner shall be liable to pay interest on the amount to be paid at the rate of two per cent, for every month or part of a month comprised in the period from the date on which such payment is due till such amount is actually paid. Penalty for non 8. If any amount of cess payable by any owner of a motor vehicle under section within the 4 is not paid within the time prescribed, it shall be deemed to be in arrears and the authority prescribed in this behalf may, after making such inquiry as it deems fit, impose on such owner a penalty not exceeding the amount of cess:
+Provided that before imposing any such penalty, such owner shall be given a reasonable opportunity of being heard and if after such hearing the said authority is satisfied that the default was for any good and sufficient reason, no penalty shall be imposed under section. Recovery of 9. Any amount due under this Act (including any interest or penalty) from an owner of a motor vehicle may be recovered in the same manner as an arrear of land revenue. The motor vehicle in respect of which the amount is due under this Act or its accessories may be distrained or sold whether or not such motor vehicle or accessories are in possession or control of the person liable to pay the cess including interest or penalty. l THE KOLKATA GAZETTE, EXTRAORDINARY, MAY 5, 2010 5 Welfare Cess Act, 2010. (Chapter !V.-Powers of officers, interest on cess, penalty on cess, recovery of cess.-Sections JO, 11.-Chapter V.-Management of collections under this Act.-Sections 12-14.- Chapter Vl. Miscellaneous.- Sections 15, 16.) ntor 10. No Court shall release a motor vehicle seized under this Act unles the person ct. in whose favour the motor vehicle is released furnishes a bank guarantee equivalent to one and a half times of the total cess due including the amount of penalty for. non payment of such cess and also an undertaking to make payment of the same within four weeks from the date of release of the motor vehicle. or rhc 11. Failure to pay cess as may be applicable including the interest or penalty for ides non-payment of such cess shall be deemed to be a failure to pay tax including the amount of penalty for non-payment of such tax within the meaning of the West Bengal Motor Vehicles Tax Act, 1979, and all relevant provisions including search and seizure and penal provisions of the West Bengal Motor Vehicles Tax Act, 1979, shall be West Ben. Act IX applicable mutatis mutandis unless otherwise specifically provided for in this Act.
+CHAPTER V Management of collections under this Act. e of 12. The Board shall maintain separate and proper accounts of c9llections under this Act as part of the Board's fund and maintain other relevant records in such form. and in such manner, as may be prescribed. co m. 13. The accounts of collections made under this Act shall be audited in such manner as may be prescribed. io nf 14. The Board shaJJ administer the collections under this Act and take such decisions regarding investment of such collecti.ons and utilization in schemes for motor transport workers in such manner as it considers necessary.
+CHAPTER VJ Miscellaneous.
+
+**Citation candidates**
+
+- [[Provisions/west-bengal/1979-west-bengal-the-west-bengal-motor-vehicles-tax-act-6d9501c1a6-462ebf8a7031#Provision 4]]
+- [[Statutes/west-bengal/1979-west-bengal-the-west-bengal-motor-vehicles-tax-act-6d9501c1a6-462ebf8a7031]]
+
+## Provision 15
+
+15. Appeal.—(1) Any person aggrieved by any order made by an officer or an authority under this Act may appeal against the order to such appellate authority, in such form, in such manner, within such time and on payment of such fees as may be prescribed.
+(2) Any such appeal shall be heard and decided by the appellate authority as expeditiously as possible in such manner as !}'lay be prescribed and the decision of the appellate authority on such appeal shall be final and shall not be called in question in any court of law:
+Provided that no appeal shall be decided without giving the appellant an opportunity of being heard. kl' 16. ( l) The State Government may, subject to the condition of previous publication, by notification make rules for carrying out the purposes of this Act.
+(2) In particular and without prejudice to the generality of the foregoing powers. such rules may provide for all or any of the matters which under any provision of this Act are required to be prescribed, or to be provided for, by rules. THE KOLKATA GAZETTE, EXTRAORDINARY, MAY 5, 2010 PART UI The West Bengal Motor Transport Workers' Welfare Cess Act, 2010. (Chapter Vl.-Miscellaneous.-Sections 17-19.- The Schedule.)
+
+## Provision 17
+
+17. Rules made under this Act 10 be laid before S1a1e u:gislalurc.—Every rule made under this Act shall be laid as soon as may be after it is made, before the State Legislature, while it is in session, for a total period of thirty days which may be comprised in one session, or in two or more successive sessions, and if before the expiry of the session immediately following the session or the successive sessions as aforesaid, the State Legislature makes any modification in the rule or directs that the rule not be made, the rule shall, thereafter, have effect only in such modified form or be of no effect, as the case may be; so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 18
+
+18. Power 10 excmpl.—The State Government may, by notification in the Official Gazette and subject to such conditions as may be prescribed in the notification, exempt, prospectively or retrospectively either totally or partially, any motor vehicle or any class of motor vehicles in the State from levy of cess.
+
+## Provision 19
+
+19. Power 10 remove difficultic$.—(1) 1f any difficulty arises in giving effect to the provisions of this Act, the State Government may, by order published in the Official Gazette, make such provisions, not inconsistent with the provisions of this Act, as may appear to it to be necessary for removing the diffis::ulty:
+Provided that no such order shall be made under this section after the expiry of a period of two years from the commencement of this Act
+(2) Every order made under this section shall be iaid, as soon as may be after it is made, before the State Legislature. The Schedule. See section 4. A. Measure or rate of transport workers' welfare cess payable annually in respect of Motor Vehicles for carrying passengers for hire or for reward.-Not exceeding 10% of the annual tax payable for the category of vehicle in question under the West Bengal Motor Vehicles Tax Act, 1979 and the West Bengal Additional Tax West Ben. Act IX and One-Time Tax on Motor Vehicles Act, 1989. West Ben. Act B. Measure or rate oft ransport workers' welfare cess payable annually in respect of Motor Vehicles for carrying goods for hire or for reward.-Not exceeding 10% of the annual tax payable for the category of vehicle in question under the West Bengal Motor Vehicles Tax Act, 1979 and the West Bengal Additional Tax and One-Time Tax on Motor Vehicles Act, 1989. By order of the Governor,
+MITA BASU ROY, Pr. Secy. to the Govt. of West Bengal, Law Department.
+

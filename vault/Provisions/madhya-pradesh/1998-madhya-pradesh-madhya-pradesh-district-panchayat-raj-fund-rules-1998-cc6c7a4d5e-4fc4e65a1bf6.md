@@ -1,0 +1,33 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1998-madhya-pradesh-madhya-pradesh-district-panchayat-raj-fund-rules-1998:4fc4e65a1bf6"
+source_text_sha256: "4fc4e65a1bf67cd19ed37c610265003aef2a6572099a6f0824a778c36357f833"
+---
+
+# Madhya Pradesh District Panchayat Raj Fund Rules, 1998
+
+Original: [[Statutes/madhya-pradesh/1998-madhya-pradesh-madhya-pradesh-district-panchayat-raj-fund-rules-1998-cc6c7a4d5e-4fc4e65a1bf6]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 9
+
+9. _.—Operationa(Expenditure.-(i).The in terest incurrecton. tb~_ ?mQl nt _._ deposited in the fund shall be used for the efficient operation of the District. Panchayat Raj Fund. For this purpose, Fund Administrator shall be competent to accord requisite sanctions,
+(ii) The service charges 11.20 paise per hundred rupees, as ap-@ plicable to Government transactions shall be charged for accepting deposits in accounts and remitting to district level branches and sirnilar service charges shall be charges 11.20 paise per hundred rupees at the @ time of disbursal from district level accounts to telegraphic transfer or demand draft. taxes;Quties~tolls~-fees--efc-.-:--------
+
+## Provision 10
+
+10. --.—Distribution of proceeds of otber The proceeds of the amount realised as other taxes, duties, tolls, fees and other receipts as specified by the State Government under sub-section (2) of Section 76 of the Act, shall be distributed amongst the Panchayats in accordance with the directions contained in the orders issued by the State Government under the aforesaid Section of the Act.
+11. Preparation of Statement of Distribution.- At the end of every revenue year, but not later than 30th December of each year, the Ad-ministrator shall after due verification issue sanctions for the release of amount from and out of the fund to each P~nchayat.
+12. Credit Balance Verification.-(l) The balance at the credit of the fund shall be verified at the end of each financial year by the Fund Manager on the one hand, and the Fund Administrator on the other. If there be any difference, the Fund Administrator shall cause to reconcile the figures. =- -DISTRICT PANCHAYAT RAJ FUND RULES, )998 R.13 ( ) The Fund Administ~ator'shall submit a report ~freconciliation land about the balance at tl1e-c'!"~ditof the Fund at the end of each financial ", year upto 30th April to the Direci Panchayat and Zila Panchayat of the 'district.
+13. Mode of Payment.-(1) Payment t~ the lGrain Sabha/Panchayatl shall be made either by an account payee cheque or thn2ugh a transfer to the bank account of the said Gram SabhajPanchayaC: '.. ( ) The District branch.,of the bank shall undertake the mail, the remittance to the respective blockwise branches on the' actual postal charge basis..
+14. Maintenance of other Accounts by the Fund Adminlstrator.-The Fund Administrator shall cause to maintain an account of the money credited into and debited from the fund in Form-4.
+15. Utilisation of the Grant-in-aid.-The amount sanctioned to each Gram SabhajPanchayat as general purpose grant-in-aid shall be ll.tilised for the purposes connected with activities of Gram SabhajPanchayat generally and for spch other expenditure, on salaries and allowances of its employees as the Gram SabhajPanchayat deems '.,4ecessary.
+16. Audit and Inspection.-(1) The Fund Administrator shall be com-petent to decide other operational modalities with the Fund Manager .which shall not inconSistent with the rules made for this purpose or any 'dther directions issued by the State Government. ..... ( ) (i)The-accounts 'orthe fund-stiaU'be made'available for th~ p~;p~se ' of audit and inspection to the officer or authority authorised by the State Government or ~ccountant General for this purpose.
+(ii) The Fund Administrator shall be responsible for removing the objections made in the report submitted under clause (i). ..,17. Powers of Removal of Difficulties.-If any difficulty arises in giving effect to the provisions of these rules the State Government may by order, do anything not inconSistent with the provisions thereof, which appears to it to be necessary or expedient forthe purposes of removing the difficulty. 6'SCHEDULE-l Madhya Pradesh District Panchayt Raj Fund Rules, 1998 See sub- rule ( ) of rule 4 and sub-rule (1) of rule Clssification and Code of different receipts "Code Head of receipts 001 Development Tax 002 003 004 Forms DISTRICT PANCRAYAT RAJ FUND RULES, & 006 008 Other mise. receipts FO~M-I l\ladhya Pradesh District Panchayat Raj Fund Rules, 1998 See sub-rule (1) of Rule 5 Challan for Credit of Money in the State Bank of India Challan No. Dated:. To be written by the To be written by the Department or -Amount Creditor Treasury Officer S.No. Name or desig-Full par- Amount Head of nation and ad- ticulars of the Tax/~es etc. dress by whom amount the amount is deposited being Deposited
+(1) (2) ( ) ___. _.. ( ). _._ _•... Total Amount Rs. Signature of Creditor Account Officer who is satisfied. .- -To-be llse-donly in case of remittance fo the Bank through Departmental Officer. Received Payment of Rs (In words). Treasury Accountant Dated Manager IFORM - 2 Madhya Pradesh District Panchayat Raj Fund Rules, -1998. See sub-rule (4) of Rule 5 Monthly Tax/Fees Collection Form . -- --- - -- Zila................... Month. Forms
+DISTRICT PANCHAYAT RAJ FUND RULES, S.No. Name of Name of Details of Challan Re-Gram Janpad amo"l1nt NO./Date marks Sabha Panchayat Credited of Credit and Gram in the in Bank/ Panchayat Month - Treasury
+(1) ( ) ( ) ( ) (5) (6) Total Date. Note.-Separate report of receipt shall be Signature of presented for each head. Name: Post: . -.FORM - 3.--..-.. _.. --.".-,-... --Madhya Pradesh District Panchayat Raj Fund Rules, 1998 See sub-rule ( ) of Rule 7 Headwise Collection Register year. Name of Gram Sabha. Gram Panchayat.. Janapad Panchayat. --------- - - --~ -_. ~-! Name and Amount of Challan Details Signature Ad-Tax/Fees/Other receipts No. and of Credits ministrator or Date authorised,. person -l'ax Tax Tax Amount Amount Amount L DISTRICT P/vVCHAYAT RAJ FUND RULES, ~!J (PP') IFORM - 4 Madhya Pradesh District Panchayat Raj Fund Rules, 1998 (See Rule 14) Income and Expenditure Statement I = I S.No. Challan Receipts No. and \ I Date Particulars Name of Date I Tax and ! Major Head
+(1) (2) ( ) (4) (5) 'Receipts Cheque Par- Name of Name of Name' of Signature ~ No. ticulars Gram Gram Tax and I Sabha Panchayat Majo::" ____ I_~_ea_c._. ~ L Total Receipts. Expen.diture Last Balance Expenditure -. _d_ -- -----Crant Totar----Expenditure I \ I
+
