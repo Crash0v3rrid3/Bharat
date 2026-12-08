@@ -1,6 +1,7 @@
-# India — Legal knowledge vault
+# Bharat — Legal knowledge vault
 
 - [[Constitution/Index|Constitution of India]]
+- [[Legal Graph/Index|Instrument reconciliation and statutory relationship graph]]
 - [[Legal Graph/Constitutional Relationships/Index|Constitutional relationships — article-level amendment and court-citation navigation]]
 - [[Constitution/Amendments/Index|Constitutional amendment register]]
 - [[Constitution/Reconstructed History/Index|153 reconstructed constitutional versions]]
