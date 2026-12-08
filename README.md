@@ -1,13 +1,33 @@
 # India — legal knowledge vault
 
-Open `vault/` as an Obsidian vault; start at `Home.md`.
+Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 
-- Constitution: 506 article records, 12 schedules, 3 appendices, preamble; 106 amendment register entries.
-- Primary corpus: 10,458 statutory source notes. Additional corpus: 35,845 legal source notes, including Acts, rules, notifications and circulars; may overlap with primary source.
-- Provision indexes: heuristic boundaries and citation candidates, manifest in `data/provision-manifest.json`.
-- Courts: pinned Supreme Court/High Court local importer; Supreme Court source-row citation index and official historical document workflow on `bulk/official-sources` pending results and integration.
-- Official source monitoring: weekly GitHub Actions source index snapshots to `updates/official`.
+## Coverage snapshot — 2026-12-08
 
-[Sources](sources.md) · [Model](docs/model.md) · [Extension](docs/extension.md) · [Official sources](docs/official-sources.md)
+| Corpus | Imported / indexed | Important limitation |
+|---|---:|---|
+| Constitution | 506 article records, 12 schedules, 3 appendices, preamble | Source records, not independently verified operative text |
+| Constitutional amendments | 106 register entries; 2 directly retrieved instruments | 104 instrument texts missing; amendment 002 has a candidate source link |
+| Constitutional history | 153 reconstructed versions; 2 indexed dated editions | Unofficial reconstruction; missing historical wording and edition review |
+| Primary statutory corpus | 10,458 source notes | May overlap with additional corpus |
+| Additional legal corpus | 35,845 source notes | Includes rules, notifications, circulars and non-legislation |
+| Strict provision pass | 441,249 candidate provisions in 23,062 documents | 23,241 documents without confident boundaries |
+| Second navigation pass | 12,561 navigation candidates in 1,087 additional documents | 22,145 documents without confident headings according to second-pass manifest; distinct method and baseline, not a verified provision count |
+| Supreme Court | 50,053 source rows scanned; 4,130 with recognized constitutional references | Citation candidates only |
+| High Courts | 14,600,029 source rows scanned; 1,807,562 with references; 2,060,652 citation candidates | All records have unknown court label; aggregate mentions, not verified cases or holdings |
+| NCLAT | 4,242 archive records | Catalogue only |
+| Central Gazette | 55,474 distinct valid source IDs across 83 months | Metadata only, not a complete archive |
 
-This private research corpus is neither exhaustive nor legally verified. The full text of court orders and judgments must be reviewed for redaction and applicable restrictions before inclusion. Do not publicly redistribute without reviewing source terms and law.
+## Navigation and verification
+
+- [Provision manifest](data/provision-manifest.json) · [Second-pass manifest](data/second-pass-manifest.json)
+- [Amendment instrument sources](vault/Constitution/Amendment%20Sources/Index.md) · [High Court aggregates](vault/Judgments/High%20Courts/Index.md) · [Gazette catalogue](vault/Gazette/Central%20Catalogue/Index.md)
+- [Sources](sources.md) · [Model](docs/model.md) · [Extension](docs/extension.md) · [Official sources](docs/official-sources.md)
+
+Weekly upstream source monitoring is configured; this does not establish operative legal text or coverage completeness.
+
+## Remaining work
+
+Resolve High Court court labels and date coverage; verify and obtain missing amendment instruments; complete historical editions, Gazette and tribunal coverage; improve heading detection where source structure supports it; deduplicate and reconcile instruments against authoritative sources; verify commencement, repeal, amendments and citation relationships.
+
+This public research repository is neither exhaustive nor legally verified. Counts refer to source records, heuristic candidates or catalogue entries, not unique laws in force. Keep unreviewed court text, identifying case metadata and private artifacts outside the public repository. Review source terms, applicable restrictions and redaction before redistribution.
