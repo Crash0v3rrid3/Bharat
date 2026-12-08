@@ -1,0 +1,5494 @@
+{
+  "counts": {
+    "text_layer_extracted": 92,
+    "extracted_with_ocr_review": 3,
+    "source_review_required": 11
+  },
+  "register_rows": 0,
+  "register_sha256": null,
+  "register_error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/New-constitution_amendment.html (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))",
+  "records": {
+    "1": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/f3789482ad0dfee795e54fb88c0401e6.pdf",
+      "pdf_sha256": "316dae4a42e11ccab825e47b495a8bf2ff0bebbb8877cfe61ba0756c19d1e9c9",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "67c47ae3f3eb4bbaf9ed9ce1f5c043112484f206f73d9afa7cf8df98cd77d715",
+          "characters": 3579
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "14aa51b8c3593810a44efd2cb511cb4c9ae8a2595ce33c70f8e61abd6fd20ff9",
+          "characters": 3471
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "582fca3467c006c9b6bdcc9250b27807ac472a71ed607833cbc94c6031951777",
+          "characters": 3688
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "4165656db9debf74392b19163dd92a5c5c923fa3f6cf1c423ed4b48adac1788e",
+          "characters": 3027
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "1b28cdd140f254fd936bbc60612fd531831e81ec621cd06f6786bda9c17e4abd",
+          "characters": 3039
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "6069210f01ea0304bfa79f87632571e4b0ae1ab4bdf93ed151892607bdfd4777",
+          "characters": 967
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "15",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "174",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "176",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "19",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "341",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "342",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "372",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "376",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "85",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "87",
+          "page": 4
+        },
+        {
+          "operation": "insertion",
+          "article": "31A",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "31B",
+          "page": 3
+        }
+      ],
+      "characters": 17771,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "2": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/38ef0247f825a631d62ae585a9bf529c.pdf",
+      "pdf_sha256": "4b50f2c25d89dd550df9946baa68049454bc69ef72d495bfe8c4291ba562e251",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "7d545f5ce37a40e01a4d5a67813fe951125cd015046ebecf035d1934af4f4a45",
+          "characters": 2893
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "bdd2c351dca2ab588a8a1e83dc585d298e017d56cb2e1f00fdb48fcba2d02041",
+          "characters": 1255
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "81",
+          "page": 2
+        }
+      ],
+      "characters": 4148,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "3": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030293-1.pdf",
+      "pdf_sha256": "838c153d4a22aec2a5de527316f6214675b62c38031d7ac32bebac85ee932e50",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "626813b0e30b3fa8f0b920e5e934e90d1e33a2e3a1c2b102b30f0ae4ca3f3240",
+          "characters": 2985
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "b53c765404be485eb94809c240aa0bdad18a8b1905d0fb0f43b6cabe1587e793",
+          "characters": 1817
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 4802,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "4": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/68badaa2da25d641c51992f854344773.pdf",
+      "pdf_sha256": "162e5b7f2a7a27be0dc7823426ec4e5e089138cc0758fad0c5740085c24054c2",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "4c82fffcc1645ea4900b050e769fc825656f93dec6684e816556bce786031efb",
+          "characters": 2710
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "e1611bc27d47857c4a31e4cd637869ded562e32facc053bfa3f17e595e6870a8",
+          "characters": 2975
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "7cab98ab4a4707f4c36ea559cd991a3a446a24aff32c1223df154ec3ce461464",
+          "characters": 2758
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "2af9f4d3986717c995f5349d6823fc98160f0b40202288ad716eba9f308a155e",
+          "characters": 2962
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "52f3b1bd8a635c6d923af0963093f68cccf5bd32e5300a1c7e586feee5a6d902",
+          "characters": 2356
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "a2d795d489c035b7a88522842ba89ed6de497b3044499f8ddbe904f7d3a283cd",
+          "characters": 2527
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "f380b76803f72822f92c67a17108ad03e5e34c7f4957f8d47d40a00f0a4e8ae8",
+          "characters": 1780
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "31",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "31A",
+          "page": 5
+        }
+      ],
+      "characters": 18068,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "5": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030282-1.pdf",
+      "pdf_sha256": "c3629021804a9e0aacb88cd8652635ca128b558cc2f0315efdb66dc89445d609",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "1ad34543fc685ef10854f8c0f3c9394d132d5283e25fa2f5a80ca0c3e4fa0971",
+          "characters": 1226
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "3",
+          "page": 1
+        }
+      ],
+      "characters": 1226,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "6": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030213-1.pdf",
+      "pdf_sha256": "4d05b7f5ce74c7695a0774141fce00dc7731a96f400c64e5d3a3a38741634867",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "1254027ab555dd43cdae05ea87a554a6a0f30b23496491446837d2f517d1bf76",
+          "characters": 2031
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "dd3ebe96a5d3a44f9b870fe1e37f3b2316d7e86964ec902088502ad1b76c93a1",
+          "characters": 1587
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "269",
+          "page": 1
+        },
+        {
+          "operation": "amendment",
+          "article": "286",
+          "page": 2
+        }
+      ],
+      "characters": 3618,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "7": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030239-1.pdf",
+      "pdf_sha256": "301c37b48ef6b42451f524c41aaab36db200a5a18f4e41d380bc39dcba4b627f",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "24f4d4e5988eeb7c6715ab8578e3bcbf059432eb94d8eb92bb514d0afd3cea70",
+          "characters": 2788
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "f87cf7fe4a4ae1f893533e0deee4b444a08436daad897ad005641198b122b36f",
+          "characters": 2922
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "4fc0d4fad5655a7669a48a7ac05de4892123dbc4a2f50b92cde6f20f4bf4bc00",
+          "characters": 2853
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "25722d284577e84913213225ca3406b8089d7f11c02ff338ee3246fa9ad1e3b1",
+          "characters": 3077
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "b30601e19bcabcdf673d1aa8a69b4f175b60f102c24e04a4627f11b357b01ff5",
+          "characters": 2945
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "e3c508eaaa37e65ddcaf4a6339fbbceb2a2a7781e5efbdfdec12033c4ff21185",
+          "characters": 2181
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "4cf8245dd4bdb4fb48b0f89b63db1ec7162a45ea8b8c2f5c18efcf616191d711",
+          "characters": 2610
+        },
+        {
+          "page": 8,
+          "method": "text_layer",
+          "text_sha256": "e7ee150aea1bdb8f9c407408a733466aff6f990100361f759b62ff79a2430719",
+          "characters": 2557
+        },
+        {
+          "page": 9,
+          "method": "text_layer",
+          "text_sha256": "817b31b922d652a6bb16366b087ae1815bb64a28d1f5dcd4c408866cacb3ca43",
+          "characters": 3009
+        },
+        {
+          "page": 10,
+          "method": "text_layer",
+          "text_sha256": "2efb22205b64d6d618a2accd34ebdaa89be5bc7151558e33827264f6f285b5e2",
+          "characters": 2543
+        },
+        {
+          "page": 11,
+          "method": "text_layer",
+          "text_sha256": "9459f7a095afb0ef783216dd56ca1f7eade1914190e0eb16bc1fb14b4ebe7348",
+          "characters": 2634
+        },
+        {
+          "page": 12,
+          "method": "text_layer",
+          "text_sha256": "a6f2c95d884ac1457b902dc7cf7462ec95e9e5457c15a29366fd8bb5e9e4510a",
+          "characters": 2435
+        },
+        {
+          "page": 13,
+          "method": "text_layer",
+          "text_sha256": "299a3018d89bc27fb8b336a49a4996bf0c945605004e9642118dd06131bc278b",
+          "characters": 2575
+        },
+        {
+          "page": 14,
+          "method": "text_layer",
+          "text_sha256": "e1111c463abcc1fabf1d41b55282d0e7b2d416fca8b3972ae573a8dd15c59700",
+          "characters": 2410
+        },
+        {
+          "page": 15,
+          "method": "text_layer",
+          "text_sha256": "dad25c3fab7778e327d3760dafe14b383803e3e91550752458ec47ffa0de5769",
+          "characters": 2736
+        },
+        {
+          "page": 16,
+          "method": "text_layer",
+          "text_sha256": "b6308b64fe4937f637a9061cf6badd2ea0a704035f851c7ea3ac82574c71e5d0",
+          "characters": 2743
+        },
+        {
+          "page": 17,
+          "method": "text_layer",
+          "text_sha256": "35d42303c067c7674c9b7241dea22ac67bf3f1a0f8e53ba3f3dfc0d0497fbb5b",
+          "characters": 2771
+        },
+        {
+          "page": 18,
+          "method": "text_layer",
+          "text_sha256": "d6874bbc91a6feb8ce28af769cdc87c208a939bdb3cc67595cc83e4bd0f741da",
+          "characters": 2436
+        },
+        {
+          "page": 19,
+          "method": "text_layer",
+          "text_sha256": "a84f42c6d1ce97fdc46359f9c174780e947024f312ea87d49cf48259e963fa40",
+          "characters": 2539
+        },
+        {
+          "page": 20,
+          "method": "text_layer",
+          "text_sha256": "954081af81ccb004b8d55cacfad650e8131c0e3a9afb44d13da192fc3c9c2d06",
+          "characters": 2145
+        },
+        {
+          "page": 21,
+          "method": "text_layer",
+          "text_sha256": "1bcac24d9ed9ec750f817c44abbbc849a8875437a0f7c5cfa3afadd9fa52b4ad",
+          "characters": 2158
+        },
+        {
+          "page": 22,
+          "method": "text_layer",
+          "text_sha256": "9c2e7e7a43a6295ca17d054b561fa05677c7d5720f922bfc03158056e5be3095",
+          "characters": 2019
+        },
+        {
+          "page": 23,
+          "method": "text_layer",
+          "text_sha256": "e733ad60cdb99f53f07597b0268af416ce644b33d44c6621eb7a1d19c4e7dc9e",
+          "characters": 2032
+        },
+        {
+          "page": 24,
+          "method": "text_layer",
+          "text_sha256": "4788192a8a0fc48e861deefb65acee05ccba40233e7675f513d7ed4d0dc89339",
+          "characters": 2128
+        },
+        {
+          "page": 25,
+          "method": "text_layer",
+          "text_sha256": "b1e0edf96f3ab57c0204734ea5f579bbcc3f43fd008dd3f193a2c01bce0b4827",
+          "characters": 2340
+        },
+        {
+          "page": 26,
+          "method": "text_layer",
+          "text_sha256": "1887e825543ce44b3814d8499aa11ec4d720bcb998b02566107f3961f67ca41d",
+          "characters": 672
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "1",
+          "page": 6
+        },
+        {
+          "operation": "amendment",
+          "article": "131",
+          "page": 10
+        },
+        {
+          "operation": "amendment",
+          "article": "153",
+          "page": 11
+        },
+        {
+          "operation": "amendment",
+          "article": "158",
+          "page": 11
+        },
+        {
+          "operation": "amendment",
+          "article": "168",
+          "page": 11
+        },
+        {
+          "operation": "amendment",
+          "article": "171",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "216",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "217",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "222",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "80",
+          "page": 8
+        },
+        {
+          "operation": "insertion",
+          "article": "258A",
+          "page": 15
+        },
+        {
+          "operation": "insertion",
+          "article": "290A",
+          "page": 15
+        },
+        {
+          "operation": "insertion",
+          "article": "372A",
+          "page": 17
+        },
+        {
+          "operation": "insertion",
+          "article": "378A",
+          "page": 17
+        }
+      ],
+      "characters": 64258,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "8": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030219-2.pdf",
+      "pdf_sha256": "61057b407610959f0bc909741fe975b02cc458a7688218efc64003a4e4c2cff0",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "f2d9478b07c2cea39caa2df4c1b6a0ba43082f223596a5ae6167530cc3320dc7",
+          "characters": 2720
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "7d90714d0196bc58d560b8c4a18a253fdce2b075b01620297f8b542788afeb6e",
+          "characters": 2934
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "4038f8f03e86418fba9c970a61ba5cadd9c6b32e15d2a7d8eb6d36eed9aa4e37",
+          "characters": 2660
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "10d2b636e0ff549407f5c707d35de8edfc0e1486c4ddaed255320a0cb602dda8",
+          "characters": 438
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "334",
+          "page": 4
+        }
+      ],
+      "characters": 8752,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "9": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030287-3.pdf",
+      "pdf_sha256": "51dc73d0d0bf015c3c98a814a00fb9716d49c53737b953829bc285dc0890cc5d",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "cdabd4d5c598a2ed681fa3b2c7dc00f356ad2386b6bd1876f50a011c9b64e9c2",
+          "characters": 2053
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "4ada29952c179cd48ab2a4809bf6d28fcd8cfe6e10d8bc2b4af41e2c745f79b0",
+          "characters": 2610
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "be9e972144ce90ed55cfce1360ac9039b602e954c291a8a4d33365317fd4a159",
+          "characters": 2107
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "256bcf23ad16fa642392071fbaefaaa311d0c1944ec3dfcfd24701d5eb41d512",
+          "characters": 2518
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "c66b6f7a6523ce302d973b2ed0fdf07bef1d37b3551be573aac2204478ebcd4c",
+          "characters": 3052
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "b07e68ac18bdb1b71c69c49a8e56e91696b2f82e62399f075ce92380f104666c",
+          "characters": 2422
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "9a2a74b234b008de2e49e483d977382e03986a2d92dac8bc30da6db3deca1f1d",
+          "characters": 200
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 14962,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "10": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030245.pdf",
+      "pdf_sha256": "5100b1e227f68a65b7aa5facf2bfe1f2ebb81623c5afff400b4b034f8b6b7818",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "91412768ba604933a8de0316c5ec9653f64c8e208756badbc7a57b48deaae7b2",
+          "characters": 2103
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "43037f381de57b7649e2ff909d3acf31108240e871477a522be9f3a710b60025",
+          "characters": 3216
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "ad244257ae860c87b1923134cd0c78f084ca1fe729ec7b46ed3730f93de62ac0",
+          "characters": 3245
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "57dbb3b4da89ef08a2e6e2826ec90fda5782d70a7022e93d8448bd5eae9d66fa",
+          "characters": 3096
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "0831777e1919c91f292bbf4a13d1803ae921312bcf61c64b854dc75fa7fe56be",
+          "characters": 1787
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "240",
+          "page": 5
+        }
+      ],
+      "characters": 13447,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "11": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288-2.pdf",
+      "pdf_sha256": "639037838bccb831f3a37c198eb28c82ab3230c392b746a0d3ea701b7542e7fb",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "20ceeff47a1f433ee313ad6e748c965560f874682d0462ca61f1bab936478bd2",
+          "characters": 2511
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "7f4371e380e4889bbcc20d56c64d7a861b324b261a5f0683e8a5a6aa720df8c6",
+          "characters": 805
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "71",
+          "page": 2
+        }
+      ],
+      "characters": 3316,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "12": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030274-1.pdf",
+      "pdf_sha256": "5bb0b70814b9e19fbe28b82a4cd4aa52ec1c5f496e3612cfc821c15e363cc4dd",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "61770e4640b3449db3b169fc960844ee6ccded9a09a83c053a12f6f6bbca0bd7",
+          "characters": 2470
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "6fd7cf6ee7b4c45419d244159dd8599b6cb54d836d111488c65683865b82bc74",
+          "characters": 223
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "240",
+          "page": 2
+        }
+      ],
+      "characters": 2693,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "13": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030265.pdf",
+      "pdf_sha256": "b23f47730c8b9c98cdb801be821136a2c72f631f122844cffb9f5a9f0fc5c848",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "12914aac0a81a41bb5d0933eb6fbaeb39969984303f645a4e3824ea3d53a980c",
+          "characters": 2729
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "fc57ee01ef911117dea39b32b5846a5840a7e2a047cd5051866a900e2d7b4ddf",
+          "characters": 2375
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "4842371c03a51af778c4c8a00771ddbade247d1dee5d45321304200748b8183f",
+          "characters": 2948
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "134a6feb5a562e7c48ef3d8a7f3b71eb1d4170cf223b7813a5f2fd9f4a6947de",
+          "characters": 3095
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "0cdb286da469650f8c46999369fc7df9c3b4d85de0ebd5ef657c7c2121fac234",
+          "characters": 1542
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 12689,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "14": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030241.pdf",
+      "pdf_sha256": "41376f434508eab1fd219d7911272ad229759dd4c0916202abf0c65a969ae693",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "b2abd4bb3c3e8991dd1c4fafd482623c5137415324c7ff7351e65bd9148a4e4e",
+          "characters": 2522
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "fd12212aa5861da60c524db638e4309ac2530af4befab8259e892dbd1d10601b",
+          "characters": 2714
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "925e9e9e35572d013b43e4c86bdd95230b3b9e699ee4d7d585d48f6087513737",
+          "characters": 347
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "240",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "81",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "239A",
+          "page": 2
+        }
+      ],
+      "characters": 5583,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "15": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/e783be6f8c7c01084bd341be7389878b.pdf",
+      "pdf_sha256": "9540d734aa50d1a3be2c6594babef6e722f99fc8fbc38922047b73ac31d9a075",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "e1846112d07813f6dd69fe318c971166825a5efb74e367d2289edd3ea8e5a972",
+          "characters": 2143
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "a43a2c7e3539a5198502d4452959be376f1ebe136edb4c8b17d1f6086bf930b2",
+          "characters": 3534
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "e311dcb40176fd371763780ec458e92cd0cb2a7f6ff429ceb8329a80fc4408ec",
+          "characters": 3672
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "5b98b9c3bc8c0c0a7b974557006e24e1944d329e2c827fed611e576c268aee14",
+          "characters": 3082
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 12431,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "16": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030234-1.pdf",
+      "pdf_sha256": "0740e7d99c0a341699749f873602084868dcf3442d62fe8eed2af4f55a5f3f96",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "1f0937039f9ef72e6aee7d487b3f113763b51dbf96b7496737a09382d9706fc2",
+          "characters": 2575
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "79ce7082702d531e9a1f253cec8ddd1715669c2f9494493e4f0d706b2a809a8d",
+          "characters": 2604
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "cf9ed44d38edbabb0fa207252505c29256e1a99821126f759d73ec380c2a4104",
+          "characters": 1669
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "173",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "19",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "84",
+          "page": 2
+        }
+      ],
+      "characters": 6848,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "17": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030298.pdf",
+      "pdf_sha256": "406ac5672925f755420950ebc006db8884d79efd207d2c64954b7919298d36ad",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "0e0a653702c2d8243d1639848bfc7de47453a48816b92388c89ae58b9ff1026c",
+          "characters": 2819
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "e2ced968ee94fa1eb6c4d521fde050566d85a6937757690ec4861b628eb4837f",
+          "characters": 2657
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "fe3078b7c436658be6c9318889311fd93ad7287f9d6d20298962d33812cafb4e",
+          "characters": 2248
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "edcbf87301a10fcdcfdc2c5740986ac003c8b861c6a1917e269b2b2295c21006",
+          "characters": 2112
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "253c72d858e6e541b9bd1882e5c2aa5e121c66e62c323797eb6cc705e9a1dc7c",
+          "characters": 581
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "31A",
+          "page": 2
+        }
+      ],
+      "characters": 10417,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "18": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236-1.pdf",
+      "pdf_sha256": "97646c83318bd9d96211441e60ada6290db2313f4c963b82989da719b8d1191c",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "0deb67a21149d606ec3899f7cf942150dd589c1203b3fd371c40143c8fd29146",
+          "characters": 2521
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "6fbe3b6f02a8cb45df1cf007847952240c34c0bc7e13a173bed4e43427da26d6",
+          "characters": 101
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "3",
+          "page": 1
+        }
+      ],
+      "characters": 2622,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "19": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255-2.pdf",
+      "pdf_sha256": "ab441730fde742bfedf397b9746c5e4a69faff53c922bc7898dc7cc70da56836",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "193305077e005870ccf0960a8e25a16cd276a14f42de3094af3857c19212f13d",
+          "characters": 2291
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "324",
+          "page": 1
+        }
+      ],
+      "characters": 2291,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "20": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/20230302100.pdf",
+      "pdf_sha256": "91173c758f8f1876ed202e6dc50145396e5aeb334d623feb30a406bbd2b1688f",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "4308ed4ba9d84ef96ffa23d0855c2d2ddfe28bba6009cdd95f4b2cb431df3442",
+          "characters": 2532
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "ae623a0a92258c5b31077ef7305381189c224ef8e4d79e5ec4f3c76c4a336913",
+          "characters": 1935
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "insertion",
+          "article": "233A",
+          "page": 2
+        }
+      ],
+      "characters": 4467,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "21": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030216-3.pdf",
+      "pdf_sha256": "2571fbf51b45c492c5a474e03760a1e0f89d8fea2fbe0c12819f84eaa75c3fa1",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "5e19e3b7c3d975fbe0ea1ef6a03664f1a6d8527addfb1747c040a2c6e45d4fd3",
+          "characters": 1951
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 1951,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "22": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259-2.pdf",
+      "pdf_sha256": "6c2321fcd309f01e695bac34fb4d38b014157c3cbf967851e9a463900008beac",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "8aacd202207759e3f09170fd4f73b390d29b893575767894b57e5858629fc8ad",
+          "characters": 2552
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "184be952c0e3728daad31031a497eb84fbeca05dc08e9778bcf52bd7b02d1222",
+          "characters": 2648
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "3e51ac7d5c744e2c514c4dd2ae234509be95d1c1c47cbda7e779d7294c75f35d",
+          "characters": 2053
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "275",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "244A",
+          "page": 1
+        },
+        {
+          "operation": "insertion",
+          "article": "371B",
+          "page": 3
+        }
+      ],
+      "characters": 7253,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "23": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030287-2.pdf",
+      "pdf_sha256": "c46c2444ecc9b41a20cfa665ac8f98bda2acaf4caa2ae415d75cf6a80529d79d",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "002126bc2ef84a5eb9f4f4e9d66b955ca5b11ed1d37f6888e9ae1e178f048e5f",
+          "characters": 2907
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "643a983daaaaf573df7586389580b7b45697b78927b077093f01d1d275da9487",
+          "characters": 1901
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "330",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "332",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "333",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "334",
+          "page": 2
+        }
+      ],
+      "characters": 4808,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "24": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030215.pdf",
+      "pdf_sha256": "d7fbb7a715b05ad2331d2beec0d3feb0cccd81fd15a31209cfc21d27b3966c62",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "45fc12771479900906b20cf03fa2e3650fd44050ac9c024a8b90bc2093709cda",
+          "characters": 2543
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "84b3b18b4bfdb2c0944d78f27aebc74f9cc9e254e0385eda95d597f2ecffb380",
+          "characters": 1646
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "13",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "368",
+          "page": 2
+        }
+      ],
+      "characters": 4189,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "25": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251-2.pdf",
+      "pdf_sha256": "176ee3ae26fe7c341a1908b97eadb0a3e4655169f97b3eee4b991a5872b081cd",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "02974a631dbadf3910114574f0dad9ea25a2f7b4e9aea0bc8c0afbefe0ec409b",
+          "characters": 3023
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "9089a21ff228256f0297fb6ccfec6a472f356cf59bad224f567c67dbcd1ef746",
+          "characters": 2596
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "5b6d92743cf2c231fef296efa25cd349ec0200288d49c622aa6931185ae0a56d",
+          "characters": 1079
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "31",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "31C",
+          "page": 2
+        }
+      ],
+      "characters": 6698,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "26": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/c61e222417607ab6e944b07f79b55d1b.pdf",
+      "pdf_sha256": "5e0fdf7b99d0929171c73f6f8007e98272dd21f14ff36d4ada5d8c9652d45323",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "597b4af531596daae872fe1d8061569633b00ba62ff3f45fd61cec913edb674d",
+          "characters": 4638
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "b131cf60ccaa88994449f48310fb883f44e950696e4d95e74e3e1f89c45ca228",
+          "characters": 1597
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 6235,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "27": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030285.pdf",
+      "pdf_sha256": "853fd0bf3f9cc64c112701d9696516214eb46c7a8792d7f922b226acad42b867",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "ee4528fb48d123a83ab637c1977b803103d170dd34ebc4598c66aa0f1dfe984b",
+          "characters": 2876
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "0357e5ae73ae01f55ad7d5849369fcabdb1ddbfce9d5cc3576b618d0a33e0697",
+          "characters": 2764
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "e9a723ad7c480eef73d1fd7ccbf3f9065fbc0618c561fd5fe6e27efd80daf077",
+          "characters": 2674
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "f9d4bdc671c35ef5580f78c83f080ce8ea456b45f2b3944d6e0bf7c4febc8653",
+          "characters": 2253
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "239A",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "240",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "239B",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "371C",
+          "page": 4
+        }
+      ],
+      "characters": 10567,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "28": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030233.pdf",
+      "pdf_sha256": "53569ccc8d51d299273040b555e32104ee831a7a1c12a3c8149f004c7f8cafc9",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "6922549de08469698f96fd504104fbcda0c6c4c0e5d566d5d2b36dcf26fc0397",
+          "characters": 2505
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "c2b038232878994335ac7944dbd0815b418b59c76c9ba0b252a861f28a85a18b",
+          "characters": 3095
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "75bca2116cc08b79f2f5a73bbcaa8f4b886cca795898f308fb2f93534c5363c8",
+          "characters": 742
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "insertion",
+          "article": "312A",
+          "page": 1
+        },
+        {
+          "operation": "omission",
+          "article": "314",
+          "page": 3
+        }
+      ],
+      "characters": 6342,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "29": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030227.pdf",
+      "pdf_sha256": "ea4e2ad274107574c2996964fd66a6a870a742473896f8bc3080ab547adcd9ef",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "a7b93cce52678fd0dcc470746fd62c34532f2336a1d8731970c37fc6d22114c7",
+          "characters": 3006
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "b9033039704699550f3f329408a6ad3e1b7488c323823c65b670ae899b0ca3f0",
+          "characters": 1343
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 4349,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "30": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255-1.pdf",
+      "pdf_sha256": "9ecbf6ffc010c2929b886b07dc0d7665a931f9b79244f624e66e05e723794dd0",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "02d673ce11b098b8632398eecb2566a2333ad6dcddcb5370493b3bf83a651d3e",
+          "characters": 2556
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "5794262697725c4ce766aa56c453df6653a1d96715c1cb71cc21a35ad9819f20",
+          "characters": 2266
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "133",
+          "page": 2
+        }
+      ],
+      "characters": 4822,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "31": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259-1.pdf",
+      "pdf_sha256": "9fc34c397b29cc016a0f1f24d351ec76d42912e1a770cceab1fb8ecfa8eaf76d",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "71dca016e098bf7ba8a0ab72f55f7f610748847e65a505ffb820ea5f26101529",
+          "characters": 3054
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "08912f66122f0a716f8215062521a6689d7b7da9a24044b12dddaadf3fa7c8cc",
+          "characters": 3386
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "8b45f0426121f05e7acd69af13530897c9bd7a053df3051dc304696d92834771",
+          "characters": 2144
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "23e507edd43cbf4f41a8aa7ddf5c0406aa29bb5318a3c57b322cfa4dc1f513c0",
+          "characters": 1136
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "330",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "332",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "81",
+          "page": 3
+        }
+      ],
+      "characters": 9720,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "32": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030213.pdf",
+      "pdf_sha256": "b38071161cdc212ce1f2dc21f5a85bf54727ae63debe0a86488cd9bf085cfb3f",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "4aac0c94dc04b69d634119314d3d3e2bb9a648cefa1ca38d05295bb1d26b7e41",
+          "characters": 3055
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "2bfa1a2a047be7315a61c87482ca635dab00ab6e1c99ba205d5454ef9345056f",
+          "characters": 2846
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "c9b12acdf0ae227d7e1fc608d6c3e509050c03bc3be3c2c6bc370ff59991b4ba",
+          "characters": 2710
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "2f5be392b2da4d6e576a8f64c31d4034ba98f4d69c28e47e66354e467cb11ab3",
+          "characters": 3061
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "4a19ee66a123ee8216f72ba9a9bb94ba61cb4404ff4e4c25bdc9b23bd5ace2d3",
+          "characters": 2902
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "c93ff4de9e14bfc2ec2566200ca109c824d618bf5707a33f0c77b93640d8676f",
+          "characters": 332
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "371",
+          "page": 2
+        }
+      ],
+      "characters": 14906,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "33": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030224-1.pdf",
+      "pdf_sha256": "2d292ef2213051dd0b724cb06cc13330d29804a95c51d35b0eef21444600601c",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "0a629adc6e41535aa277e888322dac9502cd56ca6e00aabeb13e33d48bc49765",
+          "characters": 2460
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "2d56e236238082da6705a59523cd35305ea1b7fc7e642fa9329c7f8551fe1a23",
+          "characters": 1408
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "101",
+          "page": 1
+        },
+        {
+          "operation": "amendment",
+          "article": "190",
+          "page": 2
+        }
+      ],
+      "characters": 3868,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "34": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030277.pdf",
+      "pdf_sha256": "bab44058782e0f65ee07a65b7762b9b07d38d3d15c74d4aa9542bc3bee19f291",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "d21b6e87380fe8501c5da6dafabc1d3735f54fa8e628d423f1b5ab3fc0ea3235",
+          "characters": 2439
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "36b88d082f5f04adbd526f10683389893b9da71e9c3988b4474afec978830c3e",
+          "characters": 2207
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "characters": 0
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 4646,
+      "ocr_pages": 1,
+      "empty_pages": 1,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "35": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030275.pdf",
+      "pdf_sha256": "da6d8824237801c1e204b60a7fea09768652ea8791383f856eedf3ee1b11a304",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "85d594a212d9eb1eacab950aa78e829f33b4e188c498b17762ddb31e337f04b7",
+          "characters": 2975
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "9786d32822eccad75e5d5f239f810a9364d4784e5304e726becc2355e8f3ef82",
+          "characters": 2571
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "e9551e640480aa4ae3ef1e7c8c7d14dbb6b823f2a6380dc39ecfa3bdbf6b227d",
+          "characters": 2649
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "f65314a0fdf5f8a507dc0e452e5e026cf3f01ba2f0ed7824e49213cbc1b9830c",
+          "characters": 2870
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "f6e6c05bbff12536e1667f69bd5cab3aa23a44451d920c97787dbecc913e363e",
+          "characters": 2822
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "80",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "81",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "2A",
+          "page": 2
+        }
+      ],
+      "characters": 13887,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "36": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/2a875dab390ddae1419f7f050ccd6ed0.pdf",
+      "pdf_sha256": "2aedd8249df25258ff012a3cbede974b64f1e99d6ff9c3e6b725027f785f90db",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "d35a782120b9b00cd7f7bc6bb7a141ebc19eb0d3968d04248fc1daa0de0df79d",
+          "characters": 2786
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "ff8c53d70855f9cdb64bb9394b7744c836b095837932520d7efb599e1d7611ff",
+          "characters": 2652
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "b0ceef3ce34a59a173bed8d44bdf700fb361cba07cfff0a9177e160b304f2176",
+          "characters": 3081
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "68887dce6414b77818446700b35ada0820323ccf0538b7a9dbd7203740bca4c0",
+          "characters": 3101
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "7ba159d35b772fd90107a430270de60cec548fa4ef8031b4876eaee9fa5b9e5a",
+          "characters": 1718
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "insertion",
+          "article": "371F",
+          "page": 2
+        }
+      ],
+      "characters": 13338,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "37": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251-1.pdf",
+      "pdf_sha256": "b2223b8a7defdd10a7b42ab8b0aa66e323e5181cd9c143466fad7647d4189ea6",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "82d6994e520103c692e7083da2f229e130bd10bb2fe58d3f258148782e3a8944",
+          "characters": 2548
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "5b3ef7db2f2323c028e0897fd0446406d020e5c783b89942a102d4acac170a76",
+          "characters": 280
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "239A",
+          "page": 1
+        },
+        {
+          "operation": "amendment",
+          "article": "240",
+          "page": 2
+        }
+      ],
+      "characters": 2828,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "38": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030225.pdf",
+      "pdf_sha256": "f45bb2d1968dd335650b810d39fa4d77bbee99d7a7b845acebd80a6aa799a2b0",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "d4797ffafb54ea26ad3b79a7359a189c262bcef7ecbe15451d4e33c09649cea6",
+          "characters": 3086
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "0a3619351146d8788ab163aca6809eee0a3bedfa0c479eef9b60a046869e988f",
+          "characters": 2898
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "35abcde7e1177d1930a369643e3644019bcd2025bfdcbdf06b5c9ba29a2646a3",
+          "characters": 2828
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "b317422eacd1620c861c2264b6aaa99ea487d479f06ea2a41f1f18409a08be3b",
+          "characters": 2335
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "123",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "213",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "239B",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "352",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "359",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "360",
+          "page": 4
+        }
+      ],
+      "characters": 11147,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "39": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030253.pdf",
+      "pdf_sha256": "14eb4a18285487566ef2ceb018f5ca2387e8db97f350c5cbf710eabfb24f5e24",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "bbee9f2f0a872d76a4b22221d75232d664179e357a2c4ed485e536a2d749be5f",
+          "characters": 3042
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "e833a40290b5b2c8f3efc11e5b7664d78674c66a4618f2fd8ee74ee386ad3739",
+          "characters": 2870
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "e0ed2803be952072f58b92c0b521bce508ee6f5d27e40d3f0ce9abe28bbf47dc",
+          "characters": 3066
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "718205adc9ec99164a78a095650cbd2fbcf1a695ad5079b99fa1d5aab16fe743",
+          "characters": 2865
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "3d36cf55047c8f75efe35165c9c5b31dce336bb0070f0411d08142aedba7128e",
+          "characters": 2197
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "1863efdf2f9d91d5599b984a13046e5c737402ab2e3c0f3d1e5219274eda22fd",
+          "characters": 1565
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "329",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "329A",
+          "page": 3
+        }
+      ],
+      "characters": 15605,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "40": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030231-2.pdf",
+      "pdf_sha256": "7ffc07dc4838fa43c7d2819646bd6dfc0e738c4228f5aed432fa50134ccb1637",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "e08ec870b49296e8da257629e37ed4faddcaf8f7997309a37f84d07c9e35e1e8",
+          "characters": 3104
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "d69f6ca117575dba85bc375687e389248111243bcb8b33ed85c94cdb59b94b38",
+          "characters": 2574
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "0442083cb0e6ce112e9ca3c072c7cf6beecd915bbc4d29c6705475806d5ab5d4",
+          "characters": 2187
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "fe8b1a286cdc8665eed59160273d7b247e722e2f608ebf77a2016e1b8b847d93",
+          "characters": 2225
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "a79ee5cea7d8a0784822645f3b0cfd6388d50d134d2d02edd2572a0295292d2e",
+          "characters": 2520
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "94d59a92b94556b83b17938a81882df859044b353c13175204481f2c0fcdbb5e",
+          "characters": 853
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 13463,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "41": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030240-1.pdf",
+      "pdf_sha256": "1205931bc421496708a22e05c9a88d279a945a903505ef85403ae8d23b75f2c3",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "b941bd1d6d3dccfaa9f7e3e49f04ce10dea7baae99933cfdf0b307c84aebc316",
+          "characters": 2782
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "52901ab2bf728283e1010d94e3ed2c46ce2374a8f2181f69799202184d0afe2c",
+          "characters": 2800
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "9769ef59d338b7da5dcfffd565e745f1222ecb7023996c24e10ec3b7cd16dfff",
+          "characters": 484
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "316",
+          "page": 3
+        }
+      ],
+      "characters": 6066,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "42": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030290.pdf",
+      "pdf_sha256": "9148fe881a4565beac0a545f710bf351e44ea551d1893b39875af8acb66ffc9f",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "b9522485a9e83ad47f09c2f59e265e7d3725101a826315267fc2ef99115b46f0",
+          "characters": 3045
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "084bbe7673ec8739f068a7734ee79b7d4a466e19e32928cc08f0c79a0491ecab",
+          "characters": 2270
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "736443a0540e76963e071e5de85ef6e48d2365ad2623c68a94ca1a02ebb49ad3",
+          "characters": 1276
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "d76113e8168469e60d0814e9268ab713ac551ecbeb46859487dce45f54f90f19",
+          "characters": 2165
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "372678488c03629b23d8372acad0f6f51f6fb0d6c4f0a93f6b68f3111ff657c4",
+          "characters": 2767
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "9e5e2212d68d54f8e196f2f6fe60aff69d94b122c42a9e9fd28caacd2706246b",
+          "characters": 2915
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "16643649342c2b4627ec5b3616283263fa49bebfaf18b4daa43ceda160da38b7",
+          "characters": 2393
+        },
+        {
+          "page": 8,
+          "method": "text_layer",
+          "text_sha256": "573576e740f4094102e4ec81490ddc1d422f6c98ccedeafb4dcc4b0ecd802967",
+          "characters": 3014
+        },
+        {
+          "page": 9,
+          "method": "text_layer",
+          "text_sha256": "f49c4fed08e3c5c153885a4a598420a424a73eac534556b02404cabb7a3973db",
+          "characters": 2759
+        },
+        {
+          "page": 10,
+          "method": "text_layer",
+          "text_sha256": "2bfd3cc9a3c3680ac7ede18b2ea67fb87a65e7a20991b0379de0c221da2ad5d9",
+          "characters": 2690
+        },
+        {
+          "page": 11,
+          "method": "text_layer",
+          "text_sha256": "0bab73d1698d297bada61d0b85507773afa22b19e7b9956434c985c4ee522ae7",
+          "characters": 2915
+        },
+        {
+          "page": 12,
+          "method": "text_layer",
+          "text_sha256": "e075b6d22a50b650ef9655e18684ce3447c1b34fa7f175fff48388232de83147",
+          "characters": 2962
+        },
+        {
+          "page": 13,
+          "method": "text_layer",
+          "text_sha256": "7bd59edb818921eae27b7f55767a221200734523c6fc0f0bb1cabf3c020457d1",
+          "characters": 2890
+        },
+        {
+          "page": 14,
+          "method": "text_layer",
+          "text_sha256": "9d2472e2ee20338e1da8f2e3b59bc514a4cd553bccea390eb7622f51d15ae7aa",
+          "characters": 2869
+        },
+        {
+          "page": 15,
+          "method": "text_layer",
+          "text_sha256": "d3796821715e01a533bd34348d5d11dab7f575b8ad00ac4b89965eb03be787b2",
+          "characters": 3108
+        },
+        {
+          "page": 16,
+          "method": "text_layer",
+          "text_sha256": "a23a0c0cfc08cf3405a5704c8da949926e6492d93115c4bff119b5e63eafa4bd",
+          "characters": 2681
+        },
+        {
+          "page": 17,
+          "method": "text_layer",
+          "text_sha256": "d4db1ed424e6cfd735d232f774b3cd1656f390ebbdf13dd98572c778a6891053",
+          "characters": 2815
+        },
+        {
+          "page": 18,
+          "method": "text_layer",
+          "text_sha256": "270fbdaaa68a0f3c792eb0026e015c17b99aabec6dae1eecc63efb40a9e4b6c1",
+          "characters": 2566
+        },
+        {
+          "page": 19,
+          "method": "text_layer",
+          "text_sha256": "1f44c04d6df3e29d2a2414f036b4ef04cb1d73dfacb9738698cffc84696a3f0e",
+          "characters": 2663
+        },
+        {
+          "page": 20,
+          "method": "text_layer",
+          "text_sha256": "faffd85ba6f296d77926b953c610eaff86644dd52778846faffce431a696e701",
+          "characters": 2877
+        },
+        {
+          "page": 21,
+          "method": "text_layer",
+          "text_sha256": "1d7b7e08dc8d3556f1914f057f72b0c2f7af9375c1896fb262625f6c9b3ced98",
+          "characters": 2822
+        },
+        {
+          "page": 22,
+          "method": "text_layer",
+          "text_sha256": "e7c2816fa070e35da6acfbac9041d9bb8db10b2209d7cf70354e9e95c268ee58",
+          "characters": 3135
+        },
+        {
+          "page": 23,
+          "method": "text_layer",
+          "text_sha256": "469238285f2672c3815b0e39af4f33eec4f7a55a1692c74592c7d4fbd168b7c0",
+          "characters": 2867
+        },
+        {
+          "page": 24,
+          "method": "text_layer",
+          "text_sha256": "984c78ad5ca25f9766789b921687321d3cf67edca84cb8663caed406f603641e",
+          "characters": 2490
+        },
+        {
+          "page": 25,
+          "method": "text_layer",
+          "text_sha256": "85cfd7bb4678e278b2a0be45106102c80bd4f58cb4713bb3efb7058316048490",
+          "characters": 3101
+        },
+        {
+          "page": 26,
+          "method": "text_layer",
+          "text_sha256": "b587891c8e33a7da593960d2efa703681c496d54a226b2aa03b889f87dbee3ed",
+          "characters": 3025
+        },
+        {
+          "page": 27,
+          "method": "text_layer",
+          "text_sha256": "a15e0fa8fe0839998bb7525b606368b8436e7f8523081380ca533f3f132f2f52",
+          "characters": 144
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "100",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "100",
+          "page": 9
+        },
+        {
+          "operation": "amendment",
+          "article": "102",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "102",
+          "page": 9
+        },
+        {
+          "operation": "amendment",
+          "article": "105",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "105",
+          "page": 9
+        },
+        {
+          "operation": "amendment",
+          "article": "118",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "118",
+          "page": 9
+        },
+        {
+          "operation": "amendment",
+          "article": "145",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "145",
+          "page": 11
+        },
+        {
+          "operation": "amendment",
+          "article": "166",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "166",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "170",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "170",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "172",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "172",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "189",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "189",
+          "page": 13
+        },
+        {
+          "operation": "amendment",
+          "article": "191",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "191",
+          "page": 13
+        },
+        {
+          "operation": "amendment",
+          "article": "194",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "194",
+          "page": 13
+        },
+        {
+          "operation": "amendment",
+          "article": "208",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "208",
+          "page": 14
+        },
+        {
+          "operation": "amendment",
+          "article": "217",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "217",
+          "page": 14
+        },
+        {
+          "operation": "amendment",
+          "article": "225",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "225",
+          "page": 14
+        },
+        {
+          "operation": "amendment",
+          "article": "227",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "227",
+          "page": 16
+        },
+        {
+          "operation": "amendment",
+          "article": "228",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "228",
+          "page": 16
+        },
+        {
+          "operation": "amendment",
+          "article": "311",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "311",
+          "page": 17
+        },
+        {
+          "operation": "amendment",
+          "article": "312",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "312",
+          "page": 18
+        },
+        {
+          "operation": "amendment",
+          "article": "31C",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "31C",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "330",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "330",
+          "page": 21
+        },
+        {
+          "operation": "amendment",
+          "article": "352",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "352",
+          "page": 21
+        },
+        {
+          "operation": "amendment",
+          "article": "353",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "353",
+          "page": 21
+        },
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 21
+        },
+        {
+          "operation": "amendment",
+          "article": "357",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "357",
+          "page": 22
+        },
+        {
+          "operation": "amendment",
+          "article": "358",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "358",
+          "page": 22
+        },
+        {
+          "operation": "amendment",
+          "article": "359",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "359",
+          "page": 22
+        },
+        {
+          "operation": "amendment",
+          "article": "366",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "366",
+          "page": 23
+        },
+        {
+          "operation": "amendment",
+          "article": "368",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "368",
+          "page": 23
+        },
+        {
+          "operation": "amendment",
+          "article": "371F",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "371F",
+          "page": 24
+        },
+        {
+          "operation": "amendment",
+          "article": "39",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "39",
+          "page": 6
+        },
+        {
+          "operation": "amendment",
+          "article": "55",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "55",
+          "page": 7
+        },
+        {
+          "operation": "amendment",
+          "article": "74",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "74",
+          "page": 8
+        },
+        {
+          "operation": "amendment",
+          "article": "77",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "77",
+          "page": 8
+        },
+        {
+          "operation": "amendment",
+          "article": "81",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "81",
+          "page": 8
+        },
+        {
+          "operation": "amendment",
+          "article": "82",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "82",
+          "page": 8
+        },
+        {
+          "operation": "amendment",
+          "article": "83",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "83",
+          "page": 8
+        },
+        {
+          "operation": "insertion",
+          "article": "131A",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "131A",
+          "page": 10
+        },
+        {
+          "operation": "insertion",
+          "article": "139A",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "139A",
+          "page": 11
+        },
+        {
+          "operation": "insertion",
+          "article": "144A",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "144A",
+          "page": 11
+        },
+        {
+          "operation": "insertion",
+          "article": "226A",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "226A",
+          "page": 16
+        },
+        {
+          "operation": "insertion",
+          "article": "228A",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "228A",
+          "page": 16
+        },
+        {
+          "operation": "insertion",
+          "article": "257A",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "257A",
+          "page": 17
+        },
+        {
+          "operation": "insertion",
+          "article": "31D",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "31D",
+          "page": 4
+        },
+        {
+          "operation": "insertion",
+          "article": "32A",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "32A",
+          "page": 6
+        },
+        {
+          "operation": "insertion",
+          "article": "39A",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "39A",
+          "page": 6
+        },
+        {
+          "operation": "insertion",
+          "article": "43A",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "43A",
+          "page": 6
+        },
+        {
+          "operation": "insertion",
+          "article": "48A",
+          "page": 3
+        },
+        {
+          "operation": "insertion",
+          "article": "48A",
+          "page": 6
+        }
+      ],
+      "characters": 71224,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "43": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288-1.pdf",
+      "pdf_sha256": "6827cab7c33b35f1f9671543295ab95862b6ad526931000ffcb3685a9134cc7b",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "f9ca42445f4f442ad4e22c2c63266bef1b4d36b6cbba1047d3a68eb06d2533eb",
+          "characters": 3150
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "569821aad6a54231bc4b0596642421dccc6d484660c16441fd153455274b796d",
+          "characters": 2582
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "30961cfbbc127cd1c243fb3bb3bce7513309abc3dd98d60a83184b75548d69cb",
+          "characters": 2685
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "characters": 0
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "145",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "226",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "228",
+          "page": 3
+        },
+        {
+          "operation": "amendment",
+          "article": "366",
+          "page": 3
+        },
+        {
+          "operation": "omission",
+          "article": "131A",
+          "page": 2
+        },
+        {
+          "operation": "omission",
+          "article": "144A",
+          "page": 3
+        },
+        {
+          "operation": "omission",
+          "article": "226A",
+          "page": 3
+        },
+        {
+          "operation": "omission",
+          "article": "228A",
+          "page": 3
+        },
+        {
+          "operation": "omission",
+          "article": "31D",
+          "page": 2
+        },
+        {
+          "operation": "omission",
+          "article": "32A",
+          "page": 2
+        }
+      ],
+      "characters": 8417,
+      "ocr_pages": 1,
+      "empty_pages": 1,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "44": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242-2.pdf",
+      "pdf_sha256": "428d3b207e4b62ab1568de542b45efe72e3ba75c69ebc60807e1567fabe2098d",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "4923681c8ee9668a9c8fb158e6050570c96dd2ecec4b69e5b60b1f87eda49c63",
+          "characters": 2845
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "a1b3b55bf0b8f728a8e3ed236592ed54ea4e6bfd54694a8347579cdb50720b47",
+          "characters": 3297
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "224ef81e38d07a8ec678ddbc8e009842905f638a3fd5edb874d4bc981ee077db",
+          "characters": 2925
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "07af6dc518e478d238e75afbe0c7484a31aa25a48acad57477e23871fa5795ef",
+          "characters": 3346
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "7a1d236bb90537b629784d9400e4c8fcdfbc581c7ef76f6828e496f06e9c00c8",
+          "characters": 2561
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "35d9e342bb7b315e696f3aa3b67fdf5ae7260984b3bdcb9f42f526b09b5cc94c",
+          "characters": 2720
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "19e4f23dfb8a790eb6cbe601d37ce08d4758e680d7d5d578d6fe5877d72e9fdd",
+          "characters": 2862
+        },
+        {
+          "page": 8,
+          "method": "text_layer",
+          "text_sha256": "669a5869125dff095b86b51e6cb80a34078d2508ac44e1b34e0d643264073b8c",
+          "characters": 2717
+        },
+        {
+          "page": 9,
+          "method": "text_layer",
+          "text_sha256": "fe3acd564f556c5a3e01709484fc929a61b7dfafdbada0d201a0992b28157ffa",
+          "characters": 2968
+        },
+        {
+          "page": 10,
+          "method": "text_layer",
+          "text_sha256": "64a1c707601ac30bed98fc95a61077d188f6011bc74e03a91ae493dbacf72fe7",
+          "characters": 2603
+        },
+        {
+          "page": 11,
+          "method": "text_layer",
+          "text_sha256": "778320402cee2419fbeec3ce65c05658a3dd5b5406456bf754bd99960d2af666",
+          "characters": 2834
+        },
+        {
+          "page": 12,
+          "method": "text_layer",
+          "text_sha256": "7ad8ea64078499d65081098f35ef11a0aaed84c3a21694c3569b63c464d97dcf",
+          "characters": 2878
+        },
+        {
+          "page": 13,
+          "method": "text_layer",
+          "text_sha256": "71a7c040c65fab8ce9cb7249f1c74685c16f1c392358ec63898da11ba6e1089e",
+          "characters": 2562
+        },
+        {
+          "page": 14,
+          "method": "text_layer",
+          "text_sha256": "079a9860de317d19f96d69dbd6915cd9dfb370946e84e06b084837b68ae7cdfa",
+          "characters": 3244
+        },
+        {
+          "page": 15,
+          "method": "text_layer",
+          "text_sha256": "7fa77e8017713a8de0f50e5bde9a0625411609ff968631ca2a53982ff938e786",
+          "characters": 2620
+        },
+        {
+          "page": 16,
+          "method": "text_layer",
+          "text_sha256": "6455cba8bbda7cf35d134ce708a40b1260b0bb226a38c1a531384a8d58cc37fe",
+          "characters": 2521
+        },
+        {
+          "page": 17,
+          "method": "text_layer",
+          "text_sha256": "7fd1c64804e36c3ce8a57fae65240e4f7065a112ae36dac48c6aae51eac9ee81",
+          "characters": 2908
+        },
+        {
+          "page": 18,
+          "method": "text_layer",
+          "text_sha256": "1be28c2a54f4fee63fcd58a1f6591b33049147ef18cc7496d4e6ffc72f461384",
+          "characters": 1008
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "105",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "105",
+          "page": 8
+        },
+        {
+          "operation": "amendment",
+          "article": "123",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "123",
+          "page": 8
+        },
+        {
+          "operation": "amendment",
+          "article": "132",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "132",
+          "page": 8
+        },
+        {
+          "operation": "amendment",
+          "article": "133",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "133",
+          "page": 9
+        },
+        {
+          "operation": "amendment",
+          "article": "134",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "134",
+          "page": 9
+        },
+        {
+          "operation": "amendment",
+          "article": "139A",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "139A",
+          "page": 9
+        },
+        {
+          "operation": "amendment",
+          "article": "150",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "150",
+          "page": 10
+        },
+        {
+          "operation": "amendment",
+          "article": "166",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "166",
+          "page": 10
+        },
+        {
+          "operation": "amendment",
+          "article": "172",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "172",
+          "page": 10
+        },
+        {
+          "operation": "amendment",
+          "article": "19",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "19",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "194",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "194",
+          "page": 11
+        },
+        {
+          "operation": "amendment",
+          "article": "213",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "213",
+          "page": 11
+        },
+        {
+          "operation": "amendment",
+          "article": "217",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "217",
+          "page": 11
+        },
+        {
+          "operation": "amendment",
+          "article": "22",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "22",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "225",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "225",
+          "page": 11
+        },
+        {
+          "operation": "amendment",
+          "article": "226",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "226",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "227",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "227",
+          "page": 12
+        },
+        {
+          "operation": "amendment",
+          "article": "239B",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "239B",
+          "page": 13
+        },
+        {
+          "operation": "amendment",
+          "article": "30",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "30",
+          "page": 6
+        },
+        {
+          "operation": "amendment",
+          "article": "31A",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "31A",
+          "page": 6
+        },
+        {
+          "operation": "amendment",
+          "article": "31C",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "31C",
+          "page": 7
+        },
+        {
+          "operation": "amendment",
+          "article": "329",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "329",
+          "page": 13
+        },
+        {
+          "operation": "amendment",
+          "article": "352",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "352",
+          "page": 13
+        },
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 15
+        },
+        {
+          "operation": "amendment",
+          "article": "358",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "358",
+          "page": 16
+        },
+        {
+          "operation": "amendment",
+          "article": "359",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "359",
+          "page": 16
+        },
+        {
+          "operation": "amendment",
+          "article": "360",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "360",
+          "page": 17
+        },
+        {
+          "operation": "amendment",
+          "article": "371F",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "371F",
+          "page": 18
+        },
+        {
+          "operation": "amendment",
+          "article": "38",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "38",
+          "page": 7
+        },
+        {
+          "operation": "amendment",
+          "article": "74",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "74",
+          "page": 7
+        },
+        {
+          "operation": "amendment",
+          "article": "77",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "77",
+          "page": 8
+        },
+        {
+          "operation": "amendment",
+          "article": "83",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "83",
+          "page": 8
+        },
+        {
+          "operation": "insertion",
+          "article": "134A",
+          "page": 4
+        },
+        {
+          "operation": "insertion",
+          "article": "134A",
+          "page": 9
+        },
+        {
+          "operation": "insertion",
+          "article": "361A",
+          "page": 5
+        },
+        {
+          "operation": "insertion",
+          "article": "361A",
+          "page": 17
+        },
+        {
+          "operation": "omission",
+          "article": "257A",
+          "page": 4
+        },
+        {
+          "operation": "omission",
+          "article": "257A",
+          "page": 13
+        },
+        {
+          "operation": "omission",
+          "article": "31",
+          "page": 4
+        },
+        {
+          "operation": "omission",
+          "article": "31",
+          "page": 6
+        },
+        {
+          "operation": "omission",
+          "article": "329A",
+          "page": 4
+        },
+        {
+          "operation": "omission",
+          "article": "329A",
+          "page": 13
+        }
+      ],
+      "characters": 49419,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "45": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030234.pdf",
+      "pdf_sha256": "ac675da542b7e4a8b2405a013a01548c99fe4ad42ab697ab17e4691dfb33471d",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "304ccd41db1abee7558da2358625d46cd29fab3244019f20eccf5dff7b35560d",
+          "characters": 2312
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "334",
+          "page": 1
+        }
+      ],
+      "characters": 2312,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "46": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030250-1.pdf",
+      "pdf_sha256": "668fd4dc6d7f2448dd9ee8a43381e67639c1c9ea195c9f51a76c866c7eae8baf",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "1f999042520b2b36be692f651f3bdc1dae2d29eff5ca56db74a20f343b5097cd",
+          "characters": 3152
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "2793d6f006c419bf285252c274220b35ae62bcab4705ccc51948f21a5d45bfeb",
+          "characters": 3345
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "bf0876da87ed542f4ea4233364d6ed6a0331a04f89f50af71b891c4cafb08773",
+          "characters": 3149
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "459f741ee681fd097b339bbdc0807092ea266e9d4246216c4bde9207a6153f07",
+          "characters": 2934
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "dbae52e03bd3434778bd146cd5b7b1937de61c69a919fd76a5c72608a8efc58b",
+          "characters": 2482
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "9e3f80e64c6c31ebdfef888880b6a96ce35e89e803302a9aa155bea0b2c2073e",
+          "characters": 2955
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "6c14d367f8cfe07dddcad68d57ed56b0bafbedb4f0d50c6efb2a8ece27748013",
+          "characters": 2923
+        },
+        {
+          "page": 8,
+          "method": "text_layer",
+          "text_sha256": "0f942ad4d9415c32a91ae5dcfccc8d110922534d6fd6b6cf66dbefe30eb247d5",
+          "characters": 761
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "269",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "286",
+          "page": 5
+        },
+        {
+          "operation": "amendment",
+          "article": "366",
+          "page": 5
+        }
+      ],
+      "characters": 21701,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "47": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030271-1.pdf",
+      "pdf_sha256": "6439fcca69e8e3b5eadc2dd09239f35ff5bc68367a241d8f6276610af2f8e080",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "3747c708552a3adee28eeb87a5a726be1775e1b5211fa87bb0f4e867e0cd45af",
+          "characters": 2660
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "476f7f7d45b7310d67326ac8348d932486d78404455f4fc8830cc0c5b99c3952",
+          "characters": 2242
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 4902,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "48": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030293.pdf",
+      "pdf_sha256": "8a338ff931394656b85e2d2446b1d4e006c307bfb56bafe0be0e5b1777672746",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "e36fbe94f42d8c73d2114581f74cd321bacde10cb7f1f89d5ca06fe3bce7b245",
+          "characters": 2532
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "b8cae82f39dd2be96f02ebf596e80113f78c02f29e4446ee786d842a325b4948",
+          "characters": 117
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 1
+        }
+      ],
+      "characters": 2649,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "49": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030262.pdf",
+      "pdf_sha256": "fc44222975055b22d9f86108099122e951c358f064deb62df6047d552f5bca15",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "ce19aa8e5c648c213f72319b4f449d3d1ed523fadb701cee71cb756942dca041",
+          "characters": 2484
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "0add6a78c97b18a6e8faa004fab842d9d0c330b100aa74e9981ca80f93ff7e4e",
+          "characters": 2706
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "4d1d6b5dc06d16a503ca1e27ff67087ab90c9bb1403393dcab896b3eae456e33",
+          "characters": 943
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "244",
+          "page": 1
+        }
+      ],
+      "characters": 6133,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "50": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030216-2.pdf",
+      "pdf_sha256": "918d923573ad4632538d4dca2ffda93a8e58a25b69cbe62cafc742a2ea72424d",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "fc25a37a8d2d317083bca87272dca0aeb86d9a6b74aae83d9231091cdc5a2af5",
+          "characters": 2440
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "078551eb3f875ff67c25d20e88494ea9eb6c76ea14d1fb6eaced9d35b8c49836",
+          "characters": 301
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "substitution",
+          "article": "33",
+          "page": 1
+        }
+      ],
+      "characters": 2741,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "51": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288.pdf",
+      "pdf_sha256": "e83236b4a78a27d9fe8f913dbbd6a68e152745e6672e0810629fc6260678ad5f",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "735e3b8b1d2061f0130b09af97d7ec94b06bae4771921fcca3885cc181df9b51",
+          "characters": 2401
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "25b10012d6670eaf026930a02f1c4f0875e2253b7f77ed3c88816cc79f3576da",
+          "characters": 1301
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "330",
+          "page": 1
+        },
+        {
+          "operation": "amendment",
+          "article": "332",
+          "page": 2
+        }
+      ],
+      "characters": 3702,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "52": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030250.pdf",
+      "pdf_sha256": "261c88937cfcf9f2bbc0b5af74e8560bbd5924c41d6103d124db8c9205bb7d66",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "9512324b44f61a786d203d2edfdab772ec072c64eec38edb99c768ac45238148",
+          "characters": 3123
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "1cdef0ad214b494a716d21604f4ce1a1566c3aa4730ed02632b4f75e39e1c190",
+          "characters": 2554
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "7edf0132b679ec173c3bb92c5bc92d638a3fe6b66e49d73c27af39ee49fd3ed8",
+          "characters": 2531
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "dbf0fed8c2b5310e4426092e3b11c00a97e1dac6632fa12ba87fb7aca7257c94",
+          "characters": 2824
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "9938c09c1b5b9f74298c80b98511131aef1429e60dd9f075bfae9e6c29e60e86",
+          "characters": 2883
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "4b6919dbb3807f07bbc514d4a14256f365a97247aca5fa52352e638b0a31cac1",
+          "characters": 3047
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "ab70a03f86abaaf216c02aa5b2141c95a4dca39b710af6416f146cce2a5a1973",
+          "characters": 1912
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "101",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "102",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "190",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "191",
+          "page": 2
+        }
+      ],
+      "characters": 18874,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "53": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270-1.pdf",
+      "pdf_sha256": "bb6633395beeac47cb257dcf684a026ff9692c78ec25459c5d6b6614f51f41aa",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "732616b4061793c520329e3244ddc36f6236217fc2afd91591efa3da7621a0f8",
+          "characters": 2512
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "4c9b919cd66b793c71b587f6db10fc7a7f724ca879f39c378a992bc7a7676f41",
+          "characters": 1835
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "insertion",
+          "article": "371G",
+          "page": 2
+        }
+      ],
+      "characters": 4347,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "54": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030282.pdf",
+      "pdf_sha256": "2957f2f18ae6c2a3fc52ebbe867c35d36c8e92003dc261393baa90fcf0202857",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "8ebde4107785a2c32eeb2c36da914092a3da1bc52ce33793c705fe12ca0c8cf8",
+          "characters": 2500
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "6627d369888094d87676228c1451f84feaeb755ae9d2c753a0bb6474d3817a58",
+          "characters": 1978
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "125",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "221",
+          "page": 2
+        }
+      ],
+      "characters": 4478,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "55": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-2.pdf",
+      "pdf_sha256": "ec765ad30d721da992fb943350756b5b08118e2d2ae53ca2a59bcca2f087b134",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "43538ac4e9bc4706bcb0a8af2199cb383186c8d6b5d491d8cecfc7c50ca3080f",
+          "characters": 2506
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "928aec12c8e97b76cdf527133612ee0f95b5326f2c646fd6f5ec0e9b9489adee",
+          "characters": 2209
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "insertion",
+          "article": "371H",
+          "page": 2
+        }
+      ],
+      "characters": 4715,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "56": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218-2.pdf",
+      "pdf_sha256": "68544dd6c03bbc6fd5fca3f67eeef8ccea8ae316e7283e2864f4faad14d22d8d",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "1691d2a775d4253fe21c13626b679c1c2361b3329adee55d1abc6a66d54f94ea",
+          "characters": 2579
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "8e8f8d49e98a93a3c83eb7788d3104d6372543a726bfe3808c93b6ab9d7e1776",
+          "characters": 438
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "insertion",
+          "article": "371I",
+          "page": 2
+        }
+      ],
+      "characters": 3017,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "57": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030210.pdf",
+      "pdf_sha256": "c6ab8632627ef4ed6c51cbff38f64b256c712cbb5100b6d7c28c08dd9809149e",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "e180635ee6cfbae219b7287704adf3f7f2987f741610ba0f130481f80ee22da9",
+          "characters": 2970
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "ca5c7ac987fa6e9bc315e387be6ebedd2914cb9676bdd024fb2dff2db7a8eeba",
+          "characters": 2689
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "3725f4f7655b76954d240ea9ae18d4b6eabdaeeaf9dedead8cd370da7d895033",
+          "characters": 996
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "332",
+          "page": 2
+        }
+      ],
+      "characters": 6655,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "58": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030274.pdf",
+      "pdf_sha256": "8a7b94a524acfd63f32458e3cea6fbf3682403c2c0ffff6c91e28b6f365fc2de",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "05feb95ba0d77d9e0667cf6708a227fd2a602271f37e03fff9f7c58fe492d171",
+          "characters": 2570
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "781e7b4078b4ad299e10c7a6549da103bc36a24ebfd48b6db783b69907b8cd6e",
+          "characters": 1914
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "insertion",
+          "article": "394A",
+          "page": 2
+        }
+      ],
+      "characters": 4484,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "59": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242-1.pdf",
+      "pdf_sha256": "7fd419bfe852fd923370afaebda2893d9d665329988877c8ba4672926b330683",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "1b40a4974dd65073e61b37c84bb945ca59e74e6d3cf23d083d1348c668888e82",
+          "characters": 3091
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "95305f1a3256744955644d30f994929c1706ae6a29f7b2eeb899dd6150191a9f",
+          "characters": 2653
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "a5b4a22bf0099fc2feeb3d7dc1529661cf11947e3e986467d10f6db98db28a02",
+          "characters": 2454
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 2
+        },
+        {
+          "operation": "insertion",
+          "article": "359A",
+          "page": 2
+        }
+      ],
+      "characters": 8198,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "60": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030222-1.pdf",
+      "pdf_sha256": "b4aa8104af5360242bf6ffcd779c0adf8069474cfda05ba4ffa8b4fa62d11cfa",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "d06a30dfa487579115b988e59ffda7747081afa781472b25e04aba1472e113c7",
+          "characters": 2654
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "8caa0f82ff794588b0d077cd8253b1f5f644a8a81d8a8794d4b29bf651e3334a",
+          "characters": 504
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "276",
+          "page": 2
+        }
+      ],
+      "characters": 3158,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "61": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259.pdf",
+      "pdf_sha256": "bf3c9930f323fc1a573ff584fa3a0a781ee7f82c03e4ba22a758baa7dbecfb04",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "378454f1d51f24deb0f14cfe86e9edbcc2911b68a92e9373479f31e1c456306a",
+          "characters": 2118
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "326",
+          "page": 1
+        }
+      ],
+      "characters": 2118,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "62": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030297-2.pdf",
+      "pdf_sha256": "fcb4bf9352868a69ca68d0a9e7c4067032c2021ec0e8c327628b5e5f2b9787ca",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "5842dbe91fcc0c779a5ee2d5e7cc452110e4eb9044cda60e9d5d26ae8ef3d481",
+          "characters": 2346
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "334",
+          "page": 1
+        }
+      ],
+      "characters": 2346,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "63": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030260.pdf",
+      "pdf_sha256": "130ec2e27466a565acd6e251542722380725a8ecd5e6952b06001b24de6d5688",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "b99bfa356dbefe62026eb4a2f30a93b39770d6497dbc4b0e82a74164251edd75",
+          "characters": 2106
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 1
+        },
+        {
+          "operation": "omission",
+          "article": "359A",
+          "page": 1
+        }
+      ],
+      "characters": 2106,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "64": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030283.pdf",
+      "pdf_sha256": "6b4c9f88c2c0a3892b405b09c6341229cb25f309d3e80bd4a852cc19e8f3ee4b",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "81b7ac37f5661363fe56fd83c33ecd30d11c8ffba7fae2f20d44309fe9e97dbc",
+          "characters": 2745
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "aa28417c7d4affd50a527e9eb71d7a7aae83df5f81ec587c3285ec32d0824b98",
+          "characters": 1153
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 2
+        }
+      ],
+      "characters": 3898,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "65": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/17b7a09c7b1fbb07df2a26209e631d7b.pdf",
+      "pdf_sha256": "a5d08ec7448719dfd0711a9346a66943c32bd68a927ed03ec4f1db86fb7ccc54",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "14740b8a09b224f7ffa5a0d8a6a718bc248f0303dcd58859b37dbb04faecfdf0",
+          "characters": 2594
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "ebe1679ba879f8d3962530b41e838ad6f19df7d6868812c5544cb15da8d5d6c2",
+          "characters": 2616
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "ce5e757c9f621da8bb62d27f4568562833ad2a86108df1faca668080bda2ba69",
+          "characters": 2488
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "338",
+          "page": 2
+        }
+      ],
+      "characters": 7698,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "66": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C066Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C066Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "official_compilation_scope",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
+        "printed_annexure": "A, pages 363–676",
+        "individual_page_verified": false
+      },
+      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "67": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030254.pdf",
+      "pdf_sha256": "d56b368d92ef7f9546c4ec30494351c2b999770ed38c2fcfb4f1cb315f0cda92",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "212e075f2a01fc3c2ed4ca54c101d9653968d9c3a614884543668ff462ff60ec",
+          "characters": 2659
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "7cadd887689c571a623cc3981b7a14892b7bf8cbab6d8e3b6f754f34aca55069",
+          "characters": 472
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 2
+        }
+      ],
+      "characters": 3131,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "68": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261-1.pdf",
+      "pdf_sha256": "67a5e7d8dcbb733e1757eede35b4bd26b2953b64b28f3add3735044f05d20036",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "7fd33cc84912f61f3a5ce1909e3e661ecaa41d34681e62af638b5f59266a87d2",
+          "characters": 3031
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "043310f5bb950e012f004d70fd635094ebe14b97bd40a81ff55ee16845e93d38",
+          "characters": 649
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "356",
+          "page": 2
+        }
+      ],
+      "characters": 3680,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "69": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/cb901ee7998206ee9f74849dff237ade.pdf",
+      "pdf_sha256": "57355bd11bcf776bbfcb7a8c4eaa70e56bb2763929f0780a322bb6a58809df5f",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "181f7725a44714ed376acfd3356c0e6b73e9a4bf0be1260984a2793729e921d9",
+          "characters": 3896
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "5a0c68cd94d6db201f400ab74f62374f942442abbc90a69aa8be54336fe0e634",
+          "characters": 3377
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "9a114c709901567d95e5240cc633d971669d3dd5a1425915ebaebbb94e1682e7",
+          "characters": 3700
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 10973,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "70": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030256.pdf",
+      "pdf_sha256": "e622bf705a5a4a974d0c706ace413ce37d357c8ec2ef700defd24e3c04e19715",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "92867abc15fdcf30af66e74742322d95e2702e332435872ffe35c296ef0f8428",
+          "characters": 3058
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "34d7e2eade6c3e16367e0e54cfb6f2495d41849026d740a571b3d6b78efae555",
+          "characters": 2093
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "239AA",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "54",
+          "page": 2
+        }
+      ],
+      "characters": 5151,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "71": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242.pdf",
+      "pdf_sha256": "f0c5f900fccd78243a3b5d5c2e206734414cda5df08f0ef29f12931d048a5f2a",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "ea029a7ad05529fafbdff487d24a5b4d7371330e72f8555516413a1fac89ee90",
+          "characters": 2014
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 2014,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "72": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C072Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C072Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "official_compilation_scope",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf#page=620",
+        "printed_annexure": "A, pages 363–676",
+        "individual_page_verified": true
+      },
+      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "73": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030272.pdf",
+      "pdf_sha256": "92aee61f11e8ba4ea99f5fbca4170a0be9ddc1af59e487731051f5728c352914",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "4255ac6f2c405279571858f2391ac4b1f4cfae037862cfdeb7d0c5d28f2e309a",
+          "characters": 3065
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "6d84df7d9d2852576b091dff8c6e4e9dbc0a2037d51eb32aa7828b4fcb7a0cf9",
+          "characters": 2744
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "fd3786becc2464a7520b487985eb1ac3855997f784ed76f4192af003f859a6ca",
+          "characters": 2886
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "332a0e6539392e185b62717f886055009ca34c31fac12ee834eb7eed03e14c38",
+          "characters": 2670
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "5cdd882b8d8b9d988999fac80ea1bc6a7abbb81ce46c3df5dfffaf83fcd987d7",
+          "characters": 2883
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "5dfdd781a656eea9ec24adec6fbdafce922483a9f17ba148fb58c1f25caaf495",
+          "characters": 2735
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "f323fbf84d3e081c0b4c5999d2454a45241ad15ad246939f2927927b8f34bb42",
+          "characters": 2712
+        },
+        {
+          "page": 8,
+          "method": "text_layer",
+          "text_sha256": "ed2b536ed789028c5074271389f05a59aeeb17a0b7c1b2e81ed5c554c052e4d1",
+          "characters": 2933
+        },
+        {
+          "page": 9,
+          "method": "text_layer",
+          "text_sha256": "a6a31e820d9f48f8be39c6d78bcbd8f08ae39687af2769eade57a04c266d9668",
+          "characters": 2944
+        },
+        {
+          "page": 10,
+          "method": "text_layer",
+          "text_sha256": "23f8fc13f0039b3fc6fe58f3b2f34e5a503148d5a9a52e725f329cd34857a9b1",
+          "characters": 2110
+        },
+        {
+          "page": 11,
+          "method": "text_layer",
+          "text_sha256": "4024aeeae6779e6339787fdd68a448ae0786898f776bfc985b0d8efd4b83b953",
+          "characters": 676
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 28358,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "74": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030214.pdf",
+      "pdf_sha256": "049e28f7cff79720c5a298e9facc5fdc7eaecdb78a707baad0504b214a788fd3",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "3dd1e0c057183b8b598a3dbba75223e2fac7410075b1aa18d31daf761f4dfbe2",
+          "characters": 2320
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "14822adcfa6433ee935b42480b9609429acfa345c897fae549a60a4ea185f6f0",
+          "characters": 2618
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "d5297366ac2b717113c72d465148b3aa8c99390d298bacaca9922c5685236d3f",
+          "characters": 2431
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "20d6c0d0d067d988e6d1ae5507e43af97695f40d822d338672be6efcf20310f1",
+          "characters": 2617
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "c0343acfc1016346cc9a09dbf0fcbbddf15da3fee660720fafb2176f794ec238",
+          "characters": 2647
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "27197cef8a31968499b583b7cef4d97a86626c82a21dd61bc96ab65a80d2c631",
+          "characters": 2893
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "e5526082f59aec0a3ce9f2b06674b6fbe46cc88fa5a27ec45e99709d69419911",
+          "characters": 2691
+        },
+        {
+          "page": 8,
+          "method": "text_layer",
+          "text_sha256": "b317be1d93e4a8b512771c10d692fb7b1b4857964bb0c6026dad96a331a39366",
+          "characters": 2697
+        },
+        {
+          "page": 9,
+          "method": "text_layer",
+          "text_sha256": "cbf6fba12943ef86e6c486c77de2c7844ecac946ce99dc28ebf9daee9a40850d",
+          "characters": 2954
+        },
+        {
+          "page": 10,
+          "method": "text_layer",
+          "text_sha256": "a88270cbdd3e745e8d66f358f9bd2b3ffbc313b4215d7a8b62d73cd630140041",
+          "characters": 2583
+        },
+        {
+          "page": 11,
+          "method": "text_layer",
+          "text_sha256": "1afb4e6194cd7a6a94b56b0948114ecae1851609e2c3b8254067bd53bc607e12",
+          "characters": 2625
+        },
+        {
+          "page": 12,
+          "method": "text_layer",
+          "text_sha256": "f53312f480fbcd787da52f58b8ad52b4c6bb48c5b7de511f342ad1870caf34b7",
+          "characters": 2283
+        },
+        {
+          "page": 13,
+          "method": "text_layer",
+          "text_sha256": "11f77f1522d9e1ced4bdaeb123a480bca6b0a89b845243bc70e34cb7b417ba10",
+          "characters": 580
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "280",
+          "page": 12
+        }
+      ],
+      "characters": 31939,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "75": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-1.pdf",
+      "pdf_sha256": "b7ef202cff6edcb03a9a459e1e63512d639bba02261adc0583d242117293e081",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "503d77d631de1421dd9803b20477b87570562de3954b9d78ea6d24c2a95d5607",
+          "characters": 2466
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "9b62a75da1de8e3657164635b702a312dffa7b7c579f2c00464d8a5499c2aa29",
+          "characters": 1082
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "323B",
+          "page": 2
+        }
+      ],
+      "characters": 3548,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "76": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030264-1.pdf",
+      "pdf_sha256": "cf7846291f6cdad2e9f8aeec0c3771c9a381a309e881c85818706b590b1934a3",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "295d0f9b94355bf95268135d77060e94db6886e3d06acf410fdde20fdedd6e5c",
+          "characters": 2962
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "6428ddaadef261d594c3b30cb4e46ad17f070375994b6efbb11be076b3c81e36",
+          "characters": 3172
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "34f04610ea2adb0b093828ed0cf4a9ebfcba0141d773c9d96baa01421fcd65aa",
+          "characters": 1685
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 7819,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "77": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030267-1.pdf",
+      "pdf_sha256": "b44400f310e2b39044bebbedc01b2a51cf9a2b12c3e5880d7b3965fd9d5d404f",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "d616355a65481be309d1927c7e3dea193dbef566460321ff068c77e1473e3c01",
+          "characters": 2564
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "6549630cffe0415d41eb4c5ea3505d4b414e6491f834255991beb4fa681bdb16",
+          "characters": 607
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "16",
+          "page": 2
+        }
+      ],
+      "characters": 3171,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "78": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030240.pdf",
+      "pdf_sha256": "54ba091577faef973f9946c5ce64baad61f69d9cab772c67d754ed83e03395ad",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "90f6624bf647a68785008a1a327dc7583bc047fc2b4fba0a6b12e60c2b4061c0",
+          "characters": 2577
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "7070160befc97a0da08a97b94a3b59ceea7aeea90fd017178b862ae120bb7055",
+          "characters": 2213
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "5ac8a8486d0a7663fdbda98a7d3bf37745ecf9f0270a14cab2628bb41dc2370c",
+          "characters": 1208
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 5998,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "79": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/f44bc2266c00bac19672e503dcf056a2.pdf",
+      "pdf_sha256": "4fc3b50c96560453c67f755c3d285f54ff4ddfa35e02668ab8e13f7f82e1add2",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "d7062cd5ae4cf867194d780a5f464544895c79e627bd7666eccb5bc21676adc5",
+          "characters": 2526
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 2526,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "80": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030297-1.pdf",
+      "pdf_sha256": "a877f10e4325a0d501a1e168b1bd2fd1cca0d4296613efd7e271987f9f44074e",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "5917946cc4e3c361d637e92969d336f51ae2a732c2e2d4adeabfb2ab39a0d366",
+          "characters": 2720
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "61a033e0ff438cce8f8953b2194d811435540ba69a3566088a641df874622f8a",
+          "characters": 2779
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "59c65f0673699f1e6b756832dcc1f269da1405d7e4a83954ea4879203f73f3a9",
+          "characters": 2783
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "e28bb571805d21d9fd60a3e94e4c5c30e301e16ca03447f07ec68e7cd7b9af54",
+          "characters": 1368
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "269",
+          "page": 3
+        }
+      ],
+      "characters": 9650,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "81": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-2.pdf",
+      "pdf_sha256": "a11b75f8d610a528563f211064290401b7552511d089ef3884b0d13c4cfa5ebd",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "c158da0e01c1a39468322a4bd8e95332b0f9be408f470eb954b8f1b280b58dbb",
+          "characters": 2885
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "ab992ad329e85f787c3875e417cbd55e0640dd8c5af175367fe063eb50560342",
+          "characters": 860
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "16",
+          "page": 2
+        }
+      ],
+      "characters": 3745,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "82": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218-1.pdf",
+      "pdf_sha256": "1c681452e347c85005e47226a7c532c4924dce0873b0789810ff2f385325292d",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "669dfc49c778ca25340ae017ce4674356449cb02af6edef60f4c835a2374a9b9",
+          "characters": 2620
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "8870b46ebd66a0e2dfb425fcd7dd5d18210eba74004d176be31492229a621a80",
+          "characters": 114
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "335",
+          "page": 1
+        }
+      ],
+      "characters": 2734,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "83": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030286.pdf",
+      "pdf_sha256": "a62b5a203dbbdd3185cfd06c04090e9a60981a9172cc12438700be9f6fa1aa48",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "1940e9115640fbd39033adbe7a99cf13b7b20854aed2398fc76c1bda9b5e2817",
+          "characters": 2585
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "8c6a1114c28182994b8f8cebae145da23497e80d72b6fdd59f2f1e4ebf6f4d61",
+          "characters": 271
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "243M",
+          "page": 2
+        }
+      ],
+      "characters": 2856,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "84": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030231-1.pdf",
+      "pdf_sha256": "85c9aee94d0d5a03248ce0286dd6a9bf2dd2454b402cc8f97921a002c46e9482",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "304689e45b9f190864e45546c4734699d81a6265e871278cfc8bff42b3f6adb7",
+          "characters": 2143
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "935c4e72ba68fe666312b501058ae29db6d7d5d95ea202875bddd0ee10f4614e",
+          "characters": 1486
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "7f580790cdc666d0089acee61aab348c886bd334fc518610c37a894cce07da06",
+          "characters": 1948
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "ec84f7669d07b5be1625b62c2b2d8813ed504b8782f3809c443000516a83a935",
+          "characters": 680
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "82",
+          "page": 3
+        }
+      ],
+      "characters": 6257,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "85": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030246-1.pdf",
+      "pdf_sha256": "057eb802bee15cd1d576729b70966f8972240eba580b82d43d1224c4d1ebb6ff",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "62bf41942f37dfb90a6ba7e74eacb3ee7250b26c794ad677e295250a68dc0d48",
+          "characters": 2512
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "89a183581422686cae102b204d9f8117c019843a8ab11e57f6cdfdd7bcc562ac",
+          "characters": 103
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "16",
+          "page": 1
+        }
+      ],
+      "characters": 2615,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "86": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030232-1.pdf",
+      "pdf_sha256": "588aa67f5dc92dba88553ab0348aad7f9eed36b71305997cd21fe5837525f854",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "833cd244a37b1c767f2a6aafee6f3c2922d296f96335cc0becf93516adcc7d89",
+          "characters": 2291
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "8c4816525badbf73f8855ef45f79c74bed12eeff3aa08d44173495b1a6a63b08",
+          "characters": 1609
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "51A",
+          "page": 1
+        },
+        {
+          "operation": "insertion",
+          "article": "21A",
+          "page": 1
+        }
+      ],
+      "characters": 3900,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "87": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030226-1.pdf",
+      "pdf_sha256": "fbac66ef1502a5e5e4ce66cf063972816f5e3685211f1223b739ec0bea84591a",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "218dad7739f4d85cc912b9d12c13ee6b74ff8e95915786e34969f8008fbccfaa",
+          "characters": 2240
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "ccbd94a02fad2b746c6295bc94ac399f23239012cb971e8554af6e31888b5f5c",
+          "characters": 1968
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "170",
+          "page": 1
+        },
+        {
+          "operation": "amendment",
+          "article": "330",
+          "page": 1
+        },
+        {
+          "operation": "amendment",
+          "article": "81",
+          "page": 1
+        },
+        {
+          "operation": "amendment",
+          "article": "82",
+          "page": 1
+        }
+      ],
+      "characters": 4208,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "88": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270.pdf",
+      "pdf_sha256": "9e8cc82b0339844e93fdf03d86f397cd70156614f4c51edc663cd2c5dd7262e2",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "4406d9afaee33637957ee6323f1489a5f676c7183437d34b1945b4c3c046de38",
+          "characters": 2371
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "3c0caad6f67dddf68f603e51e8d0a41af331e7961144816eef074db835488b94",
+          "characters": 1508
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "270",
+          "page": 1
+        },
+        {
+          "operation": "insertion",
+          "article": "268A",
+          "page": 1
+        }
+      ],
+      "characters": 3879,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "89": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-1.pdf",
+      "pdf_sha256": "f7a390daa4dbaf331af79cdbfd81461afbb4e945816107410dbfab4490a0533a",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "10fa7106e200283e1be3dba4189c2d8d2fdc589b1fd27a4575206a7af6ebd15b",
+          "characters": 2375
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "98616aae8a427c31e9f64fa2ab71cb8763e98b6491e3d57283958f16a74b13bd",
+          "characters": 2955
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "310ad934dc1d4d5c25427f7013217bc3a93b1ea428285cf3605e16818ad1ee88",
+          "characters": 2213
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "338",
+          "page": 1
+        },
+        {
+          "operation": "insertion",
+          "article": "338A",
+          "page": 1
+        }
+      ],
+      "characters": 7543,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "90": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261.pdf",
+      "pdf_sha256": "6e3b88232747dcc708b2450d81d0e62e3ac9447ec73a3148897ee271a23275f5",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "362cb8b326484f7a1a72ec8358ac7f3aecfe9f96958044145108bf22db18244d",
+          "characters": 2037
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "332",
+          "page": 1
+        }
+      ],
+      "characters": 2037,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "91": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C091Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C091Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "official_compilation_scope",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
+        "printed_annexure": "A, pages 363–676",
+        "individual_page_verified": false
+      },
+      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "92": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
+        "publication": "2004-01-08",
+        "origin": "Bombay High Court Gazette scan"
+      },
+      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "93": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/aa777da5ac292230760bcc5778f5e0cc.pdf",
+      "pdf_sha256": "8594c731ca153b0160cc5469a452748f53e0fbcebb88fb3996d32e9e5c57c199",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "48cc6db8bf76f08e3615925743508ab697d3ace2275d4bc442eb212ab2bba4c7",
+          "characters": 2699
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "9225eeddf37696d7de5b57c2f4f0fc5c9537d5f8551519ccf15c31107d2ed04b",
+          "characters": 1838
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 4537,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "94": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/9dc56d2e8add2dcaa2bc7c53cc6f6a04.pdf",
+          "error": "Command '['tesseract', '/tmp/tmpmbijnv3u/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C094Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C094Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://www.legislative.gov.in/static/uploads/2025/07/9dc56d2e8add2dcaa2bc7c53cc6f6a04.pdf",
+        "publication": "2006-06-13",
+        "origin": "Legislative Department Gazette scan"
+      },
+      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "95": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236.pdf",
+      "pdf_sha256": "944ca4cc31c5a63f9f2e8b1c28036baa38c9286026cc607fbd52af59dfc05735",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "372f326e4b67d6e35c13f81285d02fa19147d9995ceb3f5b11ea66bece8aac73",
+          "characters": 2572
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 2572,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "96": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/534530333a967f990e4a48baca37fb81.pdf",
+          "error": "Command '['tesseract', '/tmp/tmpwwoufrxb/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C096Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C096Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://www.legislative.gov.in/static/uploads/2025/07/534530333a967f990e4a48baca37fb81.pdf",
+        "publication": "2011-09-23",
+        "origin": "Legislative Department Gazette scan"
+      },
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "97": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://prsindia.org/files/bills_acts/acts_parliament/2011/the-constitution-%2897th-amendment%29-act%2C-2011.pdf",
+          "error": "Command '['tesseract', '/tmp/tmpvz14sfyq/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C097Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C097Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://prsindia.org/files/bills_acts/acts_parliament/2011/the-constitution-%2897th-amendment%29-act%2C-2011.pdf",
+        "publication": "2012-01-13",
+        "origin": "Gazette scan hosted by PRS Legislative Research"
+      },
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "98": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230.pdf",
+          "error": "Command '['tesseract', '/tmp/tmpu2mjctx2/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C098Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C098Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230.pdf",
+        "publication": "2013-01-02",
+        "origin": "Government CDN Gazette scan"
+      },
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "99": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255.pdf",
+      "pdf_sha256": "5f58f429044f61659521710a610fbe888a276ec98a9c1aa465a9726871b0b02b",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "52c9ebc404e63aa07dfbdb81ab4234a2424f5e72a2028c439cfed592f8aaeed8",
+          "characters": 2385
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "034771bdb2db37c32dfaeb0af3be962b69a9ccdf4f1c4c6c6b4c48ddff65dab1",
+          "characters": 3945
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "03c84ef3f24a9ebdd7dd1ba4da2454ff68ec47f891c8f3c75490bb449ca57ad3",
+          "characters": 2503
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 8833,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "100": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030235.pdf",
+      "pdf_sha256": "3ad91d6d208e999ad835f54444d96544c4bfa812853f9f44a2ddacf238bbddf1",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "40a7b7cbd3891896ba9b600de564e068bde3645cf0cd72d4a0a0cfd72e44b99b",
+          "characters": 2157
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "eb3db8f01fa2af8db2f9c2a98ad8eeb7282a3d7f48a03ec072ab5eb20f65fc52",
+          "characters": 4488
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "5ab73c640809a3b822a2139de62577f52f520dafc7ac6a679472457022aed2a9",
+          "characters": 882
+        },
+        {
+          "page": 4,
+          "method": "text_layer",
+          "text_sha256": "ae3d80557b25541450c4db4468de96fe1fd85a4acf8f2fdb449a9bf7eb52ec9b",
+          "characters": 860
+        },
+        {
+          "page": 5,
+          "method": "text_layer",
+          "text_sha256": "54d6b8b41702e4591db1d561e9b59e6cd8e623ae841488bfe8a853477cb4f328",
+          "characters": 3468
+        },
+        {
+          "page": 6,
+          "method": "text_layer",
+          "text_sha256": "aaeaa4f100e88929c8cc8fd8179c2e5a62152a724f374f96442e2450ced04e2f",
+          "characters": 3200
+        },
+        {
+          "page": 7,
+          "method": "text_layer",
+          "text_sha256": "72537f30a4a308bba6ae75285548df5c28af511218fd327e09c2bf56c79af8f4",
+          "characters": 3067
+        },
+        {
+          "page": 8,
+          "method": "text_layer",
+          "text_sha256": "b2aa9cc02179be13b01a2b5dac91654245a8e366be8c08c7806878d6bd0cbe06",
+          "characters": 3266
+        },
+        {
+          "page": 9,
+          "method": "text_layer",
+          "text_sha256": "f0b0b73e56bd9202f1f84a26e24d0d6e33771218d4c4810f9b29279a28f493b3",
+          "characters": 3250
+        },
+        {
+          "page": 10,
+          "method": "text_layer",
+          "text_sha256": "9e953e2bf4a7f9c7e00ad282ada5a128accb9533a905c105790fcddd07f346dd",
+          "characters": 3159
+        },
+        {
+          "page": 11,
+          "method": "text_layer",
+          "text_sha256": "145194b0468b5ff3ad2d4bee3c709207a94c2de09f1e37fe28cac582d074fb34",
+          "characters": 3019
+        },
+        {
+          "page": 12,
+          "method": "text_layer",
+          "text_sha256": "b8c546912b6972762596fb76119fa408bb894afb82dbe250b22423cf6c007d2f",
+          "characters": 3196
+        },
+        {
+          "page": 13,
+          "method": "text_layer",
+          "text_sha256": "01b8f8352695b2f0cc5232a1f6168fb42cf09cfdf62dac0286d212bbf9315eb7",
+          "characters": 3034
+        },
+        {
+          "page": 14,
+          "method": "text_layer",
+          "text_sha256": "e824dbab8bc778b62cf6755352784b671304981b6015cb0c53a8ba9d9802d80b",
+          "characters": 2842
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 39888,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "101": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf",
+          "error": "Command '['tesseract', '/tmp/tmpvaliw_fp/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C101Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C101Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf",
+        "publication": "2016-09-08",
+        "origin": "Legislative Department Gazette scan"
+      },
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "102": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf",
+          "error": "Command '['tesseract', '/tmp/tmpdcz85jb8/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C102Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C102Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf",
+        "publication": "2018-08-11",
+        "origin": "Legislative Department Gazette scan"
+      },
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "103": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/1e84d2ca7394641dfb2653b0a5ef0e86.pdf",
+          "error": "Command '['tesseract', '/tmp/tmptlcprb1v/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C103Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C103Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://www.legislative.gov.in/static/uploads/2025/07/1e84d2ca7394641dfb2653b0a5ef0e86.pdf",
+        "publication": "2019-01-12",
+        "origin": "Legislative Department Gazette scan"
+      },
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "104": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/e8e83c0faf01f4dc4fdad9ef4d37f556.pdf",
+      "pdf_sha256": "46125bd43eef53d4a5680ad8cc15f2498ca7baeb39749e770132e5da8febbb35",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "8b61f6f0a5d8cbb039b22d59410cefa9d3672ea9bbc9f7ec375fbcd0a9f35cbb",
+          "characters": 2358
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "7726018c0d1319b66c949cf79c0b0950a1b132363c8b6b6dd2096f9638b85436",
+          "characters": 1884
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 4242,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "105": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/f98100221cb33fa76e84162532b48d56.pdf",
+      "pdf_sha256": "67766f9b560c2418b5d467e9fc10c64643fa0367808a11d7dbe4fa4b4c8c63ef",
+      "source_route": "visual_first_page_identity",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "30d3539b23b8c6cbc8f2e1392e328dc1c6af60539738c70f782caba595035b26",
+          "characters": 1342
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "text_sha256": "1f2fdb4f92afa86c447c073fba37d0d67f2b60ae3fe6360b3fe30e47b21bde68",
+          "characters": 1784
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 3126,
+      "ocr_pages": 2,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "106": {
+      "status": "text_layer_extracted",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf",
+      "pdf_sha256": "6cfed39cd43e1bf000ff19a9a614d6852df79c067c26ee8d679a765bfc148e35",
+      "source_route": "automated_text_identity_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "text_layer",
+          "text_sha256": "14c602cca1d63adcd1eff7fb7d26020f6b5f914f00b81b8e6c0560f3ad5157ae",
+          "characters": 3000
+        },
+        {
+          "page": 2,
+          "method": "text_layer",
+          "text_sha256": "44d39f65acbf8c83f6f75d6eaa3269bdcfb7dc9f2f8a077f0d114929544c9bb5",
+          "characters": 6229
+        },
+        {
+          "page": 3,
+          "method": "text_layer",
+          "text_sha256": "c5ab2c92bafd2049a57753a3b86bfbabcba073b13b3c7e6369609e586e7215a8",
+          "characters": 3613
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 12842,
+      "ocr_pages": 0,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    }
+  },
+  "historical_edition": {
+    "status": "text_layer_extracted",
+    "source_pdf": "https://legalaidclinic.puchd.ac.in/pdf/the-constitution-of-india.pdf",
+    "pdf_sha256": "bc881e3b5926e0d8d71a13b746d9d77184cf73356d5bb765e601c6b7b961bf6c",
+    "pages": 256,
+    "blank_text_pages": 0,
+    "text_characters": 882155,
+    "edition_label": "2020-12-09",
+    "source_host": "legalaidclinic.puchd.ac.in",
+    "verification": "dated_edition_text_layer_not_legal_verification"
+  },
+  "historical_gap_route_candidates": 0,
+  "relationship_candidates": 317,
+  "verification": "source_evidence_not_legally_verified"
+}
