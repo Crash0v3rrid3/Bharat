@@ -1,0 +1,41 @@
+{
+  "additional_documents": {
+    "last_modified": "2026-06-03T17:07:23.000Z",
+    "revision": "2076bfec32606be71d5d86d5964678b9ee5fac9a",
+    "url": "https://huggingface.co/api/datasets/KanoonGPT/indian-legal-documents"
+  },
+  "constitutional_history": {
+    "last_modified": "2010-01-01T00:00:00Z",
+    "revision": "a030d7e38422ca0d947d7e0fc244e7ecd8d759a0",
+    "url": "https://api.github.com/repos/vijaya22/constitution-history/commits/main"
+  },
+  "court_decisions": {
+    "last_modified": "2026-05-29T16:19:24.000Z",
+    "revision": "30e604222ae94c9881dd42626b2cd07294cf1e56",
+    "url": "https://huggingface.co/api/datasets/overthelex/indian-court-decisions"
+  },
+  "gazette_catalogue": {
+    "last_modified": "2026-11-09T02:10:12Z",
+    "revision": "becabd74c24185dd6e58a8239eea978f8bd64458",
+    "url": "https://api.github.com/repos/courtreach/gazette-index/commits/main"
+  },
+  "legislative_department": {
+    "response_sha256": "27d8571a10dbcc3b3a00bbde4e1e7ff442566b9e68a1d9f727ede1c1121fe10c",
+    "url": "https://www.legislative.gov.in/documents/constitution-of-india",
+    "warning": "Page change may be dynamic; not a legislative change determination."
+  },
+  "official_gazette": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+    "url": "https://egazette.gov.in/"
+  },
+  "primary_statutes": {
+    "last_modified": "2026-10-09T10:51:02.000Z",
+    "revision": "9f9bf098860aa524d23b03fa7ea11ec5132eee9a",
+    "url": "https://huggingface.co/api/datasets/ddycorp/CPT-Dataset-Indian-Constitution"
+  },
+  "tn_gazette": {
+    "last_modified": "2026-11-08T04:42:37Z",
+    "revision": "39265a994d3bcbc117d6a2c358a46520c36675f1",
+    "url": "https://api.github.com/repos/DigitalIndiaArchiver/TNGazette/commits/main"
+  }
+}
