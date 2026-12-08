@@ -1,12 +1,12 @@
 {
   "counts": {
     "text_layer_extracted": 92,
-    "extracted_with_ocr_review": 3,
-    "source_review_required": 11
+    "extracted_with_ocr_review": 11,
+    "source_review_required": 3
   },
   "register_rows": 0,
   "register_sha256": null,
-  "register_error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/New-constitution_amendment.html (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))",
+  "register_error": "HTTPSConnectionPool(host='www.bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/New-constitution_amendment.html (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))",
   "records": {
     "1": {
       "status": "text_layer_extracted",
@@ -4081,24 +4081,6 @@
       "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
       "register": null
     },
-    "66": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C066Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C066Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "official_compilation_scope",
-        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
-        "printed_annexure": "A, pages 363–676",
-        "individual_page_verified": false
-      },
-      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
     "67": {
       "status": "text_layer_extracted",
       "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030254.pdf",
@@ -4254,24 +4236,6 @@
       "characters": 2014,
       "ocr_pages": 0,
       "empty_pages": 0,
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
-    "72": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C072Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C072Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "official_compilation_scope",
-        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf#page=620",
-        "printed_annexure": "A, pages 363–676",
-        "individual_page_verified": true
-      },
-      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
       "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
       "register": null
     },
@@ -5025,42 +4989,6 @@
       "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
       "register": null
     },
-    "91": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C091Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C091Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "official_compilation_scope",
-        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
-        "printed_annexure": "A, pages 363–676",
-        "individual_page_verified": false
-      },
-      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
-    "92": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "visual_first_page_identity",
-        "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
-        "publication": "2004-01-08",
-        "origin": "Bombay High Court Gazette scan"
-      },
-      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
     "93": {
       "status": "text_layer_extracted",
       "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/aa777da5ac292230760bcc5778f5e0cc.pdf",
@@ -5088,28 +5016,6 @@
       "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
       "register": null
     },
-    "94": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://www.legislative.gov.in/static/uploads/2025/07/9dc56d2e8add2dcaa2bc7c53cc6f6a04.pdf",
-          "error": "Command '['tesseract', '/tmp/tmpmbijnv3u/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
-        },
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C094Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C094Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "visual_first_page_identity",
-        "url": "https://www.legislative.gov.in/static/uploads/2025/07/9dc56d2e8add2dcaa2bc7c53cc6f6a04.pdf",
-        "publication": "2006-06-13",
-        "origin": "Legislative Department Gazette scan"
-      },
-      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7374d175bb60>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
     "95": {
       "status": "text_layer_extracted",
       "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236.pdf",
@@ -5128,69 +5034,6 @@
       "characters": 2572,
       "ocr_pages": 0,
       "empty_pages": 0,
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
-    "96": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://www.legislative.gov.in/static/uploads/2025/07/534530333a967f990e4a48baca37fb81.pdf",
-          "error": "Command '['tesseract', '/tmp/tmpwwoufrxb/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
-        },
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C096Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C096Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "visual_first_page_identity",
-        "url": "https://www.legislative.gov.in/static/uploads/2025/07/534530333a967f990e4a48baca37fb81.pdf",
-        "publication": "2011-09-23",
-        "origin": "Legislative Department Gazette scan"
-      },
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
-    "97": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://prsindia.org/files/bills_acts/acts_parliament/2011/the-constitution-%2897th-amendment%29-act%2C-2011.pdf",
-          "error": "Command '['tesseract', '/tmp/tmpvz14sfyq/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
-        },
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C097Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C097Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "visual_first_page_identity",
-        "url": "https://prsindia.org/files/bills_acts/acts_parliament/2011/the-constitution-%2897th-amendment%29-act%2C-2011.pdf",
-        "publication": "2012-01-13",
-        "origin": "Gazette scan hosted by PRS Legislative Research"
-      },
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
-    "98": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230.pdf",
-          "error": "Command '['tesseract', '/tmp/tmpu2mjctx2/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
-        },
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C098Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C098Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "visual_first_page_identity",
-        "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230.pdf",
-        "publication": "2013-01-02",
-        "origin": "Government CDN Gazette scan"
-      },
       "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
       "register": null
     },
@@ -5326,69 +5169,6 @@
       "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
       "register": null
     },
-    "101": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf",
-          "error": "Command '['tesseract', '/tmp/tmpvaliw_fp/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
-        },
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C101Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C101Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "visual_first_page_identity",
-        "url": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf",
-        "publication": "2016-09-08",
-        "origin": "Legislative Department Gazette scan"
-      },
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
-    "102": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf",
-          "error": "Command '['tesseract', '/tmp/tmpdcz85jb8/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
-        },
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C102Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C102Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "visual_first_page_identity",
-        "url": "https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf",
-        "publication": "2018-08-11",
-        "origin": "Legislative Department Gazette scan"
-      },
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
-    "103": {
-      "status": "source_review_required",
-      "failures": [
-        {
-          "url": "https://www.legislative.gov.in/static/uploads/2025/07/1e84d2ca7394641dfb2653b0a5ef0e86.pdf",
-          "error": "Command '['tesseract', '/tmp/tmptlcprb1v/page.png', 'stdout', '-l', 'eng', '--psm', '3']' timed out after 100 seconds"
-        },
-        {
-          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C103Act.pdf",
-          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C103Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
-        }
-      ],
-      "source_route": {
-        "status": "visual_first_page_identity",
-        "url": "https://www.legislative.gov.in/static/uploads/2025/07/1e84d2ca7394641dfb2653b0a5ef0e86.pdf",
-        "publication": "2019-01-12",
-        "origin": "Legislative Department Gazette scan"
-      },
-      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
-      "register": null
-    },
     "104": {
       "status": "text_layer_extracted",
       "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/e8e83c0faf01f4dc4fdad9ef4d37f556.pdf",
@@ -5475,6 +5255,376 @@
       "empty_pages": 0,
       "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
       "register": null
+    },
+    "66": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf",
+          "error": "identity not established from extracted enactment text"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C066Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C066Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "official_compilation_scope",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
+        "printed_annexure": "A, pages 363–676",
+        "individual_page_verified": false
+      },
+      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7369e0083fb0>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "72": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191777381238.pdf",
+      "pdf_sha256": "48f5f504cac6a9c5da8221c58ca33807b6eff3780f8fd108eaf9eb0f0a720aba",
+      "source_route": "alternate_source_candidate",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "983b610bca496a97569691f6e5de6bb86e08e0f340a2cb5d635617b23b25c1b2",
+          "characters": 1430
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "text_sha256": "ffeb3bbc6bce94070298e6b09e403759e31dd5241638ac1326493914894009d9",
+          "characters": 1003
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 2433,
+      "ocr_pages": 2,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "91": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://dearcolleague.in/constitution/amendments/91.pdf",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/91.pdf"
+        },
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C091Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C091Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        }
+      ],
+      "source_route": {
+        "status": "official_compilation_scope",
+        "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
+        "printed_annexure": "A, pages 363–676",
+        "individual_page_verified": false
+      },
+      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7369e0083fb0>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "92": {
+      "status": "source_review_required",
+      "failures": [
+        {
+          "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
+          "error": "HTTPSConnectionPool(host='bombayhighcourt.gov.in', port=443): Max retries exceeded with url: /bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)')))"
+        },
+        {
+          "url": "https://dearcolleague.in/constitution/amendments/92.pdf",
+          "error": "403 Client Error: Forbidden for url: https://dearcolleague.in/constitution/amendments/92.pdf"
+        }
+      ],
+      "source_route": {
+        "status": "visual_first_page_identity",
+        "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
+        "publication": "2004-01-08",
+        "origin": "Bombay High Court Gazette scan"
+      },
+      "compilation_error": "HTTPSConnectionPool(host='eparlib.sansad.in', port=443): Max retries exceeded with url: /bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='eparlib.sansad.in', port=443) at 0x7369e0083fb0>, 'Connection to eparlib.sansad.in timed out. (connect timeout=8)'))",
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "94": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/9dc56d2e8add2dcaa2bc7c53cc6f6a04.pdf",
+      "pdf_sha256": "9fd8cde6b5dae43b9f0a580b0dfb5956a7223f157d007cc7177ea6ad1bbc53c2",
+      "source_route": "visual_first_page_identity",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "cbca1afcac287816cc8c6207ca8deedf8e68c303c485681acce02993318ff395",
+          "characters": 776
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 776,
+      "ocr_pages": 1,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "96": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/534530333a967f990e4a48baca37fb81.pdf",
+      "pdf_sha256": "eff27952dea1731a441f13ffa2843d24457d40c7d8e6ceb1441502234b52656c",
+      "source_route": "visual_first_page_identity",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "e4d9fd52814290218329b2b3a5742afd511da1c33ed34373ed211047c337aaa4",
+          "characters": 1392
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 1392,
+      "ocr_pages": 1,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "97": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://prsindia.org/files/bills_acts/acts_parliament/2011/the-constitution-%2897th-amendment%29-act%2C-2011.pdf",
+      "pdf_sha256": "a33f83383d724edee21346d780b30403fd8ca52fc5c038d11a1af3c08d0dc75b",
+      "source_route": "visual_first_page_identity",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "226685f30c7414bf1bf2b0e8e67dbe5aeaae5e7c2cfbdb77d81486582ec679f6",
+          "characters": 1707
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "text_sha256": "931dcd227ac18eda10f7a619ba45f6bebcf1cf63deb837e4b224987233caf06e",
+          "characters": 2909
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "text_sha256": "583d1bb53b30291f671ef403632c2ca7430c449216d8d5768c6275cdf0dbd3f6",
+          "characters": 3168
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "text_sha256": "c98a2ef5a7a49549e18ebe95ef0592c58a0721205a653715c44e766d13ae013e",
+          "characters": 3370
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "text_sha256": "a92d538030067e41b1af2595469fff709b21903ac72b5571ec76dbbd2553bc93",
+          "characters": 3305
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "19",
+          "page": 1
+        },
+        {
+          "operation": "insertion",
+          "article": "438",
+          "page": 1
+        }
+      ],
+      "characters": 14459,
+      "ocr_pages": 5,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "98": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230.pdf",
+      "pdf_sha256": "83721135330e5420206d0a40d50e3df620354575316d7a8c5c9ec724e71967e8",
+      "source_route": "visual_first_page_identity",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "e6f06ba4356ea56fee95290eff2f53ea7fcea3e37f189690cc40cce9d3e7318a",
+          "characters": 1706
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "text_sha256": "d453eba9c2415eb90ec704fc1e0091c33d9593e002cfe5a2952da41aac596bf5",
+          "characters": 1320
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 3026,
+      "ocr_pages": 2,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "101": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf",
+      "pdf_sha256": "5b1aecec73a06766bf432269bf57cc2bfd668860eb552e8246ab9531b4d5d9ad",
+      "source_route": "visual_first_page_identity",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "fc402f82085c13ac871aea23befdb59a1da66ffd56b0500a62e723d284dbe8ab",
+          "characters": 2167
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "text_sha256": "b98191a16cf770600d84195480927decab86c6ae4d8599ef924d43e7c16eaf05",
+          "characters": 3896
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "text_sha256": "6933efe2deb9d3d4262a6b249e04c424b49bf87b84c708b34800e9bd3908bfb8",
+          "characters": 2911
+        },
+        {
+          "page": 4,
+          "method": "ocr",
+          "text_sha256": "a2d4df9e52ec3145e80ce38bb10cf08c11a38192544b1b20d14847d59c7d3745",
+          "characters": 2955
+        },
+        {
+          "page": 5,
+          "method": "ocr",
+          "text_sha256": "5e82a8e17f20ac4fb28faea97030c1816dcf8069d777113d5e0800b36221469f",
+          "characters": 2598
+        },
+        {
+          "page": 6,
+          "method": "ocr",
+          "text_sha256": "abf2703698cfd8576003467f9dc5d7a7395d1859bd83c2a0b3b501c08df60e02",
+          "characters": 757
+        }
+      ],
+      "operation_heading_candidates": [
+        {
+          "operation": "amendment",
+          "article": "250",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "268",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "269",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "271",
+          "page": 2
+        },
+        {
+          "operation": "amendment",
+          "article": "366",
+          "page": 4
+        },
+        {
+          "operation": "amendment",
+          "article": "368",
+          "page": 4
+        },
+        {
+          "operation": "insertion",
+          "article": "269A",
+          "page": 2
+        },
+        {
+          "operation": "omission",
+          "article": "268A",
+          "page": 2
+        }
+      ],
+      "characters": 15284,
+      "ocr_pages": 6,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "102": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf",
+      "pdf_sha256": "39d019d9930f8cf4ab9c2db2d1ec06a97c23765ac8171e374bae3184d834e758",
+      "source_route": "visual_first_page_identity",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "4b49869458f5ccd94059b285535ce4cd935bb6189efebb7066e98997ee205688",
+          "characters": 1530
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "text_sha256": "b8bd5a6505b79a090ccf8bdb27c863716398170b9174cbec662f6d516a163676",
+          "characters": 3219
+        },
+        {
+          "page": 3,
+          "method": "ocr",
+          "text_sha256": "9abaada6506582ff1c0129b6c6269f3f0a18f9d5758757fcb5f4e74506106dff",
+          "characters": 2186
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 6935,
+      "ocr_pages": 3,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
+    },
+    "103": {
+      "status": "extracted_with_ocr_review",
+      "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/1e84d2ca7394641dfb2653b0a5ef0e86.pdf",
+      "pdf_sha256": "29ec711c3e08bce81899ef58501fa261fb634676948d520aa86bfa18272f4821",
+      "source_route": "visual_first_page_identity",
+      "scope": "individual_pdf",
+      "pages": [
+        {
+          "page": 1,
+          "method": "ocr",
+          "text_sha256": "5473e3bc742e9311c0105eec9490bb2829f988adc9afdfd99db10476981422f0",
+          "characters": 1798
+        },
+        {
+          "page": 2,
+          "method": "ocr",
+          "text_sha256": "ab3de7719a2965278786e42a8049bc7aba3d79835577bac0efd9861918901017",
+          "characters": 1403
+        }
+      ],
+      "operation_heading_candidates": [],
+      "characters": 3201,
+      "ocr_pages": 2,
+      "empty_pages": 0,
+      "register_source": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+      "register": null
     }
   },
   "historical_edition": {
@@ -5489,6 +5639,6 @@
     "verification": "dated_edition_text_layer_not_legal_verification"
   },
   "historical_gap_route_candidates": 0,
-  "relationship_candidates": 317,
+  "relationship_candidates": 326,
   "verification": "source_evidence_not_legally_verified"
 }

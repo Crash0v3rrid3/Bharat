@@ -73,7 +73,7 @@ Identity-checked PDF extractions, page fingerprints and source-listed chronology
 - [[Constitution/Instrument Evidence/Amendment 069|Amendment 069]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 070|Amendment 070]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 071|Amendment 071]] — text layer extracted
-- [[Constitution/Instrument Evidence/Amendment 072|Amendment 072]] — source review required
+- [[Constitution/Instrument Evidence/Amendment 072|Amendment 072]] — extracted with ocr review
 - [[Constitution/Instrument Evidence/Amendment 073|Amendment 073]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 074|Amendment 074]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 075|Amendment 075]] — text layer extracted
@@ -95,16 +95,16 @@ Identity-checked PDF extractions, page fingerprints and source-listed chronology
 - [[Constitution/Instrument Evidence/Amendment 091|Amendment 091]] — source review required
 - [[Constitution/Instrument Evidence/Amendment 092|Amendment 092]] — source review required
 - [[Constitution/Instrument Evidence/Amendment 093|Amendment 093]] — text layer extracted
-- [[Constitution/Instrument Evidence/Amendment 094|Amendment 094]] — source review required
+- [[Constitution/Instrument Evidence/Amendment 094|Amendment 094]] — extracted with ocr review
 - [[Constitution/Instrument Evidence/Amendment 095|Amendment 095]] — text layer extracted
-- [[Constitution/Instrument Evidence/Amendment 096|Amendment 096]] — source review required
-- [[Constitution/Instrument Evidence/Amendment 097|Amendment 097]] — source review required
-- [[Constitution/Instrument Evidence/Amendment 098|Amendment 098]] — source review required
+- [[Constitution/Instrument Evidence/Amendment 096|Amendment 096]] — extracted with ocr review
+- [[Constitution/Instrument Evidence/Amendment 097|Amendment 097]] — extracted with ocr review
+- [[Constitution/Instrument Evidence/Amendment 098|Amendment 098]] — extracted with ocr review
 - [[Constitution/Instrument Evidence/Amendment 099|Amendment 099]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 100|Amendment 100]] — text layer extracted
-- [[Constitution/Instrument Evidence/Amendment 101|Amendment 101]] — source review required
-- [[Constitution/Instrument Evidence/Amendment 102|Amendment 102]] — source review required
-- [[Constitution/Instrument Evidence/Amendment 103|Amendment 103]] — source review required
+- [[Constitution/Instrument Evidence/Amendment 101|Amendment 101]] — extracted with ocr review
+- [[Constitution/Instrument Evidence/Amendment 102|Amendment 102]] — extracted with ocr review
+- [[Constitution/Instrument Evidence/Amendment 103|Amendment 103]] — extracted with ocr review
 - [[Constitution/Instrument Evidence/Amendment 104|Amendment 104]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 105|Amendment 105]] — extracted with ocr review
 - [[Constitution/Instrument Evidence/Amendment 106|Amendment 106]] — text layer extracted
