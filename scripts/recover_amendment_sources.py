@@ -20,6 +20,10 @@ MIRROR = "https://dearcolleague.in/constitution/amendments"
 REG = "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html"
 DIRECT = {
     1:"f3789482ad0dfee795e54fb88c0401e6", 2:"38ef0247f825a631d62ae585a9bf529c",
+    4:"68badaa2da25d641c51992f854344773", 15:"e783be6f8c7c01084bd341be7389878b",
+    26:"c61e222417607ab6e944b07f79b55d1b", 65:"17b7a09c7b1fbb07df2a26209e631d7b",
+    69:"cb901ee7998206ee9f74849dff237ade", 93:"aa777da5ac292230760bcc5778f5e0cc",
+    94:"9dc56d2e8add2dcaa2bc7c53cc6f6a04", 96:"534530333a967f990e4a48baca37fb81",
     36:"2a875dab390ddae1419f7f050ccd6ed0", 66:"ea709c4d92276c96a05a4a72b4f032c9",
     79:"f44bc2266c00bac19672e503dcf056a2", 101:"a4250c5ad613af2f4f9347ef45add1db",
     102:"8c366f8ebe268d1bee2992bfb4ae9db1", 103:"1e84d2ca7394641dfb2653b0a5ef0e86",
@@ -171,6 +175,7 @@ def recover(n,candidates,duplicates,local):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--self-test",action="store_true")
+    p.add_argument("--retry-missing",action="store_true",help="Keep prior positive source matches; retry only unresolved records")
     p.add_argument("--local-text",type=Path,help="Extract matching PDFs into a private local directory")
     p.add_argument("--workers",type=int,default=4)
     a=p.parse_args()
@@ -179,9 +184,14 @@ def main():
     if a.local_text and not a.local_text.resolve().is_relative_to(Path("local").resolve()):
         p.error("--local-text must be under the git-ignored local/ directory")
     sources,duplicates,errors=discover()
+    root=Path("vault/Constitution/Amendment Sources")
+    previous={}
+    if a.retry_missing and (root/"recovery-manifest.json").is_file():
+        previous=json.loads((root/"recovery-manifest.json").read_text())["records"]
+    retained={k:v for k,v in previous.items() if v["status"]=="identity_candidate"} if not a.local_text else {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,min(a.workers,4))) as pool:
-        futures={n:pool.submit(recover,n,sources[n],duplicates,a.local_text) for n in range(1,107)}
-        records={str(n):f.result() for n,f in futures.items()}
+        futures={n:pool.submit(recover,n,sources[n],duplicates,a.local_text) for n in range(1,107) if str(n) not in retained}
+        records={str(n):retained[str(n)] if str(n) in retained else futures[n].result() for n in range(1,107)}
     counts=collections.Counter(v["status"] for v in records.values())
     root=Path("vault/Constitution/Amendment Sources")
     root.mkdir(parents=True,exist_ok=True)
