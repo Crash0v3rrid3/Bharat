@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   probe:
-    if: github.repository == 'Crash0v3rrid3/india'
+    if: github.repository_id == '1487981344'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -26,7 +26,7 @@ jobs:
       - run: python scripts/index_high_courts.py --probe
   scan:
     needs: probe
-    if: github.repository == 'Crash0v3rrid3/india'
+    if: github.repository_id == '1487981344'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
