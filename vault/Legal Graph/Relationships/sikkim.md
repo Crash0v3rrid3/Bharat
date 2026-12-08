@@ -1,0 +1,28 @@
+# sikkim — relationship candidates
+
+Counts describe source evidence occurrences, not legal holdings or effective legal changes.
+
+- [[Legal Graph/Instruments/sikkim/23004706a0345fbd9f3638e6]] → [[Additional Documents/act/central/24108c0cc6e3b27a-b3c60e9a19d6]] — statutory reference (2 evidence records)
+- [[Legal Graph/Instruments/sikkim/49b04d28e0e19d941152c5ce]] → [[Constitution/Articles/Article 30]] — constitutional reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/7055db711841611fa463b724]] → [[Constitution/Articles/Article 243ZD]] — constitutional reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/7055db711841611fa463b724]] → [[Legal Graph/Instruments/central/b2c90b8a71908591058d7691]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/72d026561dc9f46d6c7a2cfb]] → [[Legal Graph/Instruments/central/3c403e713b016409e5401ba9]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/72d026561dc9f46d6c7a2cfb]] → [[Legal Graph/Instruments/central/6e0481af0e9b0f1c9d56350c]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/7df125687f23e8477480ffe5]] → [[Legal Graph/Instruments/central/0b2140e728bb9412edcc45f1]] — statutory reference (2 evidence records)
+- [[Legal Graph/Instruments/sikkim/7df125687f23e8477480ffe5]] → [[Legal Graph/Instruments/central/547001be96600f63f8778281]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/7df125687f23e8477480ffe5]] → [[Legal Graph/Instruments/central/57f6e13588816cc9608adbf6]] — statutory reference (2 evidence records)
+- [[Legal Graph/Instruments/sikkim/7df125687f23e8477480ffe5]] → [[Legal Graph/Instruments/central/6f1678aecd5eaf7a8feb3c64]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/7df125687f23e8477480ffe5]] → [[Legal Graph/Instruments/central/7d2ed152392f75f7c6c2f422]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/7df125687f23e8477480ffe5]] → [[Legal Graph/Instruments/central/b40abc990500601ed3d000ed]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/7df125687f23e8477480ffe5]] → [[Legal Graph/Instruments/central/bc510c4136b8589730b7879e]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/9a8f0fd05708f24840c6aac9]] → [[Legal Graph/Instruments/central/52cfa5f727d060a491699f15]] — statutory reference (4 evidence records)
+- [[Legal Graph/Instruments/sikkim/a1692d6e760cf378418665ed]] → [[Statutes/sikkim/2005-sikkim-the-sikkim-labour-protection-act-478b09dd78-d357b24f4195]] — repeal annotation (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/a6cea99ab9a71ff567cdeab3]] → [[Constitution/Articles/Article 243N]] — constitutional reference (2 evidence records)
+- [[Legal Graph/Instruments/sikkim/b07902e6dcb6df8d3b272534]] → [[Legal Graph/Instruments/sikkim/fdfbfd8aae96688699ab5f8b]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/b6bf5eb065c23b8a65779641]] → [[Legal Graph/Instruments/central/3c403e713b016409e5401ba9]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/ca8400d9a4fc156bde682f89]] → [[Constitution/Articles/Article 194]] — constitutional reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/ca8400d9a4fc156bde682f89]] → [[Constitution/Articles/Article 320]] — constitutional reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/ca8400d9a4fc156bde682f89]] → [[Legal Graph/Instruments/central/6e0481af0e9b0f1c9d56350c]] — statutory reference (2 evidence records)
+- [[Legal Graph/Instruments/sikkim/ca8400d9a4fc156bde682f89]] → [[Legal Graph/Instruments/central/738c8c233e9530595a98d089]] — statutory reference (6 evidence records)
+- [[Legal Graph/Instruments/sikkim/e00140e909c99f56632384b8]] → [[Legal Graph/Instruments/central/63de8ce432771e1cbdb11380]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/sikkim/e00140e909c99f56632384b8]] → [[Legal Graph/Instruments/central/90cb8fb9ca58501331f1af55]] — statutory reference (1 evidence records)

@@ -1,0 +1,26 @@
+# arunachal-pradesh — relationship candidates
+
+Counts describe source evidence occurrences, not legal holdings or effective legal changes.
+
+- [[Legal Graph/Instruments/arunachal-pradesh/0c4cd1e7fda41b0baea0a3e1]] → [[Statutes/arunachal-pradesh/2010-arunachal-pradesh-the-arunachal-pradesh-entry-tax-act-6f4bb77910-4d8615ad86c8]] — repeal annotation (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/296b1a0d4ca262e62a4db6a6]] → [[Additional Documents/act/central/24108c0cc6e3b27a-b3c60e9a19d6]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/360c20b35489a82236db0e77]] → [[Constitution/Articles/Article 30]] — constitutional reference (2 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/360c20b35489a82236db0e77]] → [[Legal Graph/Instruments/central/52cfa5f727d060a491699f15]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/4d52511d91b6b6674a4433d4]] → [[Legal Graph/Instruments/central/6e0481af0e9b0f1c9d56350c]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/54cc04ffe196ef81aa880971]] → [[Constitution/Articles/Article 320]] — constitutional reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/55beee9122d86dbf0402f4dc]] → [[Constitution/Articles/Article 320]] — constitutional reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/66184c0acfa41aebc5b0acff]] → [[Legal Graph/Instruments/central/26c9595ecedfc5e48dc17144]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/66184c0acfa41aebc5b0acff]] → [[Legal Graph/Instruments/central/424ccbcf198933a62d826d48]] — statutory reference (2 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/67e47af1116eaa2c03fd7520]] → [[Legal Graph/Instruments/central/fbb41848807bbb5b5ebc5ec4]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/78092a78cac3e6d1a2873be1]] → [[Legal Graph/Instruments/central/4f82b5dcb8d3db205dfcd067]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/7ba44d340e4f8b3ec058f662]] → [[Legal Graph/Instruments/central/4f82b5dcb8d3db205dfcd067]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/8e4430efa52d845ca5d01b03]] → [[Legal Graph/Instruments/central/8ecf4672a6e8a18a3ed1eb9e]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/917d44c1225b2a103fb18623]] → [[Legal Graph/Instruments/central/26c9595ecedfc5e48dc17144]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/9a864ed0da4746b6fdd1dc96]] → [[Constitution/Articles/Article 243ZD]] — constitutional reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/9a864ed0da4746b6fdd1dc96]] → [[Legal Graph/Instruments/arunachal-pradesh/2e0c27befcad72aaaa6c882a]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/9a864ed0da4746b6fdd1dc96]] → [[Legal Graph/Instruments/central/6e0481af0e9b0f1c9d56350c]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/9a864ed0da4746b6fdd1dc96]] → [[Legal Graph/Instruments/central/b68da6bd4957c14447cf922a]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/9a864ed0da4746b6fdd1dc96]] → [[Legal Graph/Instruments/central/d0d87d36d1ea0cf4faab52f7]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/b8c1e54318ea4c7b00491664]] → [[Constitution/Articles/Article 348]] — constitutional reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/c93168d5db670de2b486363c]] → [[Legal Graph/Instruments/central/91c888fc01393824b7f82ff0]] — statutory reference (1 evidence records)
+- [[Legal Graph/Instruments/arunachal-pradesh/c93168d5db670de2b486363c]] → [[Legal Graph/Instruments/central/e919ccb8a024446af1b77a76]] — statutory reference (1 evidence records)

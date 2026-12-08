@@ -1,0 +1,40 @@
+{
+  "release": "v2026.08.1",
+  "scope": "existing legal notes and structured legislation (regulatory and case files excluded)",
+  "counts": {
+    "existing_source_notes_seen": 46303,
+    "existing_eligible_records": 17044,
+    "structured_legislation_rows_seen": 544078,
+    "structured_instrument_ids_seen": 10112,
+    "structured_eligible_instrument_ids": 8762,
+    "identical_source_hash_groups": 6,
+    "source_records_in_identical_hash_groups": 12,
+    "identity_candidate_groups": 19003,
+    "conflicting_act_number_groups": 6,
+    "cross_corpus_candidate_groups": 3897,
+    "existing_multi_record_candidate_groups": 1914,
+    "structured_only_candidate_groups": 4585,
+    "candidate_group_notes": 9384,
+    "edge_repeal_annotation": 504,
+    "structured_rows_with_duplicate_label": 304763,
+    "structured_rows_with_unique_simple_label": 114851,
+    "structured_rows_without_simple_provision_label": 17792,
+    "edge_statutory_reference": 7623,
+    "edge_constitutional_reference": 1748,
+    "structured_rows_with_existing_number_candidate": 47720,
+    "number_anchor_matches": 72123,
+    "equal_normalized_text_fingerprints": 0,
+    "relationship_endpoints_verified": 3748,
+    "relationship_edges": 9875,
+    "relationship_combinations": 6712
+  },
+  "excluded_or_unresolved": {
+    "existing_title_year_jurisdiction_conflict": 799,
+    "non_target_existing_type": 12854,
+    "existing_missing_identity": 15606,
+    "structured_instrument_identity_ambiguous": 1350,
+    "unresolved_repeal_annotation": 265,
+    "unresolved_statutory_reference": 4356
+  },
+  "verification": "mechanical_candidate_graph_not_legal_validation"
+}
