@@ -1,6 +1,7 @@
 # India — Legal knowledge vault
 
 - [[Constitution/Index|Constitution of India]]
+- [[Legal Graph/Constitutional Relationships/Index|Constitutional relationships — article-level amendment and court-citation navigation]]
 - [[Constitution/Amendments/Index|Constitutional amendment register]]
 - [[Constitution/Reconstructed History/Index|153 reconstructed constitutional versions]]
 - [[Constitution/Historical Editions/Index|Official Constitution editions]]
