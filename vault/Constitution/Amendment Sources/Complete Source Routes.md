@@ -2,7 +2,7 @@
 
 Sources checked 2026-12-08. Text-layer identity candidates, first-page visual checks and compilation-level coverage are distinct verification stages. None establishes the current legal effect of an amendment or the accuracy of its entire text.
 
-Coverage: 94 automated PDF identities; 9 additional first-page visual identities; 3 additional compilation-only routes; 0 unresolved source routes.
+Coverage: 94 original automated PDF identity candidates; 11 first-page visual identities; one OCR identity candidate; 0 compilation-only or unresolved source routes. Individual extraction results are tracked separately in [[Constitution/Instrument Evidence/Index|instrument evidence]].
 
 [Lok Sabha Secretariat, Constitution Amendment in India, seventh edition (2008)](https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf) — Annexure A, printed pp. 363–676, contains the texts of amendment Acts 1–94. Annexure C records affected provisions; Annexure E contains the Constitution as adopted. This publication is an official compilation, not the original Gazette for each instrument.
 
@@ -73,13 +73,13 @@ Coverage: 94 automated PDF identities; 9 additional first-page visual identities
 | [[Constitution/Amendments/Amendment 063|Amendment 063]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030260.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 064|Amendment 064]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030283.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 065|Amendment 065]] | [Source](<https://www.legislative.gov.in/static/uploads/2025/07/17b7a09c7b1fbb07df2a26209e631d7b.pdf>) | automated text identity candidate |
-| [[Constitution/Amendments/Amendment 066|Amendment 066]] | [Source](<https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf>) | official compilation scope |
+| [[Constitution/Amendments/Amendment 066|Amendment 066]] | [Source](<https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf>) | visual first page identity |
 | [[Constitution/Amendments/Amendment 067|Amendment 067]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030254.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 068|Amendment 068]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261-1.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 069|Amendment 069]] | [Source](<https://www.legislative.gov.in/static/uploads/2025/07/cb901ee7998206ee9f74849dff237ade.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 070|Amendment 070]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030256.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 071|Amendment 071]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242.pdf>) | automated text identity candidate |
-| [[Constitution/Amendments/Amendment 072|Amendment 072]] | [Source](<https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf#page=620>) | official compilation scope |
+| [[Constitution/Amendments/Amendment 072|Amendment 072]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191777381238.pdf>) | ocr identity candidate |
 | [[Constitution/Amendments/Amendment 073|Amendment 073]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030272.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 074|Amendment 074]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030214.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 075|Amendment 075]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-1.pdf>) | automated text identity candidate |
@@ -98,8 +98,8 @@ Coverage: 94 automated PDF identities; 9 additional first-page visual identities
 | [[Constitution/Amendments/Amendment 088|Amendment 088]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 089|Amendment 089]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-1.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 090|Amendment 090]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261.pdf>) | automated text identity candidate |
-| [[Constitution/Amendments/Amendment 091|Amendment 091]] | [Source](<https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf>) | official compilation scope |
-| [[Constitution/Amendments/Amendment 092|Amendment 092]] | [Source](<https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf>) | visual first page identity |
+| [[Constitution/Amendments/Amendment 091|Amendment 091]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191547304399.pdf>) | visual first page identity |
+| [[Constitution/Amendments/Amendment 092|Amendment 092]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191652938261.pdf>) | visual first page identity |
 | [[Constitution/Amendments/Amendment 093|Amendment 093]] | [Source](<https://www.legislative.gov.in/static/uploads/2025/07/aa777da5ac292230760bcc5778f5e0cc.pdf>) | automated text identity candidate |
 | [[Constitution/Amendments/Amendment 094|Amendment 094]] | [Source](<https://www.legislative.gov.in/static/uploads/2025/07/9dc56d2e8add2dcaa2bc7c53cc6f6a04.pdf>) | visual first page identity |
 | [[Constitution/Amendments/Amendment 095|Amendment 095]] | [Source](<https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236.pdf>) | automated text identity candidate |
@@ -117,6 +117,6 @@ Coverage: 94 automated PDF identities; 9 additional first-page visual identities
 
 ## Known mislabelled source
 
-The CDN file https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251.pdf is listed for amendment 92 in an alternate catalogue, but visual inspection shows amendment 94. Use the Bombay High Court scan for 92.
+The CDN file https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251.pdf is listed for amendment 92 in an alternate catalogue, but visual inspection shows amendment 94. Use the individually checked government CDN scan for 92.
 
 No new full text was republished. A local private extraction workflow remains available.
