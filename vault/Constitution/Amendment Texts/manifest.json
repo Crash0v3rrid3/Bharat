@@ -1,0 +1,24 @@
+{
+  "1": {
+    "status": "text_extracted",
+    "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/f3789482ad0dfee795e54fb88c0401e6.pdf",
+    "pdf_sha256": "316dae4a42e11ccab825e47b495a8bf2ff0bebbb8877cfe61ba0756c19d1e9c9",
+    "pages": 6,
+    "blank_text_pages": 0,
+    "verification": "unverified_pdf_text_layer",
+    "source_register": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+    "amendment_number": 1,
+    "kind": "amendment_text"
+  },
+  "106": {
+    "status": "text_extracted",
+    "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf",
+    "pdf_sha256": "6cfed39cd43e1bf000ff19a9a614d6852df79c067c26ee8d679a765bfc148e35",
+    "pages": 3,
+    "blank_text_pages": 0,
+    "verification": "unverified_pdf_text_layer",
+    "source_register": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constitution_amendment.html",
+    "amendment_number": 106,
+    "kind": "amendment_text"
+  }
+}

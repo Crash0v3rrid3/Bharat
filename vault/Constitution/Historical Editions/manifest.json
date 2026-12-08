@@ -1,0 +1,27 @@
+{
+  "2020-12-09": {
+    "status": "needs_review",
+    "error": "HTTPSConnectionPool(host='upload.indiacode.nic.in', port=443): Max retries exceeded with url: /showfile?actid=AC_PY_81_837_00101_00101_1612163968634&filename=the_constitution_of_india.pdf&type=actfile (Caused by ConnectTimeoutError(<HTTPSConnection(host='upload.indiacode.nic.in', port=443) at 0x76b153d9e2d0>, 'Connection to upload.indiacode.nic.in timed out. (connect timeout=15)'))",
+    "source": "https://upload.indiacode.nic.in/showfile?actid=AC_PY_81_837_00101_00101_1612163968634&filename=the_constitution_of_india.pdf&type=actfile"
+  },
+  "2024-05-01": {
+    "status": "text_extracted",
+    "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/08/cb1b190ea633a1746368ed1fac35fb30.pdf",
+    "pdf_sha256": "fe8d68a980c1a28e3ff53331b67c6e915c0f1d3f355d05ec6eeeb2a4f5abf82a",
+    "pages": 803,
+    "blank_text_pages": 0,
+    "verification": "unverified_pdf_text_layer",
+    "edition_label": "2024-05-01",
+    "kind": "historical_edition"
+  },
+  "2026-09-10-preface": {
+    "status": "text_extracted",
+    "source_pdf": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+    "pdf_sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608",
+    "pages": 402,
+    "blank_text_pages": 0,
+    "verification": "unverified_pdf_text_layer",
+    "edition_label": "2026-09-10-preface",
+    "kind": "historical_edition"
+  }
+}

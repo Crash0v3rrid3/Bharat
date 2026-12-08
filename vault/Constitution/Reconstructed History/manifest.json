@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/vijaya22/constitution-history",
+  "pinned_commit": "a030d7e38422ca0d947d7e0fc244e7ecd8d759a0",
+  "counts": {
+    "versions": 153,
+    "versions_with_explicit_missing_wording": 25,
+    "amendment_versions": 104
+  },
+  "verification": "unofficial_reconstruction"
+}
