@@ -1,4 +1,4 @@
-# India — legal knowledge vault
+# Bharat — legal knowledge vault
 
 Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 
@@ -18,11 +18,14 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Supreme Court | 50,053 source rows scanned; 4,130 with recognized constitutional references | Citation candidates only |
 | High Courts | 14,600,029 source rows scanned; 1,807,562 with references; 2,060,652 citation candidates | 25 court labels; zero unknown; aggregate mentions, not verified cases or holdings |
 | Structured legislation and regulations | 1,098,269 checksum-verified source rows; 22,264 instrument IDs; 3,935 match candidates | Catalogue and local import only; possible overlap |
+| Instrument reconciliation graph | 19,003 identity candidate groups; 3,897 cross-corpus matches; 72,123 number-anchor matches; 9,875 relationship candidates | Six conflicting Act-number groups; zero equal normalized text fingerprints; no automatic legal equivalence |
 | Structured tribunal archive | 813,168 matters across 15 source files | Year aggregates, not unique judgments or full text |
 | NCLAT | 4,242 archive records | Catalogue only |
 | Central Gazette | 55,474 distinct valid source IDs across 83 months | Metadata only, not a complete archive |
 
 ## Navigation and verification
+
+- [Instrument reconciliation graph](vault/Legal%20Graph/Index.md) · [Manifest](data/legal-graph/manifest.json) · [Graph architecture](docs/legal-graph.md)
 
 - [Constitutional relationship graph](vault/Legal%20Graph/Constitutional%20Relationships/Index.md) · [Relationship manifest](data/constitutional-graph/manifest.json)
 
