@@ -2,6 +2,8 @@
 
 Sources: [Legislative Department](https://www.legislative.gov.in/documents/constitution-of-india) and [independent digital library](https://library.brambedkar.in/amendment-acts/). Discovered links are candidates requiring verification; no new text reproduced.
 
+Additional discovery routes: [alternate catalogue of government-CDN files](https://constitutionofindia.in/the-constitution-amendment-acts/) and [106 amendment landing-page catalogue](https://dearcolleague.in/constitution/amendments). The alternate catalogue contains duplicate/mislabelled URLs, so source identity must be checked independently.
+
 - [[Constitution/Amendments/Amendment 001|Amendment 001]] — [[Constitution/Amendment Texts/Amendment 001|existing official PDF extraction]]
 - [[Constitution/Amendments/Amendment 002|Amendment 002]] — [source candidate](https://www.legislative.gov.in/static/uploads/2025/07/38ef0247f825a631d62ae585a9bf529c.pdf)
 - [[Constitution/Amendments/Amendment 003|Amendment 003]] — individual source link unresolved
@@ -37,7 +39,7 @@ Sources: [Legislative Department](https://www.legislative.gov.in/documents/const
 - [[Constitution/Amendments/Amendment 033|Amendment 033]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 034|Amendment 034]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 035|Amendment 035]] — individual source link unresolved
-- [[Constitution/Amendments/Amendment 036|Amendment 036]] — individual source link unresolved
+- [[Constitution/Amendments/Amendment 036|Amendment 036]] — [Legislative Department PDF candidate](https://www.legislative.gov.in/static/uploads/2025/07/2a875dab390ddae1419f7f050ccd6ed0.pdf)
 - [[Constitution/Amendments/Amendment 037|Amendment 037]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 038|Amendment 038]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 039|Amendment 039]] — individual source link unresolved
@@ -67,7 +69,7 @@ Sources: [Legislative Department](https://www.legislative.gov.in/documents/const
 - [[Constitution/Amendments/Amendment 063|Amendment 063]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 064|Amendment 064]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 065|Amendment 065]] — individual source link unresolved
-- [[Constitution/Amendments/Amendment 066|Amendment 066]] — individual source link unresolved
+- [[Constitution/Amendments/Amendment 066|Amendment 066]] — [Legislative Department PDF candidate](https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf)
 - [[Constitution/Amendments/Amendment 067|Amendment 067]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 068|Amendment 068]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 069|Amendment 069]] — individual source link unresolved
@@ -80,7 +82,7 @@ Sources: [Legislative Department](https://www.legislative.gov.in/documents/const
 - [[Constitution/Amendments/Amendment 076|Amendment 076]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 077|Amendment 077]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 078|Amendment 078]] — individual source link unresolved
-- [[Constitution/Amendments/Amendment 079|Amendment 079]] — individual source link unresolved
+- [[Constitution/Amendments/Amendment 079|Amendment 079]] — [Legislative Department PDF candidate](https://www.legislative.gov.in/static/uploads/2025/07/f44bc2266c00bac19672e503dcf056a2.pdf)
 - [[Constitution/Amendments/Amendment 080|Amendment 080]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 081|Amendment 081]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 082|Amendment 082]] — individual source link unresolved
@@ -102,9 +104,9 @@ Sources: [Legislative Department](https://www.legislative.gov.in/documents/const
 - [[Constitution/Amendments/Amendment 098|Amendment 098]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 099|Amendment 099]] — individual source link unresolved
 - [[Constitution/Amendments/Amendment 100|Amendment 100]] — individual source link unresolved
-- [[Constitution/Amendments/Amendment 101|Amendment 101]] — individual source link unresolved
-- [[Constitution/Amendments/Amendment 102|Amendment 102]] — individual source link unresolved
-- [[Constitution/Amendments/Amendment 103|Amendment 103]] — individual source link unresolved
-- [[Constitution/Amendments/Amendment 104|Amendment 104]] — individual source link unresolved
-- [[Constitution/Amendments/Amendment 105|Amendment 105]] — individual source link unresolved
+- [[Constitution/Amendments/Amendment 101|Amendment 101]] — [Legislative Department PDF candidate](https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf)
+- [[Constitution/Amendments/Amendment 102|Amendment 102]] — [Legislative Department PDF candidate](https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf)
+- [[Constitution/Amendments/Amendment 103|Amendment 103]] — [Legislative Department PDF candidate](https://www.legislative.gov.in/static/uploads/2025/07/1e84d2ca7394641dfb2653b0a5ef0e86.pdf)
+- [[Constitution/Amendments/Amendment 104|Amendment 104]] — [Legislative Department PDF candidate](https://www.legislative.gov.in/static/uploads/2025/07/e8e83c0faf01f4dc4fdad9ef4d37f556.pdf)
+- [[Constitution/Amendments/Amendment 105|Amendment 105]] — [Legislative Department PDF candidate](https://www.legislative.gov.in/static/uploads/2025/07/f98100221cb33fa76e84162532b48d56.pdf)
 - [[Constitution/Amendments/Amendment 106|Amendment 106]] — [[Constitution/Amendment Texts/Amendment 106|existing official PDF extraction]]
