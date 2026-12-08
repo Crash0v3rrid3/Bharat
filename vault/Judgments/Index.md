@@ -1,10 +1,8 @@
 # Judicial decisions
 
-Full judgments remain external pending privacy, redaction and storage review. Sources:
+- [[Judgments/Supreme Court/Index|Supreme Court constitutional citations]]: 50,053 source records scanned; 4,130 with recognized references.
+- High Courts: local importer available; aggregate scan pending.
+- [Official Supreme Court judgments](https://www.sci.gov.in/judgements/)
+- [Official High Court open-data archive](https://registry.opendata.aws/indian-high-court-judgments/)
 
-- [Supreme Court of India judgments](https://www.sci.gov.in/judgements/)
-- [Digital Supreme Court Reports](https://digiscr.sci.gov.in/)
-- [AWS Supreme Court open-data corpus](https://registry.opendata.aws/indian-supreme-court-judgments/)
-- [AWS High Court open-data corpus](https://registry.opendata.aws/indian-high-court-judgments/)
-
-See [[Constitution/Amendments/Index|amendment register]] for references to the official court register of amendment instruments. No case text has been imported.
+No bulk party names or unreviewed judgment texts are published in Git. A citation mention is not a holding.

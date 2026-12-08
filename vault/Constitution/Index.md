@@ -57,3 +57,9 @@ Snapshot: 1 May 2026; upstream reports amendments through the 106th Amendment Ac
 ## Amendment history
 
 - [[Constitution/Amendments/Index|Constitutional amendments 1–106]]
+
+## Historical sources
+
+- [[Constitution/Amendment Texts/Index|Original amendment instruments]]
+- [[Constitution/Historical Editions/Index|Historical editions]]
+- [[Constitution/Reconstructed History/Index|Reconstructed historical diffs (unofficial)]]

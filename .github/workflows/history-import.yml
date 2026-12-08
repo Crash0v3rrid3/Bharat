@@ -1,0 +1,34 @@
+name: Import reconstructed constitutional history and direct official PDFs
+on:
+  workflow_dispatch:
+  push:
+    branches: ['bulk/official-sources']
+    paths: ['.github/workflows/history-import.yml']
+permissions:
+  contents: write
+concurrency:
+  group: official-source-import
+  cancel-in-progress: false
+jobs:
+  history:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bulk/official-sources
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pymupdf
+      - run: python scripts/import_history.py
+      - run: python -m scripts.import_direct_pdfs
+        continue-on-error: true
+      - name: Publish historical notes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add vault/Constitution
+          git diff --cached --quiet || git commit -m "Archive reconstructed constitutional versions and available official PDF text"
+          git push origin HEAD:bulk/official-sources
