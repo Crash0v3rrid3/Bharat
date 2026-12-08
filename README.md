@@ -8,6 +8,7 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 |---|---:|---|
 | Constitution | 506 article records, 12 schedules, 3 appendices, preamble | Source records, not independently verified operative text |
 | Constitutional amendments | 106 register entries; 94 automated PDF identities, 9 additional first-page checks, 3 official compilation routes; 2 full text extractions | Source routes for all 106; 104 instrument texts not yet in public vault |
+| Constitutional relationship graph | 462 article notes; 27,373 evidence-typed edges | Editorial and court-source mentions, not verified legal holdings |
 | Constitutional history | 153 reconstructed versions; 2 indexed dated editions plus recovered 2020 official PDF source | Unofficial reconstruction; missing historical wording and edition review |
 | Primary statutory corpus | 10,458 source notes | May overlap with additional corpus |
 | Additional legal corpus | 35,845 source notes | Includes rules, notifications, circulars and non-legislation |
@@ -22,6 +23,8 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Central Gazette | 55,474 distinct valid source IDs across 83 months | Metadata only, not a complete archive |
 
 ## Navigation and verification
+
+- [Constitutional relationship graph](vault/Legal%20Graph/Constitutional%20Relationships/Index.md) · [Relationship manifest](data/constitutional-graph/manifest.json)
 
 - [Structured law and tribunal catalogue](vault/Structured%20Law%20Sources/Index.md) · [Checksum-verified import manifest](vault/Structured%20Law%20Sources/manifest.json) · [Complete constitutional amendment source routes](vault/Constitution/Amendment%20Sources/Complete%20Source%20Routes.md)
 
