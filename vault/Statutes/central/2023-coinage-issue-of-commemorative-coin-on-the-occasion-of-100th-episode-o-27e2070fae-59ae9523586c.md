@@ -1,0 +1,35 @@
+---
+id: "in:source:cpt:2023-coinage-issue-of-commemorative-coin-on-the-occasion-of-100th-episode-o:59ae9523586c"
+source_id: "2023-coinage-issue-of-commemorative-coin-on-the-occasion-of-100th-episode-o"
+title: "Coinage (Issue of Commemorative Coin on the occasion of “100th Episode of Mann Ki Baat”) Rules, 2023."
+jurisdiction: "Central"
+kind: "rules"
+year: 2023
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "59ae9523586c80860203b060bd8e3b49efd09cb45ab098f842712201f64faf71"
+verification: "unverified_cleaned_transcription"
+---
+
+# Coinage (Issue of Commemorative Coin on the occasion of “100th Episode of Mann Ki Baat”) Rules, 2023.
+
+Coinage (Issue of Commemorative Coin on the occasion of “100th Episode of Mann Ki Baat”) Rules, 2023.
+
+GI/ ( )
+(1) (2) (3) (4) ) ( ) ( ) ( ) (
+MINISTRY OF FINANCE (Department of Economics Affairs)
+NOTIFICATION New Delhi, the 20th April, 2023 G.S.R. 310(E).—In exercise of the powers conferred by clauses (d) and (e) of sub-section (2) of section 24 of the Coinage Act, 2011(11 of 2011), the Central Government hereby makes the following rules, namely: -
+1. Short title and commencement.- (1) These rules may be called the Coinage (Issue of Commemorative Coin on the occasion of “100th Episode of Mann Ki Baat”) Rules, 2023.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. Denomination of coin.- The coin of One Hundred Rupees denomination shall only be coined at the Mint for issue under the authority of the Central Government on the occasion of “100th Episode of Mann Ki Baat”.
+3. Dimension and composition of coin.- The coin of the above denomination mentioned in rule 2 shall conform to the following dimensions and composition, namely: -Denomination Shape and outside diameter Number of serrations Metal composition of the coin
+(1) (2) (3) (4) Quaternary Alloy Silver - 50 per cent. Circular One Hundred Rupees 200 Copper -40 per cent. 44 millimeter Nickel - 05 per cent. Zinc - 05 per cent.
+4. Design.- The design of the coin shall be as specified in the First Schedule to these rules.
+5. Standard weight and remedy allowed.- The standard weight of the coin of above denomination coined to commemorate the occasion of 100th Episode of Mann Ki Baat and the remedy allowed in making of such coin shall be as specified in the Second Schedule to these rules. First Schedule (See rule 4)
+ONE HUNDRED RUPEES OBVERSE: with the word “INDIA” in English. It shall also bear the Rupee symbol “₹” and denominational value “100” in the international numerals below the Lion Capitol. REVERSE: This face of the coin will bear the logo for 100th Episode of Mann Ki Baat which consists of an image of microphone and ‘MANN KI BAAT 100’ in English is written above and below of the microphone image respectively. Second Schedule (See rule 5) Denomination of Remedy allowed Standard weight the coin In composition In standard weight
+(1) (2) (3) (4) 1/500th plus or minus for Silver, 1/100th plus or minus, that is to that is to say, the Silver content say, the weight could vary from One Hundred Rupees 35 Grams may vary from 498 to 502 per 34.65 grams to 35.35 grams. 1000. F. No. 02/08/2023-Coin APARNA BHATIA, Adviser
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

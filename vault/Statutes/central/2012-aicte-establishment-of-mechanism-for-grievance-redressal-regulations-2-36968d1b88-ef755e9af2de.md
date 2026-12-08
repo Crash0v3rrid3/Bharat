@@ -1,0 +1,130 @@
+---
+id: "in:source:cpt:2012-aicte-establishment-of-mechanism-for-grievance-redressal-regulations-2:ef755e9af2de"
+source_id: "2012-aicte-establishment-of-mechanism-for-grievance-redressal-regulations-2"
+title: "AICTE (Establishment of Mechanism for Grievance Redressal) Regulations, 2012"
+jurisdiction: "Central"
+kind: "rules"
+year: 2012
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "ef755e9af2de1606d2c554e3f666b6a12186a7915e5f3e39eca2f84bd9052494"
+verification: "unverified_cleaned_transcription"
+---
+
+# AICTE (Establishment of Mechanism for Grievance Redressal) Regulations, 2012
+
+AICTE (Establishment of Mechanism for Grievance Redressal) Regulations, 2012
+
+(cid:9)(cid:9)(cid:9) 'The Gazette of India I U 31figiR ITIT#E1 newt(cid:9) trail '"l'"( afurr rscrcril, 25(cid:9) 2012 3#311 VR-917 (cid:9) octrtiich ftiTaTT lifer ( rquchitil fhaltul(cid:9) mu, 'flt%(cid:9) WTWIT VT. N. 37-3fretT/2012.—(cid:9) dt-i 'tall VF&T-q ctr&) 4 ct)-1- ) c •Z-1041-31I Tif4f'nff (cid:9) -atr qkgRidi T z c covii ct)),1c1)4(cid:9) fsd-c sic(cid:9) 4tz 6414 T7-4 f (cid:9) 1 t, Tv.if
+1. Tru?i- (cid:9) 9-r-1 T: (1 ) ITR-Olzr (cid:9) EftErc (l(cid:9) cmui 091 cm 3:2_,TTEFT) RI)L14-1, 2012 c1) QI1L111 I
+(2) z't RI PI Li Ji 3;160 IMO)(cid:9) ci(cid:9) it&Li(cid:9) V-Iftzfli, *. tro- ITR-ci)zr ocfrilcbri 51E91 ETRErc oR-r 4-firtmi Ere,-(cid:9) r 312NT 31,111te4-d c 414' Tilt \i-k-Qtraft ER Q1HJ s1J1 G / (I) HL CiAZETI F OF INDIA: Y3 TRAORDINARS C
+(3)(cid:9) *-1(1) ict)1M-1 itmtrur(cid:9) cr-q-ff 51411
+2. (cid:9) m-Err
+(1) *,-r R14411.:4 vto cis(cid:9) 3t-cat(cid:9) 3T-42TT 3fe1faff(cid:9) 5), -15) "afikkiFf" Rk (cid:9) lifift ricbrilca %N,T trffErc ait-rdzFr, 1987 3ft-a t; q) "Tit4T ftiEfi"(cid:9) aT%-ff (cid:9) th-areff z t, f 1 (cid:9) fz44-11. roirekt* t)i-1(cid:9) 14144-11140 nrff-0):(cid:9) m-t-4 9tcpRic t; TO "95fraszma"(cid:9) arfkciff Th-)- 4(cid:9) 15 3-Ri -114-f tr ZIT.WRtt 3T-T -114-1 arfrrem t,(cid:9) ft-fft fo-erftrwr(cid:9) ail 3i-dor gi-L?r cm:f (cid:9) f (cid:9) fail ,e40)=1(cid:9) ara-ferr m--3-ett 3tY3 cr-4-zwi c6) arqiell ctp<4 Pzildvsep S fkpr 3f1Tf4-ftztrttS 34-1-÷rF, TNT-I 4T9T (cid:9) t aft \T aragrff m-34 clic) urr-(cid:9) tO) 31-g-d-r vq-{9- itc (cid:9) f7 Derr arr-etr - wrier t; Er) "tritirc- 3)-3IftiR liffer ckfrilcA ftefr riforc aff444 t; T "E iq n T -f 9 t d @ O (cid:9) -4 w 9T -4 41 -1 q 4 \' " 4 3 t ic i 4 i l e t r a r r a f* (cid:9) r (cid:9) ff f P t t u -T, r a f M (cid:9) it f a f r 1 (cid:9) T im tr (cid:9) rq- g w 1.m - a f.f r r w t tu it l q t f E td r R - r a g T (cid:9) ri a t r i q T r S M f -1 t T 4 n R f -a t I t - M T z Trq 3rffri;wit-a .ft-zrr Trzrr "ftr-cb-rat"(cid:9) to ftzr grit c (cid:9) fkri'd-ftm ftrwrzi wilk@ TRH
+(i) 4N-e- (cid:9) 3rrar rf rrk- u (cid:9) dll; iteas met Enferff Wq-sr 4rf (cid:9) fairftd
+(ii) 313:P_Tm g73-{ 31TRI-4 414. g'qvr vft-zrr (cid:9) arftrf4-d-d- i;
+(iii) T13-Q4-1-ff cc) ErMird avt(cid:9) S 3r1-3TR wkv-r Z4 it (cid:9) q)k MR-9T;
+(iv) ft--#- t(cid:9) wft4fl- r 3Trif-fers(cid:9) TOT(cid:9) v (cid:9) f cr? 1st, th-cfrirr artr1T 3T-31-4 a rd 1 c0),T i 4)) 3713 crffrut-tN 31.2141 MTE6171 31Z247319. va Rik 4- )-r Sft€- -4 Witt t 3T9:1(cid:9) 3T244-1. (cid:9) 33-4--qr (cid:9) 3-ckYTI .-11 araraf (cid:9) a(cid:9) f(cid:9) A(cid:9) S 3RT(cid:9) fovr(cid:9) r;
+(v) itierr cA thfrm Adis4rft 4 fe& z 3Ctilrera(cid:9) (cid:9) 312ai(cid:9) AltfTh-rtt gl-RT 3T (cid:9)
+347Q. IT gTh ffiTi Th- V9-1;
+(vi) Ptql. 1). 49.,TT;TTI 3Tram a 13ichiaR1;
+(viii) 3mm-ft@ TT 312T-ar f 1 3T- T (cid:9) g-TAT TfOtf#T(cid:9) 34T-TT tier(cid:9) T f f i rr2ffi ctl(cid:9) F y- q eN - d-T - ft41- vim! 3T219- ISTTOT eN4 #(cid:9) cNrri;
+(ix) tarftrr- cW.v(cid:9) fo-f#-ffiz w tiit H urtrairaft(cid:9) amtr-A---# # -et cpmr war Tri3T-Fr - *m eirt') -Ot cp - r
+(x).t-ii gRT AT c (cid:9) -A 311*# 3T2T-ar turi4t(cid:9) cliqF 3Jimagrq R-TrfOEFF tl \iticric #-6
+(xi) -1(cid:9) 3:1974 Olql c2t (cid:9) 3T2197 31-4thci +LuI(cid:9) 1I WTI frrerr (cid:9) c4-)k (-NMI;
+(xii) (cid:9) Cht 3114174-0) 3T2T4T 31-f(cid:9) ttThi,
+(mil) et Tffrd, fkErTfORti CM n 391139a2rr wcr-At ▪ "fTcovid- kcii.ui(cid:9) Tufkft(cid:9) 3TWIT(cid:9) fdfazi4i*3401-#- Trf a(cid:9) t ▪ *- qfq9)- (cid:9) -t-czz:FF (cid:9) titqr zl 3ff44# I aelei 3T2T-T(cid:9) r (tfli RIR ThgoT (cid:9) ( ww%-4#) t Th° ZTRT (P) c (cid:9) 3talt ITitmfka.‘4{Q-# 3t t qcnsueic-r(cid:9) 3T%-#- W%i d(cid:9) 31-14f#zni am- Tr(cid:9) atirffi-zr# TR"' TR 30-# wtern- T T (cid:9) facif4Aiew(cid:9) att(cid:9) atffita- t+T) tioz • t,(cid:9) arlq-R 317frir 31-tiftzPi cP URT ( )(cid:9). - I A- I (cid:9) ffizfiu, col vet, f44cfrr caTT t)cti cor 399-"q 511 clicizi(cid:9) und 010 fikurizrl sKiti-)Rii 4-t fit 01(47 ii0 942(cid:9) I t \L14zt -kq,k,:t(cid:9) Tz7tEi-, t,i ti V, art,- c-4(cid:9) rt(cid:9) 1, -\T31() coizithiet(cid:9) 3T-f2T(cid:9) ct f'9-0) 3=(4ET, =ticH-iTha7 .1'4-tzT f-e-d-,0r4(cid:9) amar(cid:9) +M;-cf)kui,tricitt tt)). -11-4-(4- 4g): XH ttri0
+(dfr) ZreisIT mri af-dta- (cid:9) fdqfqc.ikviq(cid:9) f WMr wfda(cid:9) +la ticitT 3T-Ro, ft341.Tft crwR (cid:9) iturfflui 41R41R4), tialitlifqq) 3R141 (Tr) R4fdtiiO4 4 HziktAtb aT214tt tr-q-9-TTT 41M1 tfq tinuf I tZW- -. aiTETIV(cid:9) 1-4-910Nti 3T-q-3- 1(cid:9) 4t 4.;1411 31-14M 49-0 3=141 78 (T)(cid:9) sitrtT ci flu-zi ( IT 944-0=i-0ntai
+(r)(cid:9) m3-4 4i \,-1<4@ faio.izii(cid:9) tr trot-i 4rt (Tr) 34-qtro- (cid:9) F4-4) (cid:9) chM f~ vit —41ti
+(ti) Tt-4-Rm,flu-4 4b *N (\it,t4th ci4+.114
+(vi)*-4-1-4 cr444 q-zeq-14-ar0zi(cid:9) 014p410 c f(cid:9) *-4-rzi cm, fay-tiro-4 oTr 3tzr -t-T4k afiqr? uz, - 1 91-0f(cid:9) 31-q-÷M 3tf m3-r Rpic +le) c119.9r91* 490-143) 4 0rkTrft aturei, 3414-40-Fr— (ii citt)414 ftrerr,(cid:9) 3i-31- 11/9 11-4-t-re (cid:9) (FT) \qqm-ti, 3praftr4-3(a)0Th
+(vii) oltotim \q) 3tvr-15Tf0i aart-Tft (cid:9) m-T-441-3 ircuT(cid:9) WO -3) w (1 c 1 tz 9 u q (cid:9) ti alt q i-q B T - wi T q ) f t t- i a 1 lta r-0 T - g 4 a (cid:9) ct), nYI)- TO. >, c•) iWc f T U r+-74T 3r1R. tHiLlIcAc(cid:9) f f9T:sqtt ft-zrr .44-11 gi
+(viii) 014+4i cp)(cid:9) - r (cid:9) 415rf wgr (cid:9) 33-froffij x) 0)-wEri a1wq-rw? war -s-4-4-6-R 3Tr3)4t S wiTrqict 614 ER 3f4t-d -c413T-t7d;: um III—/Fre_ -r(cid:9) ma(cid:9) w: -ilbrin, 5(cid:9) 0)1(cid:9) METZ cf-61 “cf) ITVff (cid:9) f UTr' I,010 cicb (-110)41c 0) 3110) f0thg (-14111; (cid:9) 31011:T \I÷10)) •,1,101 0) \J(cid:9) 314974te, Lel,.311 f+ \-ST;c 7,z174-7--Er maina(cid:9) (t)(cid:9) 4) 9-T T,(cid:9) 3l-r134f (cid:9) ucle,(cid:9) (-H
+2. (cid:9) cicbrntl e1eQTT (cid:9) Trirn(cid:9).44,54) 1, Nclulciu(cid:9) 0304 TT T t(cid:9) cb Nictwicr .19-4- R-14 11:1!1t 4ft-a eft, Pni-4(cid:9) tikez (A c - 713Q4-1 -((cid:9)cif i.-r) Tzva (cid:9) dcbrilcA (cid:9) - - r (cid:9) c p 414 eIe2TTail Ti4g-(cid:9) tiro tic, H 4 5Th
+4. (cid:9) OTTK33- 1-4M(cid:9) YI1cigT\T4 Awl:
+(1) dicbund(cid:9) 1QI0)1LIcIl 0) (cid:9) -Ta 05 1(cid:9) 3-711-411- 71fhigr (pr w 4oir (I) ft--# faTrpf.g-TAT(cid:9),MQ-TT (cid:9) 3-(1-3&- T TP-T1(cid:9) 10)110(cid:9) -ft-0-NT \Julkif 4;1 9-o- ff 4).4 05 TR-qm„ itar211 TAT 4Yc(cid:9) Plmoo 3T2TaT(cid:9) l ei4car crm tiOTT 3m-4-r f(cid:9) tk-Q11, 4-ir(cid:9) 4-119o Old f31thlgla d2IT
+(ii).3tr tiotr(cid:9) ftarall(cid:9) t # m-kcJ 4;(cid:9)t 4 4i arr#-- I
+(2) T-14.1(4i4fri 3121-ar T1:3tt-9 (cid:9) fR ft±r TR4 al*Cd'E 4? ei10)41(4 RT ao dcp f (cid:9) fit \AN4it, V cicb 3-9A LIRulk ch) ztu vr#Traff t(cid:9) of (cid:9) ct))(cid:9) f4ft-tz 3444-14-d--m 3T24-4-r(cid:9) vii (cid:9) itftrtz cpkur 9. 5) I
+(3)(cid:9).4-04174 ticMr fOicomol cbnr(cid:9) wrq-rgc 4 f - m-Lfrc 44 z altWN 51(cid:9)+ I1 ft 05 444#4 ticit ft4r I-314)RM *1 34-1Rftu 34fOt 14tis cp( 312141 144bcii f 7f ft-# &4-1t.r 4)l 3144r twiticii(cid:9) aTtrA sekboi
+5. (cid:9) Ricpiticlf4-41-Pi HTh51T
+(1) 1:1T4- • au)-114 titur ei14p41r ci ku(cid:9) ÷N.P_il ct') ct.31-N4o 11-4T-419 ct>41-cma 4.)cjc-cf (cid:9) -4(b -R-Wr(cid:9) 4T-7-1-ft I ye LIR. 111-itr tar211 3421-01 ce,414n (cid:9) Ritmcf(cid:9) ft-4NT (cid:9) cc t
+(2) T-P_Tilit cOf T11.1(cid:9) Ve -Rt(cid:9) R1-0-qT trE ffaTT faces(cid:9) c2-1140) sKrffa fur ulicyn(cid:9) (,t1V4c r-R 7 Slctl AN+II I 057 61//2— I
+(3) ‘44t- (cid:9) - q-. crrki 6.1 (cid:9) mi-r3)-m-4-frr#(cid:9) \
+(4) - 1. colz ci 4 J-9---(cid:9) Th-N‘Wci cf.) 111, f -RTThr t 31Tcurrf E)-)
+(5) tilitff UtliL4KI 314'11 NE (cid:9) gaR(cid:9) ticbdi(cid:9) 3Tarar 3114p-itiT 4N) 5trEltRE d) 191L3,71 31/2 apT9T ITU,“M dtc t
+(6) eilcbmici(cid:9) fecgt-t-i)(cid:9) ffitzm 34-1-- 3TH 9ivid 4 3197-fr,:e,' cp4411
+(7) 919)ILIc11* vlIt flimuf > (cid:9) cilcr4ic4(cid:9) 3frtc9turf(cid:9) \ct)(cid:9) cI ei)cogiet(cid:9) Tim(cid:9) tIR(cid:9) m -9-6) cNc-S)(cid:9) cTl Z olo-Atio (cid:9) ape' 4 a fth-zur.31114111
+(9) lcPILlc t fcit.(ur utTr(cid:9) trat co`(cid:9) 16ct (cid:9) act“-Ito afcrt 440g61(cid:9) ffitzuk* ctl ---T3-ui'E (cid:9) 'iii.) cue) aftzr LITT (cid:9) (1-) Tf*TIT I
+(10) (cid:9) (9) t 3T fia(cid:9) 3T1 3T,(cid:9) ctAllef(cid:9) aft* our cur crl itar u114411 cur l arrk-zr o4o,414 ti,ot" Buell (cid:9) e tr t Gle) utkli
+(11) oct 31-3Qr(cid:9) LI6 31414a 5)JII fs a dlcbt-nd cl arrkw)-
+(12) acptuci ft #1 31Tt3T 5 ART gm 3T-TrEd 9 Ie+-4.3119 147, 1Tftsc n199,c1r Wet(cid:9).41-41(cid:9) allwd- th-E cp)(cid:9) M-RT1 v114911
+(13) (cid:9) Icblalc ittitd ftar,(cid:9) flior-WH 312faf olcbmiet(cid:9) Tht 3T(cid:9) cwr 4p(cid:9)..3 r+-itt 31-431 alir gm 'W.11Tht1tI
+(14) q61/M-RMITR 91thlzid th IWO(cid:9) cl (cid:9) ChclI th f nos \itiTtv, (cid:9) 3TitZT(cid:9) tIchCIT t I
+(15) ftcgl-vii la eth-ar m`l \it-N crd ''4 kurr,(cid:9) 4--ARqd (cid:9) 19)ctr, CIct) &Q-T9 9RwirriciNur Att tt crwl vcra-4-- 1 -ER eic 4LtrTI):-
+(4) (cid:9) 313Tra(cid:9) 9ictiqd 3:rfed- reiff(cid:9) 311Y-1R TTY fkuhl(cid:9) 31M-A1
+1. ? (7u) 9Ir(cid:9) inrr 'Tifkit fjcpul ItitTf 0.) t (cid:9) 149(cid:9) 3pa ftutEr s.(cid:9) ~zcrreU a2rr (cid:9) cicti(cid:9) oltr 31-ItAt ft(TRI:015i(cid:9) itt-Thrzrf (cid:9) Th waraFfr C4 r4id u-2-TT fiat, (cid:9) cb(cid:9) 31R crycintr 4 t-a-cm(cid:9) •ltHRCdr R1 fafTi uti•ictd(cid:9) chicIN1111
+7. af-Trra9(cid:9) Pb(cid:9) i)wig(cid:9) trfturrii: tritti-R ITT 4-4r Rbtir eft ocfrilcbt (cid:9) tit4ET 1 n4-11c1Rthi(cid:9) R1 ct)(cid:9) yt, 3T2T-4-r arf 4?5 cm4cri(cid:9) ¶ c41(cid:9) t,(cid:9) untivcr) olcbtrid(cid:9) 3Tre-e(cid:9) 3T-ITT-d9 9-e- f (cid:9) 3T2Nr &Tura cfr<4 4(cid:9) 7-6-d t, Ttzfr: (T) 31-1tr-ca4-R-ezt oct)•114 ftar trf3trc (dcfrIlcbri titaTTait cr>r autt- ) fo-fkalT, 2010211. 1:R(cid:9) HT(cid:9) TPTZE—WIZI(cid:9) 31.2.1-4T Efftedd' "rTh 117 StIT4t1T9t t 31.0h c1cP414 i-10 •1T (Pt SItq-N(cid:9) mizra am-Tr c4-) 3T-44 cm4i14' 3T2T-ar (cid:9) r,
+(o) trfttic 'gfiT q-qT9(cid:9) err (cid:9) clititt aril 3T2Tar 134(T9. ART ctri(cid:9) 41-Acif 3TQ14T (cid:9) ff4k uri•.ThAt -ft-4m 4161z401(cid:9), (IT) acn(cid:9) fl l err cnl 311--41ta 11 AIL c IN19- CP t clIct f+-Rft (cid:9) 317441 4)140'4 (cid:9) ftqF CI(cid:9) > (cid:9) M C cict>4441 timr 4'4 3TETT9- Enfitd m•il, OTT cri f (cid:9) a fftITIOR:It isitta vi -r TRTNITT t - -r- (cid:9) miu (cid:9) 9)-PeRi 7-t-rftm cir“ 3T7KF 3F4 \311Ttc1(cid:9) THUM(cid:9) ff211 fitritfR Thnt €.1illdt/c141Jef rfi th -Eurrr cmc,') z r d cl) • ft cict (cid:9) ( Tt+PAT fcbILI(cid:9) fi•cb(cid:9) T(cid:9) 1 t 0) ticicgoi Marl cp' (cid:9) qic Icif4lierL, CP1 err c (cid:9) cintd ctrir,
+(0) ikr4(cid:9) WA-FRIT 31.7IM Thtiffita clTh•ll(cid:9) 70 simu (cid:9) 4RO 4 -+Firo(cid:9) i-kcw cp) (cid:9) ftc(cid:9) -o- fr (cid:9) q.;1 cb) cww(cid:9) 11-1) 71 cNt-11(cid:9), gRqc cnl u(cid:9).2irctc-Rif ft (cid:9) i1(cid:9) vi-rwrt c 3r4ir-o9r, tift dcb•i1c T4-Rerr -ER \3LiTtcf TITgt '1I• MAIE(cid:9) t a•q coW cm4c114 cf< t MAT 3i Thl:?4TtZ,flAqica (cid:9) am-mitt( altrfrEFT 4 f (cid:9) vr-49-k 3T1t S,1 (cid:9) cii Tim -01(cid:9): IT-4-g TT-4:m cM aTET-41 RP-Tit wcn (cid:9) ar%Tff1fagartrrc nl Ticri cm 31-a-497 it-4- fit, 3Ter i i (cid:9)*.er (cid:9) aft cr)(cid:9) cbt4cri 9-er m'Ar -rcrft Pb ftrur (cid:9) v,c - cr(i)cucri=41 A aroma wrzil q -crP11-4 tc1/41 atAf÷f4ri(cid:9) tw-1(cid:9) \'9
+ALL INDIA COUNCIL FOR TECHNICAL EDUCATION
+NOTIFICATION 'New Delhi, the 25th May, 2012 All India Courcilfor Technical Education (Establishment of Mechanism for Grievance Redressal) Regulations, 2012 F. No. 37-3/Lega112012,— in order to ensure transparency by Technical institutions imparting technical education, in admissions and with Paramount Objective of preventing unfair practices and to provide a mechanism to innocent students for redressal of their grievances, In exercise of the power conferred under Clause 1 of Section 23 of the All India Council for Technical Education, Act, 1987 (52 of 1987), the All India Council for Technical Education makes the following Regulations, namely: 1. SHORT TITLE, APPLICATION AND COMMENCEMENT: These regulations may be called the All India Council for Technical Education (Establishment of Mechanism for Grievance Redressal) Regulations, 2012. They shall apply to every Technical Institution recognized or approved by the All India Council for Technical Education under the All India Council for Technical Education Act, 1987. They shall come into force from the date of its publication in the Official Gazette.
+2. DEFINITION:
+(1)(cid:9) In these regulations unless the context otherwise requires -a) "Act" means the All India Council for Technical Education Act, 1987; b) 'Aggrieved student' means a student who has any complaint in the matters concerned with the grievances as defined under these regulations; c) "College" means any institution, whether known as such or by any other name, which provides for a course of study for obtaining any qualification from a university and which, in accordance with the rules and regulations of such university, is recognized as competent to provide for such course of study and present students undergoing such course of study for the examination for the award of such qualification; d) "Council' means the All India Council for Technical Education; e) "Declared Admission Policy" means such policy for admission to a course or programme of study as may be approved or recognized by ' the Council and offered by the institution and published in such manner as the council may specify; f)(cid:9) 'Grievances' may include the following rornpi?ints of he aggrieved students namely -
+(i) making admission contrary to merit determined in accordance with the declared admission policy of the institute;
+(ii) irregularity in the admission process adopted by the institute;
+(iii) refusing admission in accordance with the declared admission policy of the institute;
+(iv) withhold or refuse to return any document in the form of certificates of degree, diploma or any other award or other document deposited with it by a person for the purpose of seeking admission in such institution, with a view to induce or compel such person to pay any fee or fees in respect of any course or programme of study which such person does not intend to pursue;
+(v) demand of money in excess of that specified in the declared admission policy or approved by the competent authority to be charged by such institution;
+(vi) breach of the policy for reservation in admission as may be applicable;
+(vii) complaints of alleged discrimination by students from Scheduled Caste, Scheduled Tribes, OBC, women, minority or disabled categories;
+(viii) non payment or delay in payment of scholarships to any students that such institution is committed, under the conditions imposed by AICTE, or by any other authority;
+(ix) delay in conduct of examinations or declaration of results beyond that specified in the academic calendar;
+(x) on provision of student amenities as may have been promised or required to be provided by the institution;
+(xi) denial of quality education as promised at the time of admission or required to be provided;
+(xii) non transparent or unfair evaluation practices;
+(xiii) harassment and victimization of students including sexual harassment; and
+(xiv) refund of fees on withdrawal of admissions as per AICTE instructions from time to time. g)(cid:9) 'Grievance Redressal Committee' means a Committee constituted under these Regulations; h) "institution" for the purposes of these Regulations, means, college or institution as the case may be; "Ombudsman" means such Ombudsman appointed under sub-clause
+(1) of clause (3) of these Regulations; /12-3 0,C7 ad j) "Technical education" means programs of education as defined under section g of the All India Council for Technical Education, Act, 1987; k) "Technical Institution" means an Institution as defined under section h of the All India Council for Technical Education, Act, 1987; I)(cid:9) "University" means a university established or incorporated by or under a Central Act or State Act and includes an institution deemed to be university declared as such under section 3 of the UGC Act 1956. 3.
+APPOINTMENT, TENURE, REMOVAL AND CONDITIONS OF
+SERVICES UNDER REDRESSAL MECHANISM
+1. i)(cid:9) Each Technical University shall appoint an Ombudsman for redressal of grievances of students under these regulations. ii)(cid:9) The Ombudsman shall be a person who has been a judge not below the rank of a District Judge or a Retired Professor who has at least 10 years experience. iii)(cid:9) The Ombudsman shall not, at the time of appointment, during one year before appointment, or in the course of his tenure as ombudsman, be in a conflict of interest with the university where his personal relationship, professional affiliation or financial interest may compromise or reasonably appear to compromise, the independence of judgement toward the university. iv)(cid:9) The Ombudsman, or any member of his immediate family shall not: a) hold or have held at any point in the past, any post, employment in office of profit in the University, b) have any significant relationship including personal, family, professional or financial, with the university, c) hold any university position, called by whatever name, under the administration or governance structure of the university. v)(cid:9) The Ombudsman in a State Technical University shall be appointed by the University on a part time basis from a panel of three names suggested by the search committee consisting of the following members: a)(cid:9) Nominee of the Governor of concerned State - Chairman b) Two Vice Chancellors by rotation from Public Universities of the State concerned c) One Vice Chancellor by rotation from Private Universities of the State concerned d) Secretary (Higher Technical Education) of the State concerned- Convenor vi)(cid:9) The Ombudsman in a Central Technical University shall be appointed by the Central Technical University concerned on a part time basis from a panel of three names suggested by the search ci-consisting of the following members: a) Chairman AICTE(cid:9) Chairman b) One Vice Chancellor from Central Technical Universities by rotation c) Joint Secretary Higher Technical Education, MHRD, Government of India d) Member Secretary AICTE(cid:9) Convenor The Ombudsman shall be a part time officer appointed for a period vii) of three years or till 70 years of age whichever is earlier from the date he resumes the office and may be reappointed for another one term in the same university. viii) Ombudsman shall be paid a consolidated fees of Rs. 3000 to 5000 per hearing, in addition to the conveyance ix) The Ombudsman may be removed on charges of proven misconduct or misbehavior by the concerned appointing authority: x) Provided that no order of removal shall be passed except after an inquiry made in this regard by a person not below the rank of High Court Judge in which such Ombudsman has been informed of the charges against him and given a reasonable opportunity of being heard in respect of those charges.
+2. In case of Technical Institution, the Vice Chancellor of the affiliating university shall constitute a grievance redressal committee consisting of five members for an individual Technical Institution or a group of Technical Institutions, keeping in view the location of the Technical Institution(s) concerned.
+4. POWERS AND FUNCTIONS OF OMBUDSMAN:
+(1) The Ombudsman shall exercise its powers to hear any grievance —
+(i)(cid:9) of any student against the university or institution affiliated to it or an institute, as the case may be, after the student has availed of remedies available in such institution for redressal of grievance; and (H)(cid:9) of any applicant for admission as student to such institution.
+(2) No application for revaluation or remarking of answer sheets shall be entertained by the Ombudsman unless specific irregularity materially affecting the outcome or specific instance of discrimination is indicated.
+(3) The Ombudsman shall have power to seek the assistance of any person belonging to the Scheduled Caste, Scheduled Tribe, Socially and economically backward classes (SEBC) minority or disabled category, as amicus curiae, for hearing complaints of alleged discrimination. S. PROCEDURE IN REDRESSAL OF GRIEVANCES:
+(1) Each Technical institution shall establish a registry, headed by an employee of the institute of appropriate rank as the Ombudsman may decide, where an aggrieved student or person may make an applicant seeking redressal of grievance.
+(2) The address of the registry so established shall be published widely including on the notice board and prospectus and placed on the website of the institution.
+(3) On receipt of an application by the registry, the employee-in-charge shall inform the Ombudsman and shall immediately provide a copy to the institution for furnishing its reply within seven days.
+(4) The Ombudsman shall fix a date for hearing the complaint which shall be communicated to the institute and the aggrieved person either in writing or electronically, as may be feasible.
+(5) An aggrieved person may appear either in person or represented by such person as may be authorized to present his case.
+(6) The Ombudsman shall be guided by principles of natural justice while hearing the grievance.
+(7) The Ombudsman shall ensure disposal of every application within one month of receipt for speedy redress of grievance.
+(8) The Technical institution shall be expected to co-operate with the Ombudsman in redress of grievances and failure to do so may be reported by the Ombudsman to AICTE.
+(9) On the conclusion of proceedings, the Ombudsman shall pass such order, with reasons for such order, as may be deemed fit to redress the grievance and provide such relief as may be desirable to the affected party at issue.
+(10) Every order under clause (9), under the signature of the Ombudsman, shall be provided to the aggrieved person and the institution and shall be placed on the website of the Technical institution.
+(11) The Technical institution shall comply with the order of the Ombudsman.
+(12) Any order of the Ombudsman not complied with by the institution shall be reported to the AICTE for appropriate action as deemed fit by the Council.
+(13) A complaint shall be filed by the aggrieved student, his / her parent or with a special permission from the ombudsman, by any other person.
+(14) In case of any false/frivolous complaint, the ombudsman may order appropriate action against the complainant.
+(15) The principles and procedures outlined above shall apply to the working of the Grievance Redressal Committee in the Technical Institute except
+(a) in case of lack of unanimity, the Grievance Committee shall take decisions by majority;
+(b) the Grievance Committee shall communicate its decisions within ten days of receipt of complaint.
+6. (cid:9) The University and the Technical Institution concerned shall provide detailed information regarding provisions of grievance redressal mechanism, ombudsman and the duties and rights of students in their prospectus prominently.
+7. CONSEQUENCES OF NON-COMPLIANCE The Council shall in respect of any Technical Institution that willfully contravenes or repeatedly fails to comply with orders of the Ombudsman, may proceed to take one or more of the following actions, namely;
+(a) Withdraw the approval granted to the Technical Institution or any other action or penalty as provided under the All India Council for Technical Education (Grant of Approvals for Technical Institutions) Regulation, 2010 as modified or amended by the Council from time to time;
+(b) withdrawal of declaration of fitness or entitlement to receive grants or financial assistance from the Council;
+(c) withholding any grant allocated to the Technical institution;
+(a)(cid:9) declaring the Technical institution ineligible for consideration for any assistance under any of the general or special assistance programmes of the Council;
+(e) informing the general public, including potential candidates for admission, through a notice displayed prominently in the newspapers or other suitable media and posted on the website/web portal of the Council, declaring that the Technical Institution does not possess the minimum standards for redressal of grievances;
+(f) recommend to the affiliating university for withdrawal of affiliation;
+(g) recommend to the appropriate State Government for withdrawal of status as university in case of a Technical university established or incorporated under a State Act;
+(h) taking such other action within its powers as the Council may deem fit and impose such other penalties as may be provided in the Act for such duration of time as the Technical institution complies with the provisions of these Regulations:
+Provided that no action shall be taken by AICTE under this clause unless the technical institution has been asked to explain its position and opportunity of being heard has been provided to it.
+8. (cid:9) These regulations shall stand impliedly repealed on coming into force of the Prohibition of Unfair Practices in Technical, Medical Educational Institutions and Universities Act. Dr. K. P. ISAAC, Member Secy. ADVT. iiii4t131/12/Exty.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

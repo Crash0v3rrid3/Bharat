@@ -1,0 +1,31 @@
+---
+id: "in:source:cpt:2001-chhattisgarh-c-g-state-abhiwahan-vanopase-niyam-2001-no-f4-272-sat-rev:a18b4b5d46ef"
+source_id: "2001-chhattisgarh-c-g-state-abhiwahan-vanopase-niyam-2001-no-f4-272-sat-rev"
+title: "C.G. State Abhiwahan (Vanopase) Niyam - 2001, No. F4-272 -sat-rev-2003 (Chhattisgarh)"
+jurisdiction: "Chhattisgarh"
+kind: "rules"
+year: 2001
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "a18b4b5d46ef8ce1060467b9cbd71585d48119c4f8e1526ba0ad046663abeb8f"
+verification: "unverified_cleaned_transcription"
+---
+
+# C.G. State Abhiwahan (Vanopase) Niyam - 2001, No. F4-272 -sat-rev-2003 (Chhattisgarh)
+
+C.G. State Abhiwahan (Vanopase) Niyam - 2001, No. F4-272 -sat-rev-2003 (Chhattisgarh)
+
+-'-"-. " fl ~~ 3Rf1TTI m<!i" 'i"i ~ ~ 0ft ftil?4r,.~n·!i / m. W'n ~ 'fIBR (w,;n m<!i" atr.~11,2002. " Wlie) ~ ffl ~ 31:!'ffi. ~ ,;tt_ 2-22-,nft.i,,~ •TolG/38 fu. "B. f~. fc:'li<li30-5-2001." ( at,(-11~1~01 ) ~ ~ \lcfilr.tli't ~,:ijq; 118-ai l 'U'l'F, W'fim, fc:'li<li 5 ~ 2003-~ 14, m 1925 'UQ'_f-, ~ 7 oj;'l 2003 ~ l!,'li-4-272/W<l~/2003. \h'ilw,,; '!,-~ ~. 1959 ""1 "IRI 258 ""1 o'!'-l U ( 1) ii:ei (2) <ll! ififusifil ( 1) 0t1lw,~ '!,-~ ~. 1959 "f>l !IT(J 240 '-!ft it!'!!Rl ( 1) it ai>i'R f.lfira f.rqq 3 ii; W"lf<t. f-i'-lf<.1f<!la f.rqq 3RI: ~ f <!;<!r o!f'.I, 31'ffil_:-"f.l<m 3 ('lf;) 0'<11Mt; <R-a-q;;i (o!!l'rn. f<d~441) ~. 1969 °!!m 'llmIT'l'<R ~. 1927-;\i' 31>!Rfcmil'1 0<i1fl>ii~ roT ~ (~) f.rqq, 2001 il;'3'l'i>i! * ai>11>i'R ~ gl!, f<l;m '!f'rf"ll'TT *"G@i'! in~.~ 1<'i 31"'1 ~ 11fa>il ll>'ie:il ""1 fimil 'llA <1'11 aif~ ii, IB1<,, f<l;m 31:f,!l 'lf;l &lli:H4<iidl "!ITT 'trft.;;raif<I; ~ <Tlfulf-;4'lf; ' i ~ <Ill flfi>lf.-t<t ~ §1l:;i;i 'izjj <'lil m. * m, ffl mi <Ill:~ iilwl -;,if.I ii ~ ~ "q;T ~"' 353 (1) 353 (2) ~·~,~s~ 2003 am: 1R'lJ ~ f<I;:-am:~ (~) '!R~!lffiT'lUl~mtf ij;-~m "'l,~~lFllm ~"{f"mq "!!mUTi 3lf'1R'l'fuf<! 1m, <fl <!lf ~mtf "'!,~ m "'!,~ fl::! "'I, 'ITTR di,Wi!li;I( q;r o'll 'cl'lnl 3lf~ q;r.wi,'t ~LIi~ "'I>" Ti~ <ll!fl ~m "'I, ~!lffiT'lUI "q;f, m:m "q;f ('lfAlf<.'M ~ g'l ~ m 3lf~ Tj ~ ~ "fl<ITIT. am: 'if.,.,,,.,1 (G'I) 'lfcr,;,r ~f<lim ~e,m'rqur ~~ a~Bl<'l~R ol!fl <t-i hi 3lf~ q;r ~ m-"'I>" Ti 3ffill! ~ ~ ol!fl ~ f<I;;< WW~ 'i!lffiT'lUI ~. liimT q;r tifAJf<'ld 'f>{i\ g:( -wi'@~ 3lf~ Ti, ~ ~ ~ 3lf'1R'l'fuf<! ~ "fl<ITIT. m wa 1'i ~ ~ "'I, 3l"'l>fl'I ir'l "'ft,r"'l,., '-liBR "'I,~ 1'i ~eit 'Pl ffl, ~ oTIRl <l'<l "i½>T' ' l tif"'lf<.'ia 01'1!." ( 2 l ~ 'lit mu 240 ( ) "'l 3l>i'R f.!flfu ITT'I 10 "'l 'ITT'!q__ f..,f<1f@a "m" 3RI:~ ~ "IT'<,-mtf ('!>) ~ l ~ ~1 ('lf"'lf<1ct 'f>{i\ ir'l ~ 3lf~Ti ~, ~11!-i l"'I ~ ij;-~zjf ij;-~!lffiT'lUl 'lil ~ cfil 3lf'lf<'!fur,r oITT%TI~-. "!ml, <IITTlWI........ . liimT 'T. <I'll ~~. 'lZcllU ~ ~ 11!-i ID"! f,m 'R -qe.-imqur ~ lFlJ 1<'1isR1lfcid %. . ~ ij;- ~ ij;-.tai"l -2i fc1fofe<ii.. . W$f;<S1mT~if~/s@fcict <i:eif'lilmr-~ T.. i. W... T., T,_ I _ ~, e.. i _ f 'lit mr ~ ~!lffiT'lUI ti,j\tjf 'lit zjw.rr 3ft. ( ) ( ) (3) (4) ~...........:...... · Raipur, the 7th June 2003
+NOTIFICATION • No. F-4-272/7/Rev./2003.-ln exercise of the powers conferred by sub-section (I) and under clause (lxi) of sub section (2) of Section 258 and readwith Section 240 of the Chhattisgarh Land Revenue Code, 1959 the State Government hereby makes the following amendments in the said rules:-RULES (I) After rule 3 framed und~r sub-section(!) of Section 240 of the Chhattisgarh Land Revenue Code, 1959 the following rule shall be inseried namely:-"Rule 3 (A) Subject to the provisions of the Chhattisgarh Pradesh Van Upaj (Vyapar Viniyaman) Adhiniyarn, 1969 and the Chhattisgarti Pradesh Transit (Forest Produce) Rules, 2001 framed under the Indian Forest Act, 1927 no permission for foiling and transit for timber trees, fruit bearing trees and other species of trees in the holding of any Bhumiswarni shall be requited when he· has planted these trees including commercial plantation if such felling is not in contravention of the provisions of the Code:
+Provided further that:-
+(i) If the plantation was planted before the coming into force of this rule and not recorded in the·relevant revenue records including Khasara. He shall give information thereof in form-A to the Tahsildar and the Forest Range Officer within ninety days of the coming in to force of this rule and the plantation is recorded as such in the relevant revenue records including the Khasara. :--~~~~-::(i':':i)-.In-re-s-pec-l of any lur~erplantation the Bhumiswami shall give information in form-A to the Tahsildar and the Forest ' Range Officer in advance and that such plantation is also duly recorded in the relevant revenue• records including the Khasara.
+Explanation:-For the purpose of provisos to rule 3 (a) "Commercial Plantation" shall include planting of trees, their raising and harvesting as a commercial crop subject to its recording in revenue records as provided under provisos to rule-3 (a)."
+(2) After rule 10 framed under sub- section (I) of Section 240 of the code, the following "form" shall be inserted, namely,-FORM-A See rule 3 (A) J Information for records the entries of timber trees, fruit bearing trees and other species of trees, plantation in revenue records including Khasara. To, The Tahsildar, Tahsil.......................................... District........................................ (C.G.) I. Name, Father's Name & Address of the applicant..........................................................................................
+2. Survey number & area, patwari halka number & village on which the plantation is done/proposed.
+3. •.—Particulars regarding the ownership of the land
+4. Number of trees existing/proposed in each Khasara Number -S.No. Khasara No. No. of existing trees & No. of plants for propose plantation name of species & name of species (I) (2) (3) ( ) Date...................:...................... (Signature of holder) Place........................................ 'IU. ~. firclrft, 3!<11: '\-tf;rcj.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

@@ -1,0 +1,54 @@
+---
+id: "in:source:cpt:1951-assam-the-assam-displaced-persons-rehabilitation-loans-act:e5f6295909c3"
+source_id: "1951-assam-the-assam-displaced-persons-rehabilitation-loans-act"
+title: "The ASSAM DISPLACED PERSONS (REHABILITATION LOANS) ACT, 1951"
+jurisdiction: "Assam"
+kind: "act"
+year: 1951
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "e5f6295909c3a093b4b83b1c55fa51a97c0d21e4b389ddc07bad121d51807db9"
+verification: "unverified_cleaned_transcription"
+---
+
+# The ASSAM DISPLACED PERSONS (REHABILITATION LOANS) ACT, 1951
+
+The ASSAM DISPLACED PERSONS (REHABILITATION LOANS) ACT, 1951
+Act No. 16 of 1951
+
+ASSAM. ACT XVI OF 1951 *THE ASSAM DISPLACED PERSONS (REHABIUITATION LOANSJ ACT, 1951 Published in the "Assam Gazette", dated the 20th June 1951 An Ad to provide for loaus to displaced persm1s for their i·ebabilitatioDI Whereas it is expedient to provide for the grant and recovery of loans to displaced persons for their rehabilitation: It is hereby enacted as follows: . 1. Short title, extent and commencement.- (1) This Act may be called the Assam Displaced Persons (Rehabilitation Loans) Act, 1951.
+(2) It extents to the whole of Assam. ( ) It shall come into force at <mce. 2.. l)efinitions.-In this Act, unless there is anything repugnant in the subject or context,-
+(a) "Borrower" means a displaced person, to whom a Joan bas been &ranted under this Act and includes the heirs, succefisors, assigns and the sureties of a borrower;
+(b) "Deputy Com.missioner" means th~ Deputy Commissioner of th~ District;
+(c) "Displaced person" means (i) any person who on account of setting up of the two Dominions of India and Pakistan or on account of civil disturbances or the fear · of such disturbances in any area now forming part of India or. Pakis tan has been displaced from or compelled to leave his place of residence in such area after the Prescribed date and who has subsequently been residing in India; and is in distress. *For Statement of Objects.and Reasons see "Assam Gazette", 1951, Part V, page 24. Substituted by the Assam Displaced Persons (Rehabilitatioo Loans),' (Amendment) Act, 1951 (Act XX of 1951) for "first day of March. J9.41". r a 7 PHI: r ! Ir I ";;; 383
+(i) an association, corporatecl or incorporated, formed by several such per sons as defined in (i) above;
+(d) "Government" means the Government of the State of Assam;
+(e) "Loan" means a loan granted or deemed to have been granted, under the provisions- of this Act either in cash or in kind or partly in cash and partly in kind; (0 "Relief and Rehabilitation Commis~ioner" means an Officer appointed as sucb by the Government. (gl "Prescribt·d" mc::ans prescribed bv rules made under this Act. (h_ "Sanctio11ing Authority" me:rns tte authority wbo sanctions a loan;
+(i) "Prescribed date" (J) in relation to a person displaced from or compelled to leave his place of residence any area now forming part of East Bengal, means the fifteenth day ot October, 1946.
+(2) in relation to a person displaced from or compelled to leave his place of i·csidcnce i! any area now forming part of Pakistan other than East Bengal, mciliE tbe fitst clay of Marcil, 1947. of re.~i<l nee in i:l.ny arm ncn'' formjrig part of India, means the first d;::y of January, 1950 }2.
+3. Apph:atk.: for Priw,-A displan:d p~r~on may s11omit to the Deputy Commissioner within whose jurisdiction he in tends to reside or to carry on his trade, professim or calling, an application for loan on '.\uch form as may be prescribed;
+4. Gr~mt of fo,'.ms,-(!) Tb~ Deputy Commissioner or such other ofhcer as may be empowersd by the Goverrme1t in this behalf may, subject to any general or special direction of t:1c Government, sanction loans not excc~eding such limit as may be fo;ecl by the Grwr.rwn~nt from t:me to time.
+(2) Tbe Rdief r.na R.eirnbi!itation Commissio1ier may, subject to any general or sp::;cial di rcctioll of: e Government, ·;anction loans not exceeding such limit as may be fi;;.ed by Government. The Deputy Commis<>ioncr shall forward to the Relief and Rehabihtation Ccimmissioncr with bis rernarks such applications as require loans exceeding the amount he is autbonsed to f;anction.
+5. Execution of loan buml-Before receiving payment of the loan the borrower shall execuk a bond i; the prescribed form undertaking to apply the money for the purpose for which, and to comply with the terms and conditions on which, the loan is sanctiond.
+6. Security fo1· Ioar:.--(1) All assets purchased with or created trom the Joan shall be deemerl to be n°0rtgaged or hypothecated, as the case may he, to Government for the repav;nent of the loan with intercgt due thereon and the amount of the Joan and the interest thereon shall be ~he first charge on such assets.
+(2) Subject to sub-sec-tim (1) al:>OVf\ t!ie borrower shall not without the prior approval of the sanctioning authority mortgage, convey or otherwise trans fer any of his interests in the whole er any part of the assets purchased with or created from the loan:
+Provided that no~hing in this ~ection sh..ill affect the borrower's right to sell such articles of his stock-in-trade as are meant for sale to customers in the normal course of business. Inserted by Assam Act XX of 1951. 384
+7. Inspection of assets.-Any person authorised in this behalf by the sanc tioning authority may enter any place or premises for inspecting any land, cons tructions, machineries, appliances, materials or stock-in-trade purchase, hired or created or 'Proposed to be purchased, hired or created by any borrower with the loan granted to him.
+8. Power fo require re-payment before due period.-Notwithstanding any other.p rovision to the contrary in this Act or in the rules made- thereunder or in any agreement, the sanctioning authority or such other authority as may be empowered by Government so to do may, after giving the borrower an opportu nity to show cause, order the borrower to repay the loan in full or any part of it, with interest, within such time as may be specified in the order under one or more of the following provisions:-
+(i) if the borrower supplied any· false or misleading information or sup pressed any fact in obtaining the loan; {ii) if the borrower fails to comply with the terms and conditions t•nder which the loan has been sanctioned;
+(iii) if the sar.ctioning authority is satisfied that the borrower has applied any porti011 of the Joan for purposes other than that for which it was granted; , (iv) if the borrower has wilfully or by negligence caused material dete rioration to the assets purchased with or created from the loan; ot
+(v) if the sanctioning authority considers it essential to effect immediate recovery. of.the Joan in order to protect the interest of Government.
+9. P-0wer fo postporw rcfi!i~atfon ·or fo wriitc off.-No twithstanding anything contained in this Act or the rules made thereunder:-,
+(a) The Government or such other authority as may be prescribed may postpone the realization of any instalment of the loan;
+(b) Government may write off any portion of the loan or of any interest thereon.
+10. Power fo mllke recovery or fto hike over 2ssets.-If the borrower fails to repay any amount of the loan or to pay any interest thereon under the terms and conditions of the loan or under the provi&ionfi of section 9, the Deputy Com missioner may (a) recover as arrears of land revenue such loan, instalment, inte rest or any cost incurred in recovering the loan with interest and also incidental ~. expenses incurred in issuing the loan; from th::: lonn on such term and conditions as may be fixed by Government. 11.. Delegation of powers.-Subject to the provisions of this Act the Gov~ under this Act or the rules made thereunder to airy Otlicer under its control.
+12. Protection cf action taken llllder the Act.-No sujt, prosecution or other legal proceedings shall lie against any person for anything,in good · faith done or intended to be done in pursua1ice of this Act, or any rules or order made thereunder. by notification in the offici;:;J Gazette remit the stamp duty under· any law for the time being in force or any fee under the law of registration for the time being ' on in force, chargeable any instrument executed under this Act or the rules made thereunder by or on behalf of a displaced person.
+14. Retroi;:pectivc Application o~ t~e Act to prior foans.-(1) Every lo·an granted since the first day of April 1949 to a displaced· person for his rehabili-, tation by any Officer or authority subordinate to Government shall for the pur pese of its recovery be d~emect to be a loan granted under this Act and the pro visfons of this Act shall mutatis mutandis apply to such Joan as they apply to. a loan granted under this Act. isection 14 renumbered as sub-section (1) and a new sub-section (2) inserted by the Assam Displaced Persons (Rehabilitation Loans) (Amendment) Act, 1953... 385 ~- ':(2) Every loan. gr.anted ih the District of Cachar between the fifteenth day S• of April, -1950, and the actual date of transfer of the adminisration of relief and ~r r~habihta.ti n of displaced persons in the district of Cachar from the Government LC of India ti) the Go~ermnent· of Assam to -a displaced person for his rehabilitation ~y or ·on behalf of the Government of India. shall, for the purpose of its recovery, fY be deemed to be a loan granted under this Act and the urovisions of this Act ~r shall mutatis mutandis apply to' such a loan granted under this Act. e 15. Power -to make_ rules.-(1) Tbe Government may make rules for carry t: ing out the purposes of this Act.
+(2) In particular, and without prejudice to the generality of the foregoing 'r. provisions, such rules may prnvide for all or any of the following matters, namely:-p-
+(a). the fornis of application for loan, order of the sanctioning authority, the' e0nd and any oth~r 'instrnment to be executed by the borrower and the er notices and directions by the sanctioning authority and other authorities;
+(b) the terms and conditions of loans and fixation of instalments; ld - (c) the fixation of the rate of interest and the manner of calculation ·thereof; realization; ~ ' ·, It e · (e) the:;fQrm and manner in. which accounts and registers are to be maintained; · l rest may -be granted and suspension of realization may be allowed; y l (g) the·manner in vvhich and the authority to whom appeals against oractll ·' j issued unCler this Act may be instituted; loans and i.to the proper utilization of the loan money; s (i) all ·matters,whi~h are required by this Act to be prescribed. ~~
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

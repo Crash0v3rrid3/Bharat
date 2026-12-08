@@ -1,0 +1,31 @@
+---
+id: "in:source:cpt:1952-west-bengal-the-west-bengal-legislature-removal-of-disqualifications-a:f647ee54bbc4"
+source_id: "1952-west-bengal-the-west-bengal-legislature-removal-of-disqualifications-a"
+title: "The west bengal legislature ( removal of disqualifications ) act, 1952"
+jurisdiction: "West Bengal"
+kind: "act"
+year: 1952
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "f647ee54bbc4ca3dc1bfc90f0bc067e8c95f8f5749f207b11aa5d6fefacfcca3"
+verification: "unverified_cleaned_transcription"
+---
+
+# The west bengal legislature ( removal of disqualifications ) act, 1952
+
+The west bengal legislature ( removal of disqualifications ) act, 1952
+Act No. 6 of 1952
+
+0 West Bengal Act VI of 1952l
+THE WEST BENGAL LEGISLATURE (REMOVAL OF DISQUALIFICATIONS) ACT, 1952. I Wcsl Bcn. Acl XI of 1960. Order No. 1504-L, dated he 3 1.7.70. I Wesl Ben. Act 111 01 983. p e s t B en. AcL V11 of 1984. All Act lo declare ~ltatr lre 11oldr.rro f ccrtailr oJfices of profir rrrrcler rlre Govenlme~o~f rl ~idiao r rlze Gover)irrre~o~f ro )ly State specified it the Firs Scl~erlrrler o {he Co~i.~rifstioof tI~~ irlia. ~f~arllolr be df~*rlri~lliJicd for bei~lgc hosel~a s, nrld for beir~g,a lcr~bersu f ttrc WPSIB e~rgrri hgisln~iveAsse~~rbly'* * * * * WHERWSII is expedienl lo declare in accordance with he provisions conlained in sub-clause (a) oTcJause( I)o f ar~icle 9 I-nFheC onsri~urion of India rhar he holders of certain offices of profir undcr thc Govcrnmcn~ o l I ndia or Ihc Govcrnmcnt uT any S!atc spcoificd in rhc First Schcdulc 10 thc said Cons~i~uliosnha ll no bc disqualified for hcjng choscn as. and for being, members or he West Bengal Legislalive Assembly ?* 11 is hereby enacled as follows:-
+1. ( I) This Act may bccallcd rhc Wesl Bcngal Legislature (Removal Shon tirlr: of Disqualifications)A cr. 1952. and cornrncncc-menr. West Ben. (2) It shal t come inlo force immedia~elyo n d~e\VeslB engal Legislarure Ord. Ill of 1952. (Removal of Disqualificalions) Ordinance, 1952, ceasing to operate. '2. It is hcrcby dcclarcd h a t a person shall not bc disqunliiicd for Rcrnovd or being cl~osena s, and for being, a member of he Wesl Bengal Legislalive ccnain disqudilica-ions Tor ~l~cnlbcrshi 'For St~tcr~~ocfn Otb jectsand Reuons.seerheC~~lcrG~r~tr~e neE. xfruordir~und atcdthe 16fh lunc, 1952. PI. IVA. page 1148: lor prowcdings otthc Wcst Bcngal Lcgislarivc Asscn~bly.reethcp iocrddingsolrhz mwringof the \Vest BcnglL egislarivc Aw~nblyhc ld on the ?. 1st Junc.. 1952; and (or pmcccdings or the Wcsr Bcngal Lcgislauve Council. ce Ihc pr~erdingsotthrrn ccting ofthc Wcst ~cngdLcgislaiivcCouncilh cldonrhe4rhJ uly. 1951. The words "or. thc \Vcs~B cngd LcgislmivcCouncil"rvcrc on~itrcdi,n rhc 'Long Ti~lc' and the 'Preanthlz'. by Odrr No. 1501-L. dared h e 31.7.70, published in the Cr~lcrrrru Gflzerre. Er~mrd~rtonf~ 1.9 70, Pan I. pagc 1708. 'This wcrion w x substituted lor thc oricinal scciion bv s. 2 01 thc Wcst Bcneal Legislarure (Kcrnoval of Disqu~lifiarions~l ~r;cndmcn~~cl t,'1954(\ Vcsr Bcn. A C ~ X X ~ I I of 19.54). 346 Tlie West Bel~gaLl egi.~lurare( Retnoval of Disqlmlificario~rsA) ct 1952. West Ben. Act (Section.) Assembly or the West Bengal LegisIaLivc Council by reason only of thc Tact-
+(i) thar he holds any of the following officcs of profit under the Government of Indiaor the Government of any Statespecified in he First Schcdule to rhc Constitudon of India, namely:-
+(a) an officc of a Parliamentary Secretary or a Parliamen tary Undcr-Sccrctary;
+(b) an office which is nor a wholetime office remuneralcd either by salary or by fees; I* =(c) an office in connection with rhc managcmcni or any propcrly rakcn over by the Slale Governnlent For a limit cd pcriod undcra law made under sub-clause (b) of clause (1) of article 31A of h e Conslilulion of India, when held by apcrson who was cmploycd in conncclion wilh the management of he propefly before such taking ovcr;* *
+(d) h e o ffice of chairman or member of a Road Transport Corporation cstablishcd under section 3 of he Road Transport Corporations ACI, 1950, or he office of or. mcmbcr or the Wcsl BengaI PolIution Conlrol Board constilured under section 4 of thc Wa~cr( Prcvcnlion and Conirol of Pollurion) ACL,1 974, if thc holder or such ollicc is nolcndrled Lo any rernuneralion olher than compcnsarory allowance. E.rplurturion.-For the purpose of his sub-clause, "compcnsarory allowance" shall mean any sum of money payable to the holder of the office as aforesaid hy way of daily allowance such allowancc nor cxcccding thc amounr of daily allowance LO which a member of the Wesr Bengal Lcgislaljve Assembly is enlitled under the Bengal Legislative Assembly (Members' Ernolumenls) Ben. Acr Acr. 19371, any conveyance allowance, house-rent. allowanuc or travelling allowancc lor thc purpose of enabling him to recoup any expendi(ure incurrcd by him in pcrlbrming rhc Functions of lhal oilicc; or (Sections, 4.) I of (ii) hat he has been enrolled in rhc National Cadct Corps raised ..: and maintained under hc Nalional Cadet Corps Acl. 1948, or t Rcn. in the Territorial Army raised and maintained undcr Ihc Territorial Army Acr, 1948, or in the West Bcngal Nalianal VolunteerForceraiscd and mainmined undcrhe West Bengal Na~ionaVl olunteer Force Ac!, 1949 'or in the Air Dcfcncc Reserve or the Auxiliary Air Force raised and mainrained under the Rescrvc and Auxiliq Air Forces Act, 19521, and receives emolumcnrs consequcnl hereon.
+3. g$ it, 111~f1937 aBnedn gWacl sAl CI XXXVIII of 1950. JVC savinF, Or'. 19 Bc 18.—The Bcngal Legisla~urc(R emoval of Disqualifications) AN 1937 and lhc LegisIative Assembly of West Bengal (Rcmoval of Disqualifications) Acl, 1950, arc hcrcby repealed. I Ben.. On he Wesl Bcngal Legislature (Rcmoval of Disqualjficauons) 'I1 Or Ordinance, 1952, ceasing lo operare, scchn 8 of thc Bengal General . ACI I of Clauses Act, 1899, shall apply as if thc said Ordinancc were an enactmcnL . rhcn repealed by a West Bengal Act.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

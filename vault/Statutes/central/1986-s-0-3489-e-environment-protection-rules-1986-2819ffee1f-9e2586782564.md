@@ -1,0 +1,30 @@
+---
+id: "in:source:cpt:1986-s-0-3489-e-environment-protection-rules-1986:9e2586782564"
+source_id: "1986-s-0-3489-e-environment-protection-rules-1986"
+title: "S.0. 3489(E)- Environment (Protection) Rules, 1986,"
+jurisdiction: "Central"
+kind: "rules"
+year: 1986
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "9e2586782564db5194972c1d06ea345614b7bb499bf67f65634b2c7704762ad4"
+verification: "unverified_cleaned_transcription"
+---
+
+# S.0. 3489(E)- Environment (Protection) Rules, 1986,
+
+S.0. 3489(E)- Environment (Protection) Rules, 1986,
+
+IS CThe Gazette of Iudia
+FHTERUT AT I—@UE 3—39-GUs (i) Wit # W No. 2644 NEW DELHI, TUESDAY, NOVEMBER 26, 2013/AGRAHAYANA 5, 1935 ot sk o HarEa sfergeET 7% feeelt, 26 wawR, 2013 DI 311.3489(31).— BAIT WOR, TaiaRor (FRewn) Fram, 1986 & o 10 & Wy ufda yaferor (FRewn) TRHR & GATaRor 3R o T B SRT. 3. 1174(37), ARG 18 e, 2007 Tt ewfertaa sk <=ires T &, 3wl — 2, 3ot SRE3 I9ETeE TIRON A, "43 et e e (i) o, 7. derdte | (1) it St oS iaT titsst ATCTWHAT E-T 40,360 1 (7Wra) 25.11. 2018 (@2.8) wfer, 69, Gawwe | (2) ARoA B 26.11.2013 o TRe, Teusian-110002 | (3) et e fasm to (feeet 25.11. 2018"; 4992 GI/2013 ) (@5w )e 110 3R 3R Weiferer wiaReit & earq FrmferRas mw weaios sk wfafeai sia-wmfia & s, swefg: fofafes, wie F. 1052, smam | (o) et o, Ty 26.11.2013 WRAIEY AU, BeTETE -500081 | (3) A &. TEWRAY to T gT) 25.11. 2018 wive R sree ffics, | (@) A e 26.11.2013 U%.2, oF-aE-B TERedd Tee, | (3) Gt o, T &d to (po7-3)TTer, i, 25.11. 2018 o=E- 600032 (dfHerTg) 113 % goTd SaRI AIa%ISt HISAC | (1) AT TH. ARG St AR fef2841f, aerh s,,31 TR | (2) Pah ©. e 26.11.2013 T TEeEN, TEE- 600101 | (3) et w. Jedr to (g 25.11. 2018." P 9.7 15018/23/20s1y - | St TR, TAEBR o.- o RRGWEIRe A8 TXS, SRAT&R TIR ROBT3, 1174 (3), ARG 18 FETE, 2007 GRT Sabierer a 7 & 3k TRe S RS 9. B3, 1539(31) AR 13 RaaR, 2007, 137, 1811(37) ARG2 4 TSR, 2007, B35 (31), TRI9 SETA, 2008, TT. 371,428 (37), ARG 4 AT, 2008, T1.37. 865(37) ARIE 11 37T, 2008,.37, 1894 (37) ARG 31 JeTE, 2008,. 31T, 2728(37)) afiazs TEER, 2008, 3. 1356(37) ARG27 7, 2009, 1. 3. 1802 (3F) ARG 22, JATE, 2009, L. 3M. 2399 (31) AT 18 TdaR, 2009, H1.3MT. 3122 (37) AR 7 RFaR, 2009 BT 3. 3123 (31) TRIA 7 iR, 2009 37K wr.3m. 142 (37) TRIE2 1 ST 2010 T1.37.619 (37), ARG 19 AT, 2010, B3 1662 (31) ARG 13 JETE, 2010, HT.3M7.2390(37) ARG 30 RydaR, 2010, 1.3, 2904 (31) TKRF 8 TR, 2010, BI.3M.181 (37), AKRF2 8 S, 2011, HI.37.692 (31), AT 5 3nker, 2011, I3 1537 (31), ARG 6 JETE, 2011, BI.3M.1754 (31), ARG 28 SCTE, 2011, B3, 2609(37) ARRF 22 e, 2011, I3, 264 (37) TRF 13 B,2 012, B3, 1150 (37) TRRF 22 7L, 2012, B3, 2039 (37) AE 5 Fiefar, 2012, 1.3, 2802 (3%) AR 27 TR, 2012, I3, 2850 (31) TRRT 7 IR, 2012, HI.391.592 (31), AT 8 WL, 2013, BI.3M.945 (31), AT 8 3rj¥er, 2013 3R 1311, 2287 3R 2288 (31), AR 26 FeTE, 2013 GRT BT TE |
+ISTRY OF ENVIRONMENT AND FORESTS
+NOTIFICATION Lo II—@me 3(ii) I T T: ST @ 2) 3) () "43 M/s Italab (Goa) Pvt. Ltd., Italab House, (1) Ms. Gema Caldeira e Above Aurora Gas Agency, Fernandes. 26.11.2013 Opp. Carmelite Monastery, Malbhat Margoa- (2) Ms. Melba Alphonso e to 403601 (Goa) Barreto 25.11.2018
+(3) Mr. Uday Shantaram Mardolkar 67 M/s Standard Analytical Laboratory (ND) Pvt. | (1) Mr. Som Singh Ltd., (2) Mr. R.N. Tripathi 26.11.2013 69, Functional Industrial Estate, (3) Ms. Priyanka Mishra to
+(b) after serial number 110 and the entries relating thereto, the following serial numbers and entries shall be inserted, namely: — 1) 2) 3) “@) “I11 | M/s Paryavaran Labs (India) Ltd., Plot (1) Dr. Y.C. Reddy No.1052, Ayyappa Society Madhapur, (2) Mrs. Y. Vani 26.11.2013 Hyderabad - 500081 (Andhra Pradesh) (3) Mr. K. Chalapathi to
+25. 11.2018 112 M/s Bureau Veritas Consumer Products (1) Shri G. Swaminathan Services (India) Private Limited, No. F2, (2) Shri P. Gopal 26.11.2013 Thiru-Vi-Ka Industrial Estate, (Phase-III, (3) Ms. N. Gayatri Devi to Ekkattuthangal), Guindy, Chennai - 600032 25.11.2018 (Tamil Nadu) 113 M/s Ekdant Enviro Services (P) Ltd., (1) Mr. M.Maria Frank Omer No.28/41, Park Road, Anna Nagar West (2) Ms. ANirmala Devi 26.11.2013 Extension, Chennai - 600101 (Tamil Nadu) (3) Ms. A Selvi to
+25. 11.2018 F.No. Q-15018/23/2013-CPW Dr. RASHID HASAN, Advisor Note: —The principal notification was published in the Gazette of India, Extraordinary vide number S.0. 1174 (E), dated the 18th July, 2007 and subsequently amended vide notification numbers S.0. 1539 (E), dated the 13th September, 2007, S.0.1811(E), dated the 24th October, 2007, S.0. 55(E), dated 9th January, 2008, S.O. 428(E), dated the 4th March, 2008, S.0. 865(E) dated the 11th April, 2008, S.0.1894(E) dated the 31st July,2008, S.0. 2728(E), dated the 25th November, 2008, S.0.1356(E) dated the 27th May, 2009, S.0.1802(E) dated the 22nd July, 2009, S.0.2399(E), dated the 18th September, 2009, S.O. 3122(E), dated the 7th December, 2009, S.O. 3123(E), dated the 7th December, 2009, S.0.No.142(E), dated the 21st January, 2010, S.0. 619(E) dated the 19th March, 2010, S.0.1662(E) dated the 13th July, 2010, S.0. 2390(E), dated the 30th September, 2010, S.O.2904(E), dated the 8th December, 2010, S.0.181(E), dated the 28th January, 2011, S.0. 692(E), dated the 5th April, 2011, S.0. 1537(E), dated the 6th July, 2011, S.0.1754(E), dated the 28th July,2011 S.0.2609 (E) dated the 22nd November, 2011, S.0.264 (E), dated the 13th February, 2012, S.O. 1150(E), dated the 22nd May, 2012, S.0. 2039(E), dated the 5th September,2012, S.0O. 2802(E) dated the 27th November, 2012, S.0. 2850(E), dated the 7th December, 2012, S.0. 592 (E), dated the 8th March, 2013 and S.O. 945(E), dated the 8th April, 2013 and S.0. 2287(E), dated the 27th July, 2013 and S.0. 2288(E), dated the 27th July, 2013. Printed by the Manager, Government of India Press, Ring Road, Mayapuri, New Delhi-110064 and Published by the Controller of Publications, Delhi-110034.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

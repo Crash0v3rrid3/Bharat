@@ -1,0 +1,88 @@
+---
+id: "in:source:cpt:2013-investigation-of-high-quality-counterfeit-indian-currency-offences-rul:16947085d408"
+source_id: "2013-investigation-of-high-quality-counterfeit-indian-currency-offences-rul"
+title: "Investigation of High Quality Counterfeit Indian Currency Offences Rules, 2013"
+jurisdiction: "Central"
+kind: "rules"
+year: 2013
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "16947085d408e69612c8322c358c23e5cd6ca0798802a60eb5a8472025c2229b"
+verification: "unverified_cleaned_transcription"
+---
+
+# Investigation of High Quality Counterfeit Indian Currency Offences Rules, 2013
+
+Investigation of High Quality Counterfeit Indian Currency Offences Rules, 2013
+
+(The (Baxette of, 3 u d ia WT II—TgVg 3—^XT-lsnis (j) Tf. 496 "=Tf f^c^it, *JJj#*M,&Wl«W 27, 2013/34lR><H 5, 1935 No. 496) NEW DELHI, FRIDAY, SEPTEMBER 27, 2013/ASV1NA 5, 1935 •ii feft, 19 KUR"-< 2013 ffl.cfiT.ft. 661 (w) -— "&-§tH TRc^R, ftftJft^.g' f&f^l-^dm i^iqwui s ^ f ^ T, 1967 (1967 ^T 37) ^ 3Wfa: — 3T^W f=KR, 2013 f I
+(2)' ^ ^m 3 ^ r£ I^TCH eft ?TRW ^t M^ gVr l
+2. MRHIMI^" - (1) ^i f^rsr*fi 3, <ra ^ ft> ^i % 3T-^ 3I$$KI ^ ?>, — (if>) "3Tfafftm" ^ fafSft^ f^IT-^eiiq PHlW 3lfEf-1qi|, 1967(1967 ^j 37) affijUl I; (*3) "^tl%cn'- ^ ^ sfsf^IT ^if%cTT 1973 (1974 ^T 2) 3lfrliUl t; (rT) "3tf^KT T%ytf" "-ft STf^^iT ^dc^d ^t M7 gf^^T 'Jo*l <# Jlf^IcfliT ^PT"1-U 3lf^f §; fa) "£TNT" ^ 3 l Wm ^ ETRT 3#T5m i I
+(2) i "?r^ afar ^ vift ^tFt y^ra t a i k fi t^ra^t 3 ^mf^et ^ t f^g srfaPrarH it trf^ufacT £ ^> <$ 3ief #^t vift fFRF: S^FRFT ^f ^ ^ t I 3Tt*T^rcT g&fft eft WT^ 5nf£T^ -"^raieni ^VlSIWI eft RifT^ 3lt^fKl^ -fff ^ vfa\ % t 5TTt^PR) #ft, 3(8ltcf: —
+(37) -*TRcfto R^r STCR %r ijsuj yiftt:' Rnfti^ ^r # i ^S ffifi^T ^ f^ifSn *N^?IM TRJ ^f%m terPr&s CF 3i#^ yiiViifiieii^; (Q) 'trRxT - H ^K aft>r ^ SJ ^ReTTRt ^ 3Ttfr^ ^IAIMJ ?I Jratnsiiciu;; 4152GI/20I3 (I)
+5. ITT^ ctft anfSfai f^j?n n>\ ^C^TR — wm ^iif^t $ '<§?$$ ?\R$UI WM =R^ft <F RWW *n m<&% *n MR-CJMH CR ? T^ ?I ETRT 1 5 n Rl to ^TRcT ^t 3TTf§RIi R^RdT ^RT vjcRTRT cR f^ ijft 3Ri"l HRTWI ^ 3Tf%iRcRT %, cftTT% f| ^fRT^n ^m^ft I
+(cp) W SRRfrfTT HcR ^PTT vff ^^1iJ ^TC^R £RT ^RRKfPTif ^ toff?*kl cf5t "11 ^RR, <T* HR3 "-WR* ^ 3RJ5 cR 3TtoT iJc?T CR W^i cRJlfcR^t tf\ <&d<£d ^Rtf^T CRM cRl 3(1^^1: ^ ^RT 3WtflHI els ^P£ ^ FTJft ^RI SRRT^lta 7flRT ^TT 3RM*^J ?^ 3IS& ill 3rT5RTRH vTTO '-efajt W ^ f ^T HRcfcl cJvM ^t to ^TTcTT F I (*s) sif^^tcT ^e^"d "o^^t -1 TTRdt^ forf tV gRi viirfl 3fk ^> wre ^ % q^ MR^ICI-I R ^r-f ^TSRT-I yton. __ (1) ^R ^ TFTHT "^tf d^tft ^ 3Tf*RT?ur *T7 ^fa«< tor -l^l Ft dl RfRf<M "<Jccj "cRTTtM ^ Rd TfRd^r cj^fr ?r^ ^ i^ ^F ton srr ^FI Ft, ^FT 3Rm^i 3ifsTcf?m TPPJ^T -*5Rft -*n 3^ ^ ^r ^
+(2) 3P^W 3?1a^t dlddH W^FJ\ W^ 3lfipJF^T c^M STf^IF^t ^ S^SmeftRT 4^ <jJ 3iq3-cITcI 3?f?Rjf^T "-URnef^I 5TTfac^R> c£\ 3T^frI ^ TT 3iR 3 1 ^^ Wj|iJ|el4^I TrfEl^R) f-^cf ?-IT ^fW^el ^f^d 3ft5TcIH ^M -fim^f 5RI q^ 3TRf^ f^fri n ^i?4rcRlKi R^ ^ sf}^ mfcFki -igi ?i -ir^t 1%^ ^ ^RT y?^i ^ ^CRT ^) F I # ^T ^Wei ^t ^ t ^ ^e ^r "^I?IT 'rai ? 3fR 3Tf5mW'i ^ iralwuf >^ ieR ^t RqY^ ^) 3I^^JI # T^I ?>^ -^ uif q^H ton ^m^m: ^ ^ 3fR fcfj ^jqPlilH (1) % F f fe 5dtoT cTc^fg ¥^rf tofl 3T-iJ fclfSr "^ 3-tJtH f^^l 3I-"^"I W "^T^ F^ FRT
+(3) >HcbRlc*Hcb 3!Rf^ ^TRTcT^ ftqTZ & 5lfe ^ 3T^yu 31^1^1"^ ^'l 3Tf^y^ur "^ d^tt q^ f^ ^ ^q ^R^ ^RH^T 3!tJto ^Jl "^ffl^ ill s3-il^ 3OTR ^ qfcRT ^ f^tfl ^ 31^1 3l(EjtW^ chl qiM^d if^M 3f}^ -qf^ ^!> srfEj^R) ^T ^TF ^ r an Ft ^IT^TI F f^ JJF ^T ITR^I ctft snf^ f^i^T ^! -j^rflT-i qgwr-1 *i JRRM C?RY ^t ^rf£ ^ 3fRTT F tft ^F ETRI 16 ^ Wiai Mf&l £tRt 15 "^ "^q-EIRT (l) ^ '^^ (^i) ^ ^iU<U (iii) '^ ^q-^Elt ^t elPJ ^R^T ^ f^rv 3 T ^ t ^ 7 t on 1
+(4) ^IF 3mm W& ^T?T 1% cRTI ^ iTRcT ^t 3TTt^ R^^ttT ^ ftlfcT ^^ «I flfa ^ ^^ ^ ^ ^^ ^^ ^ cfJtfe ^ 3HTTT f, vdMPlilH (3) <$> 3iar-i ^feRT 3^ft^T^" ^T ^T?!^ ^^H 3Tf^l^ ft"£RI 5 ^ f^f^f^ ?KlT ^ 3!RTRcRi PtHlclRdd ^ ^T ^ ^IT 3Tf§T^ =Ft ift fF^TR ^ ^TT 3T9lfa: — (CFJ) g^n 3rfSpj3TT c^e^d ^M ^ T^pf^ if qF^ 3idilw an; (^) ^n STPT^RT toft 3Hr^i^l #n ^1 3Ttcton^t ^ I ^T ^ m\§\\ %; (iT) ^5T ^W ^llfcH^ <J?ci^d iTR<1tif cpM ^t cT^l cTRRra ST^xT i^FT ftM ^ 3 !^ flf!rf^ 3RcT, ntHI-eTR^T m toPRi^t ^t "cRJ?n T! RTF^f^" F;
+(a) cRJl ^^.cKJlf^cfl ^"^fRT ' T R^ ^M ^T 3RRi^T «Ti*I 'cftl^ilt *JI *ft*TT3l ^ 'nsqfM ^ ? I ^^ ^ ^W cRj^T ton TRT F; m ^n ^JF jra * ^ ^T ^q^f-i 11% &m ^nfer^t f&ps 'HiydYq *^<ft ^ f^?i Jl PtPi<i ton im t: (^) g^T ^m <Wl(el^ ^ ^T iTRd^T ^# to?T, 3TRTRCT, 3Tf^RR^I yi f^? A f^-ld c^f^l <^ 3T^^i W PT1% ^T ?R^T gn «n ^ t ^n \3^r ^Rtnf^ci ton ^n ^FI t; ^RY ^T ^^R^ ^ f^ ^f^i TT^Rrof <m 5wm ton ^Rn t; (v3) g*n ^^r cwikH<5 ^T^RT ^T^R?J ^M ^t cp^ft fcRT^ ^<iu: *FP^ ^mRf q cf!->Rf{5^ cf^n ^ ^nsr f¥Vd ton TRH F; cR 3TFRT 3T^RT R?lld F:
+(31) t^ 3F^ qt^IR5 ^n ^JF STShRI cfR^ft # f^ cRT ^cc «WTfpi"<^ ^ f RI TRtn*J ^n ^7 f^mt^I CR^R) ^T MRTIHH ^T ^ 3TTt^ f^Rtn ^t ^flfen ^ ^TcRT c^ ^??T ^ tol! JfiTT SIT ! MP1 II-W^3{i) *ma ^n wre: ^ w wi
+(6) ETM 45 ^ 3TEfr-T f^^T t ^l W JntoT^ 3Tf*|iiluH <& feH? 31-piV^T ^ 3T-J^P4 "cf>l ^JiH ^ ct ^W v34p1<MH
+(3) £ STE^T 3TT^I tR f^tfR ^ 11 I Pl^l<r> 3fR H^lPlteP ^T " ^ P^ 3T^)tru STf^RUT £ *T?lf^r?!^ ttfl ijf&i ^ 3RJM 4^ 3 ^^ f^ZR 7 rj ^jsjf 3TEJto ^TT Wcf^I qT?rI "<& ^ 3F*1 3Ttel'xT ^f f^M JR^d =tW 41 ^ $b f^M tfcPM yqf^rtf f ft? 3TtRT£J S ifRcT cfft rffch" R>RcTT <£) ggr*flR Ml ^ f TR ^7-T ^T JIU^l 3RHwtf f, ^ WIE1W q-f Tj^r ^feRT 3TEJtST^ "Jtl 3Tf^r^ ^t ^r^n, f^ra^T jrapr^gi •<mraH ?t "^i^ w Piy'i 6 a; oqf^m (1) i) af^cf)f§id ^rf^qr ^5 3T^IR (iii ^) ^ 3T?^T 3T^U ^T 3TT^l c p^ ^ fcnj ^ T^ ^R^T 3lPlf^f"^a *"^1 ^ ^TTcTRT 3TH^R gt ^^T I
+8. ^fan ^ f2|Vl«ldl3ff ^T ^HRc^cbH.- iTT^fm f$5\$ %&> -)Z ^"1 Ml^^tl faft&S 3l1^ ^c^j)R^l fM^T ^ f^7I ^Tq^?B 3Tfqi ^f^TT fcrf^S ^ 3RT(& ^ T^!H " ^^ £RT RlTeli^il t ^ ^ ll ^ ^H ^ ^f3cfl"*""'f ^PT ^ i fc ^ M 'l E^l.*L 17012/197/ 2012-rfl^i4j^ MINISTRY OF HOM1C Al KAIRS
+NOTIFICATION New Delhi. the 19th September. 2013 G.S.R. 661 (E).—Hn exereise of the powers conferred by siih-section (I) and clause (f) of sub-section (2) of section 52 of the Unlawful Activities (Prevention) Act. 1967 (37 of 1967), the Central Government hereby makes the following rules, namely: —
+1. Short title and commencement. — (1) These rules ma; be culled the investigation of High Quality Counterfeit Indian Currency Offences Rules, 2013.
+(2) They shall come into force on the date nf their publication in the Official Gazette.
+2. Definitions. - (1) In these rules, unless the context otherwise requires, —
+(a) "Act ' means the Unlawful Activities (Prevention) Act. 1967 (37of 1967):
+(b)'-Code" means the Code of Criminal Procedure, 1973 (2 of 1974):
+(c) "Face value" means the arithmetic compulation of value primed on the seized counterfeit notes:
+(d) "'section" means section of the Act.
+(2) Words and expressions used herein and not defined in these rules, but defined in the Act, shall have the meanings respectively assigned to them in the Act.
+3. Forensic determination of high quality counterfeit Indian paper currency. — No Investigating Officer shall apply the provisions of sub-clause (iiia) of clause (a) of sub-section (1) of section 15 read with section 16 unless he obtains a report of the authorised forensic laboratory in respect of the seized currency. 4 Tl IE CiAZETTE Of INDIA: FX I KAORDINARY PART —SEC. (i))
+4. Notification of Forensic Authority. — For the purposes of section 15, the following shall be authorised or notified forensic authorities, namely: —
+(a) Laboratories under the Bharatiya Reserve Bank Note Mudran Private Limited or Security Printing and Minting Corporation of India Limited;
+(b) Forensic Laboratories under the Government of India and the Slate Governments;
+(c) any other establishment having necessary facilities and trained personnel so notified by the Central Government from lime to time.
+5. Damage to the monetary stability of India. — Damage to the monetarv stability of India^ rej'erred to in section 15 by way of production or smuggling or circulation of high quality counterfeit Indian paper currency, shall be deemed to have been caused, if in addition to other considerations,-
+(a) seizure is of high quality counterfeit Indian currency of face value of such threshold amount as may be decided by the Central Government from time lo time, not being less than rupees one lakh:
+Provided that the said threshold limit shall not apply when the counterfeit Indian currency has been intercepted at the international border, international atrpor: or Immigration Cheek Post:
+(b) the seized counterfeit currency includes any one of the three highest denominations issued by the Reserve Bank of India, and in circulation at such point in time.
+6. Procedure for applying the provisions of sub-clause (iiia) of clause (a) of sub-section (1) of section 15 read with section 16.- (1) When a ease has been registered upon seizure of currency suspected to be high quality counterfeit Indian currency, the investigating Officer shall forthwith send the seized currency or sample thereof lo the authorised or notified forensic authority and the said authority shall forward a preliminary report, as to whether the seized currency is "high quality counterfeit Indian currency" within fifteen days of receipt of such samples.
+(2) The Investigating Officer shall forward the seized currencv b> the quickest means to the notified forensic authority, not later than forty-eight hours of the seizure, and the notified forensic authority shail communicate the results of the examination to the requisitioning officer by the quickest possible means including e-mail or facsimile:
+Provided that the preliminary report may not contain a detailed forensic report, but may restrict itself to the question of whether the key security features as specified in the Third Schedule lo the Act have been imitated or compromised in the seized counterfeit currency and the complete report for the purposes of prosecution shall be provided before completion ol'thc investigation:
+Provided further that the procedure referred to in sub-rule (1), shall not preclude the continuation of investigation under any other law for the time being in force,
+(3) On receipt of a positive preliminary forensic report, the Investigating Officer shall transmit the same along with a report on the facts of the seizure to the concerned Superintendent of Police or such other officer of equivalent or above rank, and if such officer is satisfied that the act amounts to an attempt to damage the monetary stability of India, he may order applying of the provisions of sub-clause (iiia) of clause (a) of sub section (1) of section 15 read with section 16.
+(4) While determining whether the act amounts to damage or an attempt to damage the monetary stability of India, the Superintendent of Police or sueh officer empowered under sub-rule (4) shall, in addition to the conditions specified in rule 5, shall also take into account any one or more of the following, namely: —
+(a) whether the accused was previously involved in a case of counterfeit currency:
+(b) whether the accused belongs to a terrorist gang or terrorist organisation;
+(c) whether the recovery of high quality counterfeit Indian currency is associated with recovery of arms, ammunition, or explosives prohibited under laws for the time being in force;
+(d) whether the high quality counterfeit Indian currency has been recovered while smuggling through international check posts or borders;:
+(e) whether there is prima facie indication that the high quality counterfeit Indian currency has been produced in a foreign country;
+(f) whether the high quality amnterfcit Indian currency is being produced, smuggled or circulated at the instance of a foreign country, entity, agency, or person situated abroad:
+(g) whether complex methods have been used to smuggle or transport high quality counterfeit Indian currency, and to collect or move the proceeds of crime;
+(h) whether the high quality counterfeit Indian currency is mixed with genuine currency in currency chests, Automated 'feller Machines;
+(i) whether the face value of high quality counterfeit Indian eurrencv seized is extrcmeh high, or the proceeds of crime to be generated are extremely large;
+(j) any other circumstance thai reveals that the production, smuggling or circulation of high quality counterfeit Indian currency was undertaken with the object of threatening the monetary stability of ihc country.
+(5) For the purposes of sub-rule (3) and sub-rule (4), the empowered officer shall while ordering investigation record the reasons thereof in writing.
+(6) The Authority appointed under section 45 shall take into consideration the consideration order under sub-rule
+(3), while disposing of the request of sanction for prosecution.
+(7) Notwithstanding anything contained in these rules, an officer not below the rank of inspector General of Police specifically designated by the Director General and Inspector General of Police of Stales or Union territories, Commissioner of Police of Delhi and Kolkata, Director and Inspector General of Delhi Special Police Establishment or Director General of the National Investigation Agency may order investigation under sub-clause
+(iiia) of clause (a) of sub-section (I) of section 15 read with section 16 under special circumstances as explained in rule 7.
+7. Investigation in special cases.- (1) When any case is registered upon seizure of currency suspected to be of high quality counterfeit Indian currency, which does not conform to the conditions laid down in rule 5. but the Investigating Officer submits a r eport to the concerned Superintendent of Police, or such other officer of equivalent rank, that there exist special reasons that the offence involves damage or an attempt to damage the monetary stability of India, upon satisfaction, such Superintendent of Police or other officer of equivalent rank shall send the report thereof with his recommendations to the authorised officer under sub- rule (7) of rule 6, who on being prima facie satisfied, shall cause the seized counterfeit currency io be sent for forensic examination, as per the procedure laid down in sub rule (I) of rule 6.
+(2) On obtaining a positi\e forensic report, and on being convinced from the special circumstances of the ease, the authorised officer under sub rule (7) of rule 6 may proceed after recording the reasons thereof to order investigation under sub-clause (iiia) of clause (a) of sub-seetion (1) of section 15 read with section 16.
+8. Review of security features.- The Bharatiya Reserve Bank Note Mudran 1'mate Limited, and Security Printing and Minting Corporation of India Limited, shall, annually conduct a re\ iew o\' the counterfeit currency analysed by them during the period, and submit a report to Reserve Bank of India for recommending to the Central Government, revisions to the Third Schedule. K No. 17012/197/2012-CFT| R.S.BORA, Under Secy. ^/52_A^3r? _ Printed by the Manager, Government of India Press. Ring Road. Mayapuri. New Delhi-110064 and Published by the Controller of Publications. Delhi-110(154 TPK$ -H'Q •$<> ^0-33004/99 REGD. NO. D. L.-33004/99 (Hie (Baxette of 3 u d ia wi ii—nn^ 3 — S I J - W^ (i> VlfsTOTR^ U*lfvid -4. 604| ^f f ^ f r, ^mTT, r ^ H< 18, 2 0 1 3 / 3 ^ 1 ^1 27, 1935 No. 604) NEW DELHI, WEDNESDAY, DECEMBER 18, 2013/AGRAHAYANA 27, 1935 *J? •M-sliol^l 7^ fcrcft, 17 t^FfeK, 2013 TTT.cm.f^.780(3T).— $&Q W *K f^tSr fa^J f^>4ll=bdm (Rc|KU|) 3Tf£rft^T, 1967 (1967 ^T 37) =& EfRI 52 gft ^T-yRT (1) 3fa ^T-ETRT (2) ^ ^5 (^) gRT JRvT 3Tf^mT ^T JTOfT cRd" f^, TJTS? <Hlfcl(?t $<i#d *fR#q c ^# c£ 31WTi cJTT 3 F ^r fa^R, 2013 ^1 TOTteR ^ ^ f ^J PlHfclRsId f^PT ^TTtft f, 3TsrfcT:~
+1. (1) ^T P mt ^PT ^TCT 7R ^T cRJlf^t ^ S f nf ^TT^?m ^# ^ 3T^Rrat ^7 3T^^T (*T3Tt«R) f^Hffl, 2013
+(2) ^ ^F3Tv-5r ^ ^# ytURH ^ errata ^t ^ TT #n I
+(i) f ^l tn^ it ^ f l EH ^ 31RR^^T ^# t I iftT.^t. 17012/197/2012/^^"^| f ^ W- ^ f^RFT tTRcf ^ ^ f i r a, aRHEfFOT, *TFT 11, ^S 3, ^ q -^ (i), t l T^ 27 ftftWi. 2013 ^ 1T3^T?T f ^f 5266GI/20I3 (I)
+MINISTRY OF HOME AFFAIRS
+NOTIFICATION New Delhi, the 17th December, 2013 G.S.R. 780(E).—In exercise of the powers conferred by sub-section (1) and clause (f) of sub-section (2) of section 52 of the Unlawful Activities (Prevention) Act, 1967 (37 of 1967), the Central Government hereby makes the following rules to amend the Investigation of High Quality Counterfeit Indian Currency Offences Rules, 2013, namely:-1(1) These rules may be called the Investigation of High Quality Counterfeit Indian Currency Offences (Amendment) Rules, 2013.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. In the Investigation of High Quality Counterfeit Indian Currency Offences Rules, 2013, in rule 6,-
+(i) in sub-rule (4), in the opening portion, for the words, brackets and figure "sub-rule (4)". the words, brackets and figure ''sub-rule (3)" shali be substituted;
+(ii) in sub-rule (6), for the words "shall take into consideration, the consideration order", the words "shall take into consideration the order" shall be substituted F.No. 17012/197/2012/CFT R.S. BORA, Under Secy. Note: The principal rules were published in the Gazette of India. Extraordinary, Part II, Section 3. Sub-Section (i). dated the 27th September, 2013. Printed hy ihe Manager, Government of India Press, Ring Road, Mayapuri. New Delhi-110064 and Published by the Controller of Publications, Deihi-110054.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

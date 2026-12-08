@@ -1,0 +1,76 @@
+---
+id: "in:source:cpt:2019-aft-accounts-cadre-posts-rules-2019:dff864dc663a"
+source_id: "2019-aft-accounts-cadre-posts-rules-2019"
+title: "AFT-Accounts-Cadre-Posts-Rules-2019"
+jurisdiction: "Central"
+kind: "rules"
+year: 2019
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "dff864dc663abc7a3c626815edfd50f2e528bc3f7a91b15f18f5389b91733a3b"
+verification: "unverified_cleaned_transcription"
+---
+
+# AFT-Accounts-Cadre-Posts-Rules-2019
+
+AFT-Accounts-Cadre-Posts-Rules-2019
+
+vlk/kj.k Hkkx II—k.M 4 izkf/dkj ls izdkf'kr la- 07 ubZ fnYyh cq/okj twu 12 2019@T;s"B 22 1941 GI/ ( )
+(1) (2) (3) (4) (5)
+(6) (7) (8) (9) (10)
+(11) (12) (13)
+(1) (2) (3) (4) (5)
+(6) (7) (8) (9) (10)
+(11) (12) (13)
+(1) (2) (3) (4) (5)
+(6) (7) (8) (9) (10)
+(11) (12) (13)
+(1) (2) (3) (4) (5)
+(6) (7) (8) (9) (10)
+(11) (12) (13)
+(1) (2) (3) (4) (5)
+(6) (7) (8) (9) (10)
+(11) (12) (13)
+MINISTRY OF DEFENCE
+NOTIFICATION New Delhi, the 12th June, 2019 S.R.O. 11(E). – In exercise of the powers conferred by section 13 read with clause (e) of sub-section (2) of section 41 of the Armed Forces Tribunal Act, 2007 (55 of 2007), the Central Government hereby makes the following rules, regulating the method of recruitment to the posts of Financial Advisor and Chief Accounts Officer, Deputy Controller of Accounts, Accounts Officer, Junior Accounts Officer and Junior Accountant in the Armed Forces Tribunal, Ministry of Defence, namely:-1 Short title and commencement.-- (1). These rules may be called the Armed Forces Tribunal (Account Cadre Posts) Recruitment Rules, 2019.
+(2). They shall come into force on the date of their publication in the Official Gazette. 2 Application.-- These rules shall apply to the posts specified in column (1) of the Schedule annexed to these rules. 3 Number of posts, classification, level in pay matrix or pay scale.- The number of the said posts, their classification, and the level in pay matrix or pay scale attached thereto shall be as specified in columns (2) to (4) of the said Schedule. 4 Methods of recruitment, age-limit, qualifications etc.- The method of recruitment to the said posts, age-limit, qualifications and other matters relating thereto shall be as specified in columns (5) to (13) of the said Schedule. 5 Conditions of Service. - The conditions of service of the said posts of the Tribunal, the manner of allowances, leave, provident fund, age of superannuation, pension and retirement benefits, medical facilities and other conditions of service, shall be regulated in accordance with such rules as are for the time being applicable to officers belonging to Group 'A' or Group 'B' posts, as the case may be, of the Central Government of the corresponding level in pay matrix. 6 Disqualification. - No person, –
+(a) who has entered into or contracted a marriage with a person having a spouse living; or
+(b) who, having a spouse living, has entered into or contracted marriage with any other person, shall be eligible for appointment to the said posts.
+Provided that the Central Government may, if satisfied, that such marriage is permissible under the personal law applicable to such persons and the other party to the marriage and that there are other grounds for so doing, exempt any person from the operation of this rule. 7 Power to relax. - Where the Central Government is of the opinion that it is necessary or expedient so to do, it may, by order, for reasons to be recorded in writing, relax any of the provisions of these rules with respect to any class or category of persons. 8 Saving. - Nothing in these rules shall affect reservation, relaxation of age-limit and other concessions required to be provided for the Scheduled Castes, the Scheduled Tribes, Other Backward Classes, Ex-servicemen and other special categories of persons in accordance with the orders issued by the Central Government from time to time in this regard.
+SCHEDULE Name of post. Number of posts. Classification. Level in pay matrix Whether selection or pay scale. post or non-selection post.
+(1) (2) (3) (4) (5)
+1. Financial Adviser One* (2019) General Central Level-13 in the pay Not applicable. and Chief Accounts *Subject to variation Service, Group 'A' matrix (Rs. 123100-Officer. dependent on Gazetted, Non- 215900). workload. Ministerial. Age-limit for direct Educational and other Whether age and Period of probation, if recruits. qualifications required for educational qualifications any. direct recruits. prescribed for direct recruits will apply in the case of promotees.
+(6) (7) (8) (9) Not applicable. Not applicable. Not applicable. Not applicable. Method of recruitment: In case of recruitment by promotion If a departmental Circumstances in whether by direct or deputation grades from which promotion which Union Public recruitment or by promotion or deputation to be made. committee exists, Service Commission promotion or by what is its is to be consulted in deputation/absorption and composition making recruitment. percentage of vacancies to be filled by various methods.
+(10) (11) (12) (13) Deputation/Promotion. Deputation/Promotion: Not applicable. Not applicable. Officer of the organised accounts cadre of the Central Government;
+(i) holding analogous posts on regular basis; or
+(ii) with five years regular service in the level-12 in the pay matrix (Rs. 78800-209200). Note 1: The Departmental Deputy Controller of Accounts in level-11 in the pay matrix (Rs. 67700-208700) with ten years of regular service in the grade is considered along with outsiders. If the Departmental candidate is selected for appointment to the post; it shall be treated as having been filled by promotion. Note 2: The period of deputation including period of deputation in another ex-cadre post held immediately preceding this appointment in the same or other organisation or Department of the Central Government shall not ordinarily exceed five years. Note 3: The maximum age-limit for appointment by deputation shall not exceed fifty-six years as on the closing date of receipt of application.
+(1) (2) (3) (4) (5)
+2. Deputy Controller One* (2019) General Central Level-11 in the pay Selection. of Accounts. *Subject to variation Service, Group 'A' matrix (Rs. 67700-in workload. Gazetted, Non- 208700). Ministerial.
+(6) (7) (8) (9) Not applicable. Not applicable. Not applicable. Two years
+(10) (11) (12) (13) Promotion, failing Promotion: Group 'A' Departmental Promotion Not applicable. which by Accounts Officer in level-7 in the pay Committee (for considering deputation. matrix (Rs. 44,900-142400) in any promotion) consisting of:-Bench of the Armed Forces Tribunal 1. Chairperson, Armed Forces with seven years regular service in the Tribunal —Chairperson; grade. 2. Judicial or Administrative Note: Where juniors who have Member Armed Forces Tribunal completed their qualifying or eligibility (Nominated by Chairperson, Armed service are being considered for Forces Tribunal) —Member; promotion, their seniors would also be 3. Financial Adviser and Chief considered provided they are not short Accounts Officer —Member. of the requisite qualifying or eligibility service by more than half of such Group 'A' Departmental qualifying or eligibility service or two Confirmation Committee (for years, whichever is less, and have considering confirmation) successfully completed probation consisting of:-period for promotion to the next higher 1. Chairperson, Armed Forces grade along with their juniors which Tribunal- —Chairperson; have already completed such qualifying 2. Judicial or Administrative or eligibility service. Member Armed Forces Tribunal Deputation: (Nominated by Chairperson, Armed Officer of the organised Accounts cadre Forces Tribunal) —Member; of the Central Government: 3. Financial Adviser and Chief
+(i) holding analogous posts on regular Accounts Officer —Member. basis; or
+(ii) with five years of regular service in level-10 in the pay matrix (Rs. 56100-177500). Note 1: The Departmental officers in the feeder grade who are in direct line of promotion, shall not be eligible for consideration for appointment on deputation. Similarly, a deputationist in the Armed Forces Tribunal shall not be eligible for consideration for appointment by promotion channel. Note 2: The period of deputation including period of deputation in another ex-cadre post held immediately preceding this appointment in the same or other organisation or Department of the Central Government shall not ordinarily exceed three years. Note 3: The maximum age-limit for appointment by deputation shall not exceed fifty-six years as on the closing date of receipt of application.
+(1) (2) (3) (4) (5)
+3. Accounts Officer. Two* (2019) General Central Level-7 in the pay Selection. *Subject to variation Service, Group 'B' matrix (Rs. 44900-dependent on Non-Gazetted, Non- 142400). workload. ministerial.
+(6) (7) (8) (9) Not applicable. Not applicable. Not applicable. Not applicable.
+(10) (11) (12) (13) Promotion. Promotion: Group 'B' Departmental Not applicable. Junior Accounts Officer in Promotion Committee (for any Bench of the Armed considering promotion) Forces Tribunal in the consisting of:-level-6 in the pay matrix 1. Judicial or (Rs. 35400-112400) with Administrative Member, five years of regular service Armed Forces Tribunal in the grade. (Nominated by Chairperson, Armed Forces Note: Where juniors who Tribunal) —Chairperson; have completed their 2. Principal Registrar, qualifying or eligibility Armed Forces Tribunal or service are being considered Registrar, Armed Forces for promotion, their seniors Tribunal — Member; would also be considered 3. Financial Adviser and provided they are not short Chief Accounts Officer or of the requisite qualifying Deputy Controller of or eligibility service by Accounts —Member. more than half of such qualifying or eligibility service or two years, whichever is less, and have successfully completed probation period for promotion to the next higher grade along with their juniors which have already completed such qualifying or eligibility service.
+(1) (2) (3) (4) (5)
+4. Junior Accounts Thirteen* (2019) General Central Level-6 in the pay Selection. Officer. *Subject to variation Service, Group 'B' matrix (Rs. 35400-in workload. Non-Gazetted, Non- 112400). Ministerial.
+(6) (7) (8) (9) Not applicable. Not applicable. Not applicable. Two years.
+(10) (11) (12) (13) Fifty per cent by 1. Promotion: Group 'B' Departmental Not applicable. promotion failing Junior Accountant in level 5 in the pay Promotion Committee (for which by deputation matrix (Rs. 29200-92300) with six years considering promotion) and fifty per cent by regular service in the grade. consisting of:-deputation. Note 1: Where juniors who have 1. Judicial or Administrative completed their qualifying or eligibility Member Armed Forces service are being considered for Tribunal (Nominated by promotion, their seniors would also be Chairperson, Armed Forces considered provided they are not short of Tribunal)–Chairperson; the requisite qualifying or eligibility 2. Principal Registrar or service by more than half of such Registrar - Member; qualifying or eligibility service or two 3. Financial Adviser and Chief years, whichever is less, and have Accounts Officer or Deputy successfully completed probation period Controller of Accounts -for promotion to the next higher grade Member. along with their juniors which have already completed such qualifying or Group 'B' Departmental eligibility service. Promotion Committee (for
+2. Deputation: considering confirmation) Officers under the Central Government: consisting of:-
+(a) (i) holding analogous posts on regular 1. Judicial or Administrative basis in the parent cadre or Department; Member, Armed Forces or Tribunal (Nominated by
+(ii) with six years service in the level-5 Chairperson, Armed Forces in the pay matrix (Rs. 29200-92300) Tribunal)–Chairperson; rendered after appointment thereto on 2. Principal Registrar or regular basis, and Registrar - Member;
+(b) who have undergone training in cash 3. Financial Adviser and Chief and accounts work in the Institute of Accounts Officer or Deputy Secretariat Training and Management or Controller Accounts -an equivalent course from a recognised Member. institute and having two years experience of cash accounts and budget work. Note 2: The Departmental officers in the feeder grade who are in direct line of promotion, shall not be eligible for consideration for appointment on deputation. Similarly, a deputationist in the Armed Forces Tribunal shall not be eligible for consideration for appointment by promotion. Note 3: The period of deputation including period of deputation in another ex-cadre post held immediately preceding this appointment in the same or other organisation or Department of the Central Government shall not ordinarily exceed three years. Note 4: The maximum age-limit for appointment by deputation shall not exceed fifty-six years as on the closing date of receipt of application.
+(1) (2) (3) (4) (5)
+5. Junior Eleven* (2019) General Central Level-5 in the pay Not applicable. Accountant. *Subject to variation Service, Group 'C' matrix (Rs. 29200-dependent on Non Gazetted, Non- 92300). workload). Ministerial.
+(6) (7) (8) (9) Twenty-five years. Bachelor's degree Not Two years. Note 1: Relaxable for Government servantsupto forty years in from a recognised applicable. case of general candidates and forty-five years in case of University. candidates belonging to the Scheduled Castes or the Schedules Tribes in accordance with the instructions or orders issued by the Central Government. Note 2: The crucial date for determining the age-limit shall be the closing date for receipt of applications from candidates and not the closing date prescribed for those in Assam, Meghalaya, Arunachal Pradesh, Mizoram, Manipur, Nagaland, Tripura, Sikkim, Ladakh Division of Jammu and Kashmir State, Lahaul and Spiti district and Pangi Sub Division of Chamba district of Himachal Pradesh, Andaman and Nicobar Islands and Lakshadweep.
+(10) (11) (12) (13) By direct recruitment. Not Group 'C' Departmental Not Note: Vacancies caused by the incumbent being applicable. Promotion Committee (for applicable. away on deputation or long illness or study leave or considering confirmation) under other circumstances for duration of one year or consisting of:-more may be filled on deputation or long illness or 1. Financial Adviser and Chief study leave or under other circumstances for duration Accounts Officer —Chairman; of one year or more may be filled on deputation basis 2. Joint Registrar —Member; from Central Government: 3. Deputy Registrar or Assistant
+(a) (i) holding analogous posts on regular basis; or Registrar —Member.
+(ii) with five years regular service in posts in the level-4 in the pay matrix (Rs. 25500-81100); and
+(b) possessing the qualifications and experience prescribed for direct recruits under column (7). F. No. 4(1)/2010-D(AFTC) M. SUBBARAYAN, Jt. Secy.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

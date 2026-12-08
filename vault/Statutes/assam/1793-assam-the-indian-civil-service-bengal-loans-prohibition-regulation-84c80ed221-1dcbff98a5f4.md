@@ -1,0 +1,26 @@
+---
+id: "in:source:cpt:1793-assam-the-indian-civil-service-bengal-loans-prohibition-regulation:1dcbff98a5f4"
+source_id: "1793-assam-the-indian-civil-service-bengal-loans-prohibition-regulation"
+title: "The INDIAN CIVIL SERVICE (BENGAL) LOANS PROHIBITION REGULATION, 1793 (Assam)"
+jurisdiction: "Assam"
+kind: "act"
+year: 1793
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "1dcbff98a5f44a02da8351e4bf5d6d4acb7e4414e9154ea71349dc36c267bf75"
+verification: "unverified_cleaned_transcription"
+---
+
+# The INDIAN CIVIL SERVICE (BENGAL) LOANS PROHIBITION REGULATION, 1793 (Assam)
+
+The INDIAN CIVIL SERVICE (BENGAL) LOANS PROHIBITION REGULATION, 1793 (Assam)
+Act No. 38 of 1793
+
+TIENGAL REGULATION 38 oF 1793 BITION REGULATI<.:N. 1793' (1st May, 7 93) Regulation for rc-emu.:ting-, with moclifica tions, such part of tlw Rule passed on the 27th June, 1'787, as prohibits coveuantcd Civi l Servants of the jGovernmentY employed iu the adrninistra tiou of justice or the colkction of the public reve nue lending money to:tamindars, independent Talukdars or other actual proprietors of lands or dependent Talukdar.s or farmers of land holding farms immediately of Government, or the under-farmers or raiyats of the several des criptions of proprietors and farm~:" or land * *' 1793: Ben. Reg.ll.J NHERITANCE 35 If there shall be three or more sharers, and any two or more of thrm shall he desirous of holding their shares as a joint undividr-d c>state, thr-y shall be permitted to kct-p their shares unitt"d accordingly.
+4. * " if any one or more of such sharers shall apply to Shares held ha\<e the separate possession of his or their share or shares, the separate proportion of the public jama charged upon the whole estate how assen· which is to be assessed upon such sha t c or shares is to be adjusted ed. according to the rules prescri bed in section 10, Regulation l, 1793 • If the estate is held khas or let in farm, the provisions con tained in section ll, Regulation l, 1793, rt"~arding estates so circumstanced which may be divided, will be applicable to it.
+5. Nothing contaiued in this Rcgulattoa is to be construed Savin~ of tn * * (~)prohibit any actual proprietor of land brqucathing or bequest and transfering by will, ot Ly a declaration in v.riting, or ve bally, tran•f~rs. rithC"r prior or subscCJuent to the- 1st July, 1794·, his or her lauded estate entire to his or her eldest son or next hrir, or other son or heir in exclusion of all other sous or heirs, or to any p<T$On or or pcr~ons, or two or more of his or her heirs, in exclusion all othc·r persons or heirs, in the prc.portions, and w,c held in the manner, which:,uch propt i<"Lor may think pruper: r Provided that the beqm·st or transfer be not rt?pugnant to a an\ (laws for the time being in Jorcc), " nor contrary to the H indu c or ~vlulaammadan law; and that the bequest or transfer, whether :vt made hy a will or other writing, or verbally, be authenticated by ot made before, such witnesse:,, and in such mannc>r, as those *'· laws'" * rt·spectively do or may require f .r ~ IC ' fhe Bengal Pnmanent Selllement Regulation, \ • It is printed an. Portions of~s. and, which wete r~peal<'d by the Rep.-aling Act, (X\' I of ), with rh.- effect of running the two sccuons into one have been emitted. for • Substituted b} the A.O. Jor the words "Regulations that have bern \II or may be passed b} the Governor (;;eneral in Council". eg.:n~. 1793: Ben. Reg.3H.J L oANS l'~toHIBIIION~:.s7 tcwuue, i ord( r to g uard ag,tinst the abuse~ th<lt the power~ w;th which thPv W<'rc inwst<'d would ha,,. ena >lcd thent tu J>Lll Lise This rule was incorporated with tht· ju.l ic:al Rcgulattom pasBcd on the 5th.July. l 7B l,.tnrl h:<\ sinrf' cuntin.11·cl in torct'. 1ons, * * *I unc, tts of !'he R 11les abovc-mcnti01wd:• re het chy ••·-rnac!l'd with stra mOt I tfi.:atitms. eve dent • •.\Tid thc \!.ststant~, or •>'lwr oflwers, bcin•, C••Vt'rt.trtll'd,....n:,,ut~ pm land land dar or unci '1-f'tr un H I,li>·at, or tlw.r.url'tie~;.t td,d such ioam of l.tud. ""! ( : u t of'j udi<'attll'l', itish 1pln J-6 L l~uroptrmr j)l).rressillf! Iandi <'ble lo be dij/JfiHe,~·srd; Htlrfl/h'rm; entH' morl~llf!~, 1101 to hm·~ jiOHeiSioll rif !rwd; land ftetd by l~mnpwnt to he mtaMrrd, tlllllilal l'allllf. /If!! lmd hd I In 1\'urof!tatH to bt •~111 lo . Ill· Buarrt •1 Rtl•enur. I N1p b; tlu R~/Jtalill.~ Act /l:(,IJ (lJ vj liJbiJ). lll<' J. Portion nl s. I which was rcpnll'<l hy th \m<'ncliu~;.\ ct, IR91 (XII ul J8'JI), is omiurd. (X\'1 ol 187\l, ar~ umitttd. Jan·d ctif''• l'hc words "tl•".fud~rs '" d" Pr<~\tllrlal l:uurls o!'.\ •)Jl<"al:~ncltllt rept'~l·~l hy the RI'(Wa l111, \<;~, IH74 (\. \ I uf IIIH), a<e <.milled. ndc:-1 1 u 9 y 3 7,.tlld "Cr •wn":1g:~in h;u been mb<ltlltl d hy the ~>urd ''Governmc t." A.O. l95H. r,.:IC1 In Ass.<m, '}Itt· Deputy Com.rua~.on~'r. "* • • !'he worth "lt:wc t.e~rt mtd opp,, lion H• tltr rt·p~.t'l'd pro-.\ c.t hibitions <•I Ctt.'ffllltl nt ur wh cIt "hi,,, •-<rc P'',d('d J.y tlte.\IUending i\ll, I'JO, (I ol ICJ1131,.r, otulttnl.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "documents_written": 10458,
+    "rows_seen": 169340,
+    "skipped_constitution": 2,
+    "skipped_general": 70552,
+    "skipped_judgment": 77870,
+    "training_copies_skipped": 10458,
+    "written_act": 7441,
+    "written_reference": 3,
+    "written_repealed": 145,
+    "written_rules": 2869
+  },
+  "limited": false,
+  "revision": "9f9bf098860aa524d23b03fa7ea11ec5132eee9a",
+  "source": "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+}

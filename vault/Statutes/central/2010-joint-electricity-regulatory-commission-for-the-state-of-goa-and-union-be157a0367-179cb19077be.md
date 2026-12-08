@@ -1,0 +1,27 @@
+---
+id: "in:source:cpt:2010-joint-electricity-regulatory-commission-for-the-state-of-goa-and-union:179cb19077be"
+source_id: "2010-joint-electricity-regulatory-commission-for-the-state-of-goa-and-union"
+title: "Joint Electricity Regulatory Commission for the State of Goa and Union Territories (Preparation of Annual Report), Rules, 2010"
+jurisdiction: "Central"
+kind: "rules"
+year: 2010
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "179cb19077be482a20396656c981a7af554e959cfb01393d7b5b46f8e9728190"
+verification: "unverified_cleaned_transcription"
+---
+
+# Joint Electricity Regulatory Commission for the State of Goa and Union Territories (Preparation of Annual Report), Rules, 2010
+
+Joint Electricity Regulatory Commission for the State of Goa and Union Territories (Preparation of Annual Report), Rules, 2010
+
+# Gszetk Uh,e o;f Srldio xtrtmnurr cFrtr.+t,-il+i!o rrtrRt!-h d (€r), rFgiqttifrFtusq*ft*nmtr *ftqft.2 d + qlft, ftM rqil 6m.iCg qrdr Brd a (2) Words ad cxpresslonr ulad ad mt dcfin€d itl I crff t+,61 rM rrnr v{ wqn qI( * *( rfi thra rolos hn &fuod itr tha Elccficiry Li, 2003, shsll i *'tq trtn qh qt,r ti cr$ rB vwrtafq rR *f 6i tavo tho mconings rcspc.tivety a&rlgnod b lhcm in thar i Actt *ifut'+f utq.n, qsfr. ltcp.rrtior ofAlrotl Rcporf{ ) Bvcry par, I (frGsid) ttc robt Csl''riission 6rll prcpac rn A!$rl Rlport tivtrg ! r su@ry of itr activitics durilg drc Flrious ycsr l I rig'F ilqh S lrfr tqtd qr nsq comonciq tom thc lst day of April lo tb! 3lst d8y of i t. frcr{ aEtlfillc Mair,h of tho following yc ir rbc for,ln ?aci6cd in &c qrcltr 6I r (2) Ttc Amud tupqt shall glvc a uauat of thc I 1 fqm frd{sr aciviticr during thc prcvious ffnmcial Fr, crntaiDiD& I 4 Iir q{ i@di4- i l i rfiilf I dt{ qril Ei <fiR 6d crd qr+q d (a) s ststrmcot of toals ad objcdt !s of the JoiDt I i slfrfdd CEEissioD; ! 6 zllkrFil+ r $si dR t€( *krs * fdtrd (b) b u e tr c u kg a r l o E un rg d ee of c s l e a t u s fo e r ( v a a ) r l t o o u g s d d a iv w it i i t l h s a h b r 6 lc c f I * agw ftfmrrrfrotan cftqn rwi:w of actual pcrfomrnc€ dh rcftrenc. io z. srffi q{ * 6r{+d{r r thot targets and iDcluding i Friculsr I repon I rrr.d 4?/4/2010-qR lt rcR on thc numbcr of c.s!s filcd bcfor the Joint Cmnissiol during tbe yet r, mbcr of cascs I Ilrq tql(, f{t{r dilpo6cd ot titDs tlkan !o di+@ of6e calrs i MINtr'IRY OF TOWER snd number ofcaros pcndh& J rd,IFTCAIION (G) hportEt addiaioDs o, c.hmgrc h 6c I Net Ddbi thc 2l st Juoc, 0 rcgulations of the Joilt Commbin; G.S.R S25(E!-Whrrcas lhr St !e Govcmmctrt of (d) frDcioning ofthc Stltc Advilay Committoca i Goa, prior to its joiniDg the Joiot Electicity Rcgulatory aod other consultation with tho lakcholdon; Commigsion for Utrion Territorics co6titutcd vide (G) ero& of itrDortant pmrt€rs ch s capitd I notifio*ion S.O.643(D dedthc2td M8y,2005, has agoed cosl, cost of cl?ctricity, nor invcstmcnt, i to the sEuc.i rc ofthc said Cornmiseioa aod bas authorized cEcicncy gdos; I Gov€tm€ot of India l,o take all neccssary actioo uld€f (I) nubcr aad dctails of cosos in rtici orders or I Scction t oftbc Elodi;tyAa, ( of2003 ); rcgulatiors of thc Conmirsion xrc challeogod I Aod wtcrers vide lotificstion S. O. 1271(E) dated in Colts or Appcllat! TriburEhd the outcomc I &e 30lh May, 200t lh€ C€Dtal Gov€flEr.Dl has sDcnded of ruch cases; ! (lc said notificatio dacd the 2!d May, 2005 facilit8ting G) r$olution of disputcs includi the disputc! I thr St !c ofcoa to job tho said Joint Commissioa; p€oding at Sc (,d of tho F!r. I Now, lhcrcforc, in cxorcis€ ofpow.rs coDfEnod by - OubEl&llor of Atroml Rcport-The copi of I Section ad clauro (f ofsb-soction ( ) of Set*ion I thc atrnu8l rcport shall bc forwardcd by thc Joint I ofbe Eleotricity Ad,2!03, tte CaEsl Go\,lrrntot h€tcby CoEmislioo to thc CcDtral Govcrnn atd b tbs matesthc followiag rulcr nanclY:- Govcmmaots of P8rticipati SEtc/Unic Tcnilories by I l. Sort tlltc md coonaceocot - ( I ) Th€sc rul€s thc cad of I may bc calhd lhc Joint Ebcticity Rcgulstffy commissiotr Ocobcr csrb ycar. sgnJlr I I for tte $ac ofGoa rod Unkn Tcrritorics (Prcprarion of I Arlnud Report) Rulcr, 2010. (soe rute i
+(2) Tbsy shall com into force fiom thc date of FORM OF AIINUAL REFORTOtrTflE JOINT I publicstion ir thc OfEcial GazrtE. cottMtrsK)N I I . I)cfhffioor {l ) In tbfsa rules, uDbss the cootcxt l. Itc Cootrtissiotr io Brirf I othorwbc requir€s, 2 Thc Maodate ofthc Corurbsin.
+(r) 'Act' rlrro! the ElcctricityAqt 2001i 3. Missioo Stata.nt I I
+4. The Yesr iD RrtocpccL O) 'Joint CoDmissio!' meals the Jobt Etect city 5. Amurl Accourts oflbc ComEirsion Shq\Ying Reguldory Cootnisiou for thc Stdc ofcos trd Rcccipts atrd E)qesdiffe. I U of n t io ho o A Tc c n t itories; constimted ud€r Section 6 o B l r r o tc a o f m its c to o f C R o E n g s u u l m at e o E ry m Pr d o c D a G t! y i r n lo T pm er e m n s t o o f f I I I
+(c) 'Participaing States'm€ans the State ofcog Scctor. I aDd ttc UDion Tcrritori; 7 work Plan for lhc Ycar Ahcad. i I (Q'schedulc' nooslhr SchcdulcEucxcdtothes€ F, No 4?/120lGR&Rl PRANAY KMA& DiFc.r Prid.{t by th. Msrglr, Goec'n n.dt of hdir Pt!,., Rbs Ro.A Mry{ud Ncw Dclhil t00d{ ,ld Publilb.d by dIG Cotrfollfi of Pouicdi,6' Hhi-l l0oj4' I
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

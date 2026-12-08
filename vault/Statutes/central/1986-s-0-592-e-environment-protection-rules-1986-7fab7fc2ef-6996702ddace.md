@@ -1,0 +1,30 @@
+---
+id: "in:source:cpt:1986-s-0-592-e-environment-protection-rules-1986:6996702ddace"
+source_id: "1986-s-0-592-e-environment-protection-rules-1986"
+title: "S.0. 592(E)- Environment (Protection) Rules, 1986,"
+jurisdiction: "Central"
+kind: "rules"
+year: 1986
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "6996702ddacec229fe1790a2762c07b92aa900f98461c0976b3f697c04604321"
+verification: "unverified_cleaned_transcription"
+---
+
+# S.0. 592(E)- Environment (Protection) Rules, 1986,
+
+S.0. 592(E)- Environment (Protection) Rules, 1986,
+
+REGD.NO.D.L-33004%9 NRd = of andta he Gazette
+D(TRAORDNARY WA, 592 — iy IRFK, TR (er) foram, 1986 % TR 10 & g ufsa e (3ieion) JaTET, 1986 (198T 629 ) & gr 12 @ 3vER (1) F €8 (W) 3R GR3 GRT et el @) G e gY, HRd WER & wafer ik & e oly rmqa:n i RIS o T fagr o, # 22| (1) 5t doeao R @ 7 oa7fw/3, gdva e, frw | (2) A o deR I £03.2013 g, = eetdoet, Ea<mae - | (3) A 0 WA HAR A, 500013 (31T%T W) 50 T 0 o ad, | (1) MS0 R WRilG v we, sEE Prsa| (2) sfo (i) SR s €.03.2013 TR ¥ YR, TPyRT IeH g (3) 7 whaR to F.03.2018 gt - 800014 (FER) G / Lo T @
+B) T Q) 108 IRRY GENIG veer oiedn (1) 9t ¥Nad Rig | Aae, wift w § - 126, | (2) S ow s %.03.2013, i Wt - 7, guRgue o, | (s) s i wed) to T - 160055 (d57a) 7032018 ki) BT | (2) A 3e@rer wcais B -03-5)013 wofeo, w - e, 5| (3) S e R.03, 2018 Hd 2, War - 1 GRS gsivga | wRar, mE gEed e | WSREE 201000 (3 L uer) i } 31 WRR &, Temer fewror. TT SR WReT& oz, IRTEROT ¥ e DL 1174 (31), qRIE 18 e, 2007 24 SIRIAY, 2007, LML (39), AN 9 Swa, 2008, BT A28 (31), <t 4 ard 2008, wram a65(31) ke 1 3teT, 2008, BT HT 1894 (31) e 31 Sjeng, 2008, w 2728(31) Al 25 FdaR, 2008, 13T, 1356(3) NG 27 T, 2009, HLIM1802 (31) i 2o, sfetls, 2009 s3I 2399 (31) ciidleg 18 R, 2009 1.3, 3122 (31) e 7 iR, 2009 @731 3103 (31} ardier 7 fadie 2000 3R SLI 142 (H) AR 21 576D 2010 $1.37.619 (@), amg 19 wd 2010 1301662 (31) adie 13 HETE, 2010, H1.3M.2390(3) AT 30 Rdfax, 2010, &1.37. 2904 (31) 1Ry 8 Fadier 2010, ®r.31. 181
+(1), endves 28 s, 2011, Bramese (ar), At 5 e, 2011, Lamisas G31), Al 6 B O BI85 (37), il 28 FEE, 2011 FAT. 2600(31) eried 2o G 2011 AT 1150 (31) LI 2850 (3) AR 7 RiaR, 2012 gR1 geemerad <dees fow i | 188 3(ii) | ARE % @ SR. 3
+MINISTRY OF ENVIRONMENT AND FORESTS
+NOTIFICATION New Delhi, the 8th March, 2013
+8. 0. 592(E).— In exercise of the powers conferred by clause (b) of sub-section (1) of section 12 and section 13 of the Environment (Protection) Act, 1986 (29 of 1986) read with .ollowmg further amendments in the notification of the Government of India in the Ministry of Environment and Forests, number S.0. 1174(E), dated the 18" July, 2007, namely:-In the Tabie appended to the said notification,-
+(a) for scrial numbers 23 and 50 and the entries refating thereto, the following serial numbers and entries shall respectively be substituted, namely -> @1 M # / 2 s - 2- V 6 I 4 T 7 R / O A /3 L, A BS 3 rd Floor, { (2 y ) M M r r.. C K H. Ve N n a k r a a t s e i s m h h w a a r R ao R eddy ¢.03.2013 Shivam Road,New Nallakunta | (3) Mr. k. Satish Kumar to #.03. 2018 Hyderabad - 500013. (Andhra Pradesh) M 1% / s Fl S o h o i r v, a R T a e j s h t a n H s o u N s i e k, e tan - ( (2 ) ) D D r r.. S (M h r ‘ s i. v ) b es S w h a r r e r y P a r s as e a e d Prasad €.03.2013 Near Canal, Rukunpura (3) Mr. Rajeev Kumar ¥.03. o 2018 l Bailey Road, Patna-800 014 " (Bihar) 1L I % entries shall be inserted, namely:-1) @ Q) @) B “106 M/s Chandigarh Pollution (1) Mr. Sital Singh 1 $©.03.2013 Testing Laboratory, Piot No. | (2) Mrs. Rashmi Bansai to Arca, Mohali -160055. (Punjab) 107 M/s EMTRC Laboratory, | (1) Dr. Jayanta Kumar Moitra. EMTRC Consultants Pvt. Ltd., (2) Mr, Ratnesh Kotiyal.03.2013 R 66, Road No.2, Phase-1, (3) Mr. Mukesh Kumar to; F-. " Ghaziabad — 201009 (Uttar Pradesh), N F- No. Q. 15018/7/2003-CPw) Dr. RASHID HASAN, Adviser 117 T 4 h e (E p ) r, in d ci a p t a e l d n t o h t e i fi 1 c 8 a " t io J n u ly, w as 2 00 p 7 u bl a i n s d hed s ubs in e q t u h e e nt G l a y z ett a e m en of d e I d n dia v, i de Ex n t o r t a i o fi r c d a i t n i a o r n y n v u i m d b e er n s u mb S. e 0 r. $ A d p. a r t 0 i e., d 1 35 ( 2 E 9 6 0 ) " ( 0, 8 E, ) J d a a n t $ d u e. a a d 0 t r e. y d 1, 8 th 9 e t 4 2 h ( 0 e E 0 ) 8 2, " 7" d S a S e t 5 p. e M t 0 d a e. y 4 m, 2 b t 8 h e ( e r 2 E, 0 ) 0, 3 9 1, % da J t u S, e l. d y 0,. $ 2 1. t 0 8 h 0 0 e. 8 2, ( 4 E ) " ( S E. ) d 0 M, a a. t r 2 e c 7 d d h 2 a, 8 t ( t e h E d e 2 ) 0 0 t 2 8 h d 2, e a n t d e S d. " J 0 u l. t y h N Q, e o c t. o 2 8 2 b 0 6 5 e 0 5 r 9 (, F ) a N n o d v d e a m, t $ b e. d e 0 S r.. 2, t 3. h 9 e 9 2 ( ( 0 E E 0 1 ) 8 ) 1,,, 1 M d d a a a t r t e c e d h d, t th h 2 e e 0 10, 7 1 " 8 " D S S e. e 0 c p. e t 1 e m 6 m b 6 b e 2 e r ( r, E, ) 2 2 0 d 0 0 a 0 9 t 9, e, d t S h S. e 5 0.. 0 1 N. o 3 3. 1 1 2 4 J 2 u ( 2 l E ( y ) E,, ) 2, 0 1 d 0 a d, t a e t d e 5 d. 0 t. h t e 2 h 3 e 9 7 0 " ( 2 E 1 ) *, D ec J d e a a m n t u b e a d e r r y,, t h e 2 2 0 0 3 0 1 0 9 " 0, S a e n S p d. t 0 e. m S 6 b. 1 e 0 9. r ( 3 E, ) 1, 2 3 2 ( 0 E 1 1 ) 0 9,, * 2 6 5 8 9. " 2 0 (. F 2 ) J 9, u 0 l 4 y ( d, k a 2 ) t 0, e 1 d 1 da t 5 h t. e e 0 d. 2 57 6 t 0 h 9 e Apr ( 8 i E " l ), d 2 D a 0 t e 1 e c 1 d e, m b t e h $ e r., 0. 2 1 2 5 n 2 3 d 0 7 1 ( 0 E N, ) o, v em S d b. a e 0 t. r e 1, d 8 1( t 2 E h 0 ) e 1, 1, 6 % d a $ t. J e u 0 d l. y 2, 6 t 4 2 h 0 e 11 ( E 2 ) 8, ", d S a. t 0 J e. a d n 1 u 7 a 5 t r 4 h y ( e, F ) 1, 3 2 01 d F 1 a e, t b e r d u a S r. t y 0 h,. e 2012, S.0.1150(E), dated the 22nd May, 2012, 5.0.2039(E), dated the 5™ September, 2012, 5.0, 2802(E) dated the 27" November, 2012 and S.0. 2850(E), dated the 7" December, 2012 Printed by the Manager, Government of India Press, Ring Road. Mayapuri, New Delhi-110064 b L8 1 L ——rr—— e fea i g
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

@@ -1,0 +1,25 @@
+---
+id: "in:source:cpt:1896-assam-the-chin-hills-regulation:2d10b73b7c36"
+source_id: "1896-assam-the-chin-hills-regulation"
+title: "The CHIN HILLS REGULATION, 1896 (Assam)"
+jurisdiction: "Assam"
+kind: "act"
+year: 1896
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "2d10b73b7c36061033c108970d1b0027eca113af4c3bc3c37c248b797e6079d7"
+verification: "unverified_cleaned_transcription"
+---
+
+# The CHIN HILLS REGULATION, 1896 (Assam)
+
+The CHIN HILLS REGULATION, 1896 (Assam)
+Act No. 5 of 1896
+
+268 CmN HrLU 11M:...... REGULATIO:-;:-;".V OF 1896' 13/h.4..,...,11196. or Where the Superintendent or the Deputy Commitli..er I. (..... any area lpocified in the Schedule is..timed that the preseeee of n.) any penon not being a native of such area il injurious to the peace or good administration of the area, he may, for r<:aIOllI to be recorded in writing, order such penon to leave the area within a given time. Whoever. not being a native of any such area, dilob<:yo atl J, s.. order under clause J, may, on conviction by a Magistrate, be U.) punished witb imprisonment for a term which may extend to lis months, or "ith fine which may extend to Rs.l,OOO, or with both. !Taxes shall be levied on residents, permanent or temporary, S. houses, clans, and villages at such rates and in such manner..J,. subject to such exemptions as the State Government)' may prescribe, Exp14natiolr.-'Tu ' in thio section includes land revenue, as well as any cess, toll, rate, duty or fee. , Printed. Bu...... Cede, Ed. 191i,:':p"-.-=2;:U;'.;';::;Stc"""t"'i=Oll.l':2;;2", 'S"':.-'':'SO"(;;s;')"..,..:-.d"".".="o"l the Rc:gulation in the ~,uic'ed aDd modified form here let out haft! heeD eateeded to the Xcrtb C&chAr 'ubdiviJ:oo uf the Cachu ()f)W the United ~ilr.ir and Sorel Cachar HillJ) dis trict. tilt Caro Hills, the Kwi end JaiDtia Hill. (cxcludinJ( the ~funicipaJiryand C'Ulllltlmnlt of ShiUooR whrre ICCtioa :ss only Wi. been nrendt'd). the Xaga Hill., the. fikir Hil1l tract. in &he ~OW'ROOI and Siluear dittri('t, (DOW the Uaited Mikir and XOI'1h Cedar Hilla) aDd the Lushai Hil!a discricr, I• • 'orification No. 7M.P.• dated 9th Ocecbee 1911, the treeeknown.. Atoifllll P,imi area which now fOnN part ( tbe Nap Hills district. u, Xotification Xc:60 j...'t..P.• dated Slat May 1926 j tbe area addtd to the Xlga Hills di..rict by •·od6c:atinD No.649t..A.P. dated 13rd ~O'"'C'mbcT 1927. Iff N'otifieadrA Nu. 229.A.P•• da ted 16th January 1921; to the Sadiya. the Balipara and tbe I..akb..ita.pur Ff'ODtkr Tracm,.. ~otific:atioo.~o.j..A.P., datedltJth AUg'lut 1926; to the tracU added tbe Sadiya and the Balipara Froatitr Tnctl by 19n._ Soti5catiom. ·0. 728o..\.P••nd No.7!1!..A.P., dated 8th December •·Oii.C"ation No.SOu-.A,P " dared 24th Ja.nualY J925, to die tract tramierrcd to the Balipara Frontier Tract by::'IJotiiiution ~o..' ·A.P., da ted 26th February 1931, '" Notlfic:ati 'Il Xo.H7%.-A.P., dated 10th F~bnw-y J931; to the tract trlllDafcrred to the Lakhimrur Prcarler Tract by NolUieatiOl1 No.S16s..A,P" dateo'i 12th.\ uguat 19%9. ' N'otibtion Xo.2850...".P., dated 16th '\1"",119:8 u IlDlCDdcd by Xotik.tiun •·o.S766-A.P., dated ISth August 1929; to the &t'l"'& addedto the Luthu. Hilla district br G<..VerDmcnt of 10m Notificati<'D Xo.US·X, dated, oth Jol119'I, '"' Notification No.52S'.A.P,' dated 26fh I u~t 1931; • to the uBbi~ar Xamsang Area" in the Saga Hilll, tid.; Notifieatioa No.9S69-A.P., dated:81h December 19!5 to the area indudtd in tbe 8alipara Frentier Tract by Notific.atioa ~o."j"'''.P., dated 2nd:\"O\'~mber 1936, rill. Notification ~o. -...P., dated 200 !\O\-eml ee 1 I'. Section 33 of th....egulatioa in the modified (orm here ad out wu extended to the Lwbai Hills district. the Garo li ina district. the Nap HilJI diJrriet. the Khau and.J.inti. RiBs district (former British porti.onl ocly)' the s.diya FrOQ ier Tract, thr Balipara Frontier Tract, the I..akhimput Froatier Tract, the North Cachar Hills (in d.e Carhar ditriet)...d the lofil:ir HUb Tract. (in the....·owgong ADd Sibu~ diltrietl-.' Notification So 219M.P., dated the D rh Mart:h US! (oj.. ~I.n..! of Local Rules...d Orden, n. Vol. I 5ubltituted by A.O. 1950for"Provincial G",crnmentU which w.. NhIti.. luted by the.... 0.. IU7 for " 1., G." 19' 1 • • •.. e Sti.en(Ssta..(I<):-. undeTr hcelauS""taJt.e Govern ment I may revise any order pa.,s 2 e 6 d 9 k. "(s...I)«- any cNivoiloorrdecrrimmaindael uCnOdUerrt.clause shall be called in question in
+SCHEDULE The North Cachar, ubdividon of the Cachar diSlricl, the Gam Hill., Khasi and aintia Hill., the Dibrugarh Frontier Tract in the Lakhimpur district, the Nag Hill., the Milcir Hill. a Htrailcl.tsdiinstrtihcet.Nowgong and Sibsagar di.tricl. and the Lushai
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

@@ -1,0 +1,50 @@
+---
+id: "in:source:cpt:2003-the-national-highways-tribunal-procedure-for-appointment-as-presiding:d03dc31f0216"
+source_id: "2003-the-national-highways-tribunal-procedure-for-appointment-as-presiding"
+title: "The national Highways Tribunal ( procedure for appointment as presiding officer of the Tribunal) Rules, 2003."
+jurisdiction: "Central"
+kind: "rules"
+year: 2003
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "d03dc31f02162a6606e6f305b62de5b59d99ab6528b93b1cc1a7184931852f4e"
+verification: "unverified_cleaned_transcription"
+---
+
+# The national Highways Tribunal ( procedure for appointment as presiding officer of the Tribunal) Rules, 2003.
+
+The national Highways Tribunal ( procedure for appointment as presiding officer of the Tribunal) Rules, 2003.
+
+: d h l o f ~he <6a~ette ~ridia
+EXIRAO RDINARY 'll1'T II-~ - ' -~ (i) PARTII-Section -Su~tion (i) Ylf'i411( ~ Y411!11d PUBLISHED BY AUfHORITY li. 553 ~ ~.;;~. """""' 12, 2003fllilffiq; 21, 1925 No. 553 NEW DELHI, WEDNESDAY, NOVEMBERI2, 2003/KARTIKA 21,1925 ~ qf(qjpj ~ (i\11111•1 4511Cii<l • 31fl.l~-q'11 ~~. 12 ~. 2003 ~ l!T.llil.f.r. 883( or).- ~ ~i\il'11'1 31~"'~"' (31~"'~"' 4iolflt'1 ~ WI 1'i f.'I<Ifcf<J ~ ~ f.lw:r, 2003 '1m f.'l"'l~ftld "Ci>T mW!, ~ ~l\il'11'1 ~ (~ 3fR <lldi<Hd) <it~Pi<l'1, 2002 (2003 "Ci>T 13) q\l ~50 q\l ~ (1) m q\l 3N~. 'lffi<l ~. 3l'<~lttl'<'"l. 'l1T'T 2. 3, ~ (i), ~ 8 3Jlffil, 2003 1'i 'lffi<l "ffi<t>R ~ ~ 3fR ~l\il'11•1 4':'41C1<l CIIT <it~i'il'il tto WO"C!>TOf.rO 645(3T), ~ 8 3Jlffil, 2003 &RT l'!Ci>l~ld fimrr 1f<lT ~. ~ ~ wfr Cllfcf<lll "fr, ~ ~ J'l'lnfur ~ q\l ~ eft, \RI mW "fr, ~ 'lffi<l "i;f ffi ~ q\l <Mil'IC!>I~Id 3l~iil'11 q\l ~ \jfi <jf q;) ~ CfRf ~ ~ ~. -aTtr ~ q\l 3lCIRr CIIT ~ "fr ~ 3!Taltf m ~ 3Wif.rn ~ ~ ~; 3fR ~ mW! f.'l<r:IT ~ 1'i "i;f ffi 3l ~iii 'II 1'i f<l Pi~«: 3lCIRr ~ ~ C2!fcffi "fr ~ 3TT&fq 3fR ~ ~ "'1Ift ~ e); 3Td:, 3T&", ~ mcPR; ~ ~1\il'li'\ f.r<t?rur (~ 3fR <lldi<lld) 3l~Pi<l'1, 2002 (2003 "Ci>T 13) q\l ~50 q\l ~ (1) &RT mRr ~lfif<141 "Ci>T w:rTr ~ ~. t.:-R"'l~ftla f.lw:r "if'1Tifi ~ 3332 Gll2003 (I) 1HE GAZETTE OF INDIA: EXTRAORDINARY PART ll-8EC. 3(i} . ~ "fi1'! 3iR ~- ( ) ~ f.rlri:i't CfiT ~ "fi1'! XI$ '11\Jf'lll\ f~q)'(OI (~ <f; Qlol~'l:;J~4>1~ <f; "ffi' Ti Ptgffl'a <f; ~ 'Sifllxll) ~. 2003 ~ I (Cfi) "arRIPt<1'1" ~ XI$ '11\Jf'li'\ ~ (1ff 31'R <11dl<11d) arRrPr<1'1, 2002 (2003 CfiT 13) ~ ~; e'T) ''~lol~1 ~, ~ ~ cfft am 6 cfft ~ (1) <f; am ~ <f; ~~ldJ~ ~ <f; "ffi' Ti ~ C2lfcffi ~ ~; (?)
+3. Ylo!<i ~ cfft Pr;gfcfd cfft ~- (1) cllol'«~i'f 31~4>1~ <f; lfG l!'l" ~ <f; ~ ~ ~ fiiC'I<r>'l ffi rmfi ~ Tm'1' ~ 5'Jlfi-
+(i) ~( <f; 'jw. "'J111'jf<\ ilRT -<1m 11'1Pt~~ld 'llffi <f; \'li<ld'l "41111<'111
+(iii) 'llffi XWliR <f; fctfu 3l'R "' l<T ~ (~ qmf ~) CfiT 'flfuq" "." """.. ~;
+(3) TnR ~ <f; <fi~· -GT ~ ~ ~ 3l<1l&l ~ ~ ~ ~ <fft ~ ~ ~ ~ ~ ~- ~ ~ ~- ~ ~ &_ & ~ ~ ~ ~ ~ ~ r ! 1 & t: ~~!· 1fi~J ~ii Jij~il.,;;~-tfig ~~1& ! f t w;J i~>*i ~ ~~ ~~.d ~~! ~i!!j~d ~t!!1i~! i t; !w!f t:1;1 ~d ~~ ! } i ! i 1& f !.. % & 1HE GAZETTE OF INDIA: EXIRAORDINARY PART II -SEc. 3(i)j ~ (f.!nrii 7 ~) w ct ~ SW ~ 'I!Ci!if.'tt:al ~ ~RI$111 C~R<~T W~ Cllt ~ <'r<rr ~ fcll "4 <l a '<f ~ ct ~ l) m ~ Cf) J)l<il1'!4<1l &R- ~ at<f,CfRU! ~. 3Jll'fi ~ <trrmrr. $A" 3fR ~ ~ 'l <f m '<m. ~ m ~ ct f.Rr ~ ~ I" ~.........•... cl1al'1€ '1 ~ Cf>T "'1llf ~ (f.!nrii 7 ~) w ct "if,............ (cl1alfl~H ~ q;r "'1llf) cl1a1'<f\'1 ~ ~ l) w f.'!'J'Ff SW ~ xiCi!if.'tt:al ~ ~RI$111 C~R<~T W~ Cllt ~ <'r<rr ~ fcll ~ ~ '{IGP"ll'\ ~ "ct cl1difll'1 3if?lijil~ "ct.~ lf ~ ~ "ct ~ \ifRTf ~ ~ ~ W<T Nrr \3"'{) ~ CllftRr m ~ cn't,.~ ct ftrcrr<r ~ ~ IOaifll'i m m. ~ ct WI <f cm\clfi ct ~ ~ ct ~ ~ (f)ffi ~ "4 ~ 3!~ 31>TCi!i"lff WI l) '<i "l:fil a m l!CPC;® ~ f' ~..... cj) dl fll '1 ~ Cf) "'1llf .t. 'm. ~-11014/6/2003-'lft~v;<=r 'i~· fi!crrU, O't-~
+MINISTRY OF ROAD TRANSPORT AND IDGHWAYS
+NOTIFICATION New Delhi, the 12th November, 2003 G.S.R. 883(E).- Whereas the draft of National Highways Tribunal (Procedure for appointment as Presiding Officer of the Tribunal) Rules, 2003, was published as required by sub-section (1) of section 50 of the Control of the National Highways (Land and Traffic) Act, 2002 (13 of 2003) in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), dated the gth August, 2003 with the notification of Government of India in the Ministry of Road Transport and Highways, number G.S.R. 645 (E), dated the gth August, 2003, inviting objections and suggestions from all persons likely to be affected thereby before the expiry of thirty days from the date on which the copies of said notification, as published in Gazette oflndia, are made a~lable to the public; And, whereas, copies of the said notification were made available to the public on the gth August, 2003;. And, whereas no objections or suggestions had been received from any person with respect to such draft rules within the time period specified in the said notification; ' No'.v, therefore, in exercise of the: powers conferred by sub-~e._':tion (1) of section 50 of the Control of National Highways (Land and Traffic) Act, 2002 (13 of 2003), the Central Government hereby ml!kes the following rules, namely:-
+1. Short title and commencement - (1) These rules may be called the National Highways Tribunal (Procedure for appointment as Presiding Officer of the Tribunal) Rules, 2003.
+(2) They shall come into force on the date on which the Act comes into force.
+2. · Definitions - (1) In these rules, unless the context otherwise requires -
+(a) "Act" means the Control of National Highways (Land and Traffic) Act, 2002(13 of 2003);
+(b) "Tribunal" means the National Highways Tribunal established under sub section (I) of section 5 of the Act;
+(c) "Presiding Officer" means a person appointed as Presiding Officer of the Tribunal under sub-section (I) of section 6 of the Act;
+(2) All other words and expressions used and not defined in these rules but defmed in the Act shall have the meanings respectively assigned to them in the Act.
+3. Method of appointment of Presiding Officer - (I) For the purpose of appointment to the post of a Presiding Officer, there shall be a Selection Committee consisting of-= ==================THE===G=AZE==:ll=E=O=F=mD::M:=:~=:=:O:RD=:rn=AR=:Y::======W~~==Tl:l~===·
+(i) a Judge of the Supreme Court of India as nominated by the Chief Justice oflndia.................C hairman;
+(ii) the Secretary to the Government of India in the Ministry of Road Transport and Highways................M ember;
+(iii) the Secretary to the Government of India in the Ministry of Law and Justice (Department of Legal Affairs)................M ember.
+(2) The Judge of the Supreme Court shall be the Chairman of the Selection Committee.
+(3) Any two members of the Selection Coiilmittee including the Chairman shall form a quorum for meeting of such Committee. (4 ) The Selection Committee may devise its own procedure for selecting a candidate for appoinlment as Presiding Officer.
+(5) The Selection Committee shall recommend persons for appointment as Presiding Officer from amongst the persons on the list of candidates prepared by the Ministry of Road Transport and Highways after inviting applications therefor.
+(6) The Central Government shall on the basis of the recommendations of the Selection Committee make a list of persons selected for appointment as Presiding Officer and the said list be valid for a period of two years. The appointment of a Presiding Officer shall be made from the list so prepared.
+4. Medical Fitness. -No person shall be appointed as a Presiding Officer unless he is declared medically fit by a Medical Board to be constituted by the Central Government. for the purpose unless ~ has already been declared fit by an equivalent authority.
+5. Direction of the Central Government. - If any question arises relating to the implementation of these rules the same shall be referred to the Central Government for its decision and the decision of the Central Government shall be implemented.
+6. Saving.- Nothing in these rules shall affect reservations, relaxation of age limit and other concessions required to be provided for the Scheduled Castes, Scheduled Tribes, Other Backward Classes, ex-servicemen and other special categories of persons, in accordance with the orders issued by the Central Government from time to time in this regard.
+7. Oaths of office and secrecy. - Every person appointed to be Presiding Officer under sub-section ( ) of section 6 shall, before entering upon his office, make and subscribe an oath of office and secrecy in the Form I and Form II annexed to these rules. FORM-I (See rule 7) Form of oath of office for Presiding Officer of the National Highways Tribunal. "I,................ (Name of the Presiding Officer) having been appointed as Presiding Officer do solemnly affmn!do swear in the name of God that I will faithfully and conscientiously discharge my duties as Presiding Officer to the best of my ability, knowledge and judgement, without fear or favour, affection or ill will." Date........... Name of the Presiding Officer Place........... National Highways Tribunal
+FORM-II (See rule 7) Form of oath of secrecy for Presiding Officer of the National Highways Tribunal. "!,............. (Name of the Presiding Officer) having been appointed as Presiding Officer do solemnly affirm/do swear in the name of God that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under '• my consideration or shall become known to me as Presiding Officer of said National Highways Tribunal except as may be required for the due discharge of my duties as the Presiding Officer." Date.......... Name of the Presiding Officer Place......... National Highways Tribunal F. No. NH-11 0 14/6/2003-P&M U. S. TIWARI, Dy. Secy.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

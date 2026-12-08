@@ -1,0 +1,70 @@
+---
+id: "in:source:cpt:2000-at-procedure-for-investigation-of-misbehavior-or-incapacity-of-chairme:6ea9fb56913f"
+source_id: "2000-at-procedure-for-investigation-of-misbehavior-or-incapacity-of-chairme"
+title: "AT (Procedure for investigation of misbehavior or incapacity of Chairmen, Vice-Chairmen and other Members) Rules, 2000"
+jurisdiction: "Central"
+kind: "rules"
+year: 2000
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "6ea9fb56913f4f8b2acd3492ef81c8703a82b89a74b4c7d1f32401bbe31b80c0"
+verification: "unverified_cleaned_transcription"
+---
+
+# AT (Procedure for investigation of misbehavior or incapacity of Chairmen, Vice-Chairmen and other Members) Rules, 2000
+
+AT (Procedure for investigation of misbehavior or incapacity of Chairmen, Vice-Chairmen and other Members) Rules, 2000
+
+~ ~ 'ito ~- / REGD. NO. D. L.-:;3004/99 Ohl Q::ne ()o:-£ette o f ~ndia :m:mmur EXTRAORDINARY, ' ~ ~ \lq;'~'\1 " I If. 80 ~~, lITlrcm", ~7, 2000flITQ' 18,1921 No. 80 NEW DELHI, MONDAY, FEBRUARY 7, 2000/MAGHA 18,1921 a r ~ ~~, ~. lIT. CfiT. f.f. ( at ). -.~ mlf« 1l~"i\;1t1fi ~ Cfi~'1 ~t:t4if, 1985 11985 m e n • "" 131.. tmT 35.. 'I'qtllO '1 I 3q~j(f 21 ~ t~e ~ ~ 'l'ro' ':3' m F, 9.. 3'q'tIHr 1m ~ _I~di If.T ~ ~&;it~itor(1 ~ ~ ~... ~:-1- 1iiIGl wwr AT lIf{J f-- e 9 'R ~ ~ ~ -=mf ll~"~tfi am-maCfi(OI e i/'af8l', ~. -!Ri ~ ~ ~ etc; I' itt< m <fH'iiftfHt • ~ • tfq t, ~I ~, 2000 t 2 t iJ mf1nl ~ 11 tfIf-,:t "1ft nrfucr tA- llJffl ~,
+2. (:1I1J. ~ 1ft' ~mT'f - ~ ~ ~~.t.t411 • onfr.f ~ ~ 1l'"4i'Fter; ~6ji(u" ~ • 1l_"4i~Cfi a.~Cfi(u1f itT 1IT m ~ ~ ~ ~ • llifll44f.:tifi atitlCfi(Ur if; ~ am:nr t 3'qIW", llilll4i'Ft. -m~ am- ~~. -m~ "" lif1l itfr, m J. 1It\ltl",q -918 -.::f ~ ~ ~ fftf ~ ~ ~ ~ if--ellis "alftlt-i4q" ~ lnT1~t::r. ~1f("1 1!iQ'r.!411, 1985 81985 lR 138 ~\, glOT8 ''Jfifllflf.1tf; m~" 'fr ~ao.ffltri'<1~11 • ~ ~ ~ In''4i~tfi m ~Cfi(U" t.ttf~'ft:f ~ • 1l-114i'FtCfi ~eHO~ it 'QT ~ ~ \ ~ ~~ m 1l~II,4i' F1tfi ~lf.(VI lfi ~ m~ ~ mu 3 • 8 19 • mYH.fH::utf4Cfi ~~ -;rif \
+GII DDD (I) S~8 "aranrn it,,'itli$tij tR amnr ~ t AT m ' Rf 7.. ~ amnr t ~ f ltiId ~, iN gl'itltn Jqltlllf it 4ituf'ftn t, '2 m ~ t ~ Q ~tf tn ~tf 1ft lt~'fr(f t ~ ~.. "QQIU 83 8 M-tfq"cc """ rinJq ~ t, m- m m-~tr 'J'tmlltr 4ithti:ttt \", ~i!ftlll trT ~ 1I.,,4if:t. ~Cf(Of 'lff 1M ~~ In''4i~i$ aiitiif,il ~ '\, m- m \, m, 829 \r.f.,qf ~ ~~ AT lfftil~ri ~ f ~ If.,'4if:tif ~if'" ~t.:t4q, t.,. ' f lff\q~" f 1rif at ~ • f t - ",iMQdf \; ~, iN ~ -8tl ~* ~ 1n1M 1m 1At m m ~ 'AlifI4Ci 'J'I'qf.. ~ t ';tJrd " m~ • ifCll'iln llT 1f1r \ ~ '" t.icql4'" ~ if 4t4iQtfCiI • t.i'hlff ~....f f ~ 'IN it Wr Q lnt 'AI4f4Ci.. ~ ",... iiI.. -.taYt I .ifltl... 828 '4tlr IIIi',qq; "'~'" _ f~ ~ mtRr 1ff ~ Jr-n' m~ ~tjfl~ t "ffl ~ nJ 'AI.,4Ci.., J H-tt ~ ~ ~ it,q;I4Ci if ~ 'Jq.Cfi.loif t ~.,. ~ ~ t ~ ~ t ' ilr r ~ ~ r.:....l =r-'tt iTir:-, I, aihtqllift.. 8 '" ~,..w., w.-~'''4ri AT ~r.r 4,,'"4 -81t ~, ~ 1frlf ~,~, =tntl am-~ m 131 ~ ~,~ ~ 1Irit..., ~ ~ ~e",*,,. lnfl.l.l=t",('f ~ MIT 1=f ~. ~ 'Idl"q =4f4R14, W' =414""", 1m mu."" ..."r., ~ • it '§fu lffIrlIr ltir lhrwtr sfr ~ I m 84 1 ~ 'Prari O"qil.., 4Qld"tt~. (fee& 1m W ~ ~f4\e.~~~'lfRrrv~~ f 5, =4fQlt\\" 1R • -.r-1I' - 11' licr Ueeq'".. '4T 'till Tr.,. M fl'tt9'" lPUtr 1fT 44'''1( 1fr ilijqd'ftl • ifilQ,?!qlll • ~ 1ft • ~ • ~ atmT m If ~, tmlt, ~ "4f4i{'Rf 1ft- ~ 'Rf.- titil t.Jrd 1R" ~ Wrr h • • tN ~ "dlnq =4141(14.. ~ =4141tf\",.. "Iq~'!q: _ ~ 1 82' (I"q\ltt,,...'" 1m, snm, '9"Q =4f4i{" 1m • ~, ,.dt",.. 1d' .t1qf:t~\c;at'iCC1Q =tII41ff • =4141tf1",.. ~1If ~ 1 831 '28 • artfR ?:ig",",. ;aqf;t4q:tII41tf\",.. ~ ~ lRfQ .ft~ I m.. 1ft At ,., ~ lPr~ \; ~ """llIqel '" ~, 8"ff ij"'~ lR ~, ltk tM ir, "rr 8'IT' • t '§fu ~ 'If~ 1 '2 859 "Qt.:t4Q I t ~ ~., h 'I11:rT =4f4ltf1",, (Ieeq." 1m 1"f ,.'t.i';)ftt ~ '111? ~ tn ~tl!Rt ~.. tfurr '" ~ I 86 8 ~ rcftQ..,:tI141~"" 1m '" ~ ~ftcc ~ ~ • \ m-~ ~ Ifmr SI~(tfi 1tT ~ ~ ~ ~ 1R ~., ~ t41n' ~ 1 7' 8 ~ ~.~tI ~ ~ -m~ ~ ifilMt. 1fr ql;fl\t. a(iq.,., !lijqd'('fl " ~ ~ pf \ ~ 1R ~ ~ f ammf \ ~ '"' If ========THE==G=AZ=E=TI=E=O=F=IND~IA=:~EXTRA==O~RD~IN~AR~Y==~Pr~\R~ITI- SEC ( m- __ \Jf nT' t, llr =4'Cf'tfI~, l'eeq'ia m' "" Jlt t",.. 1 ff ~~ ~ ~ ~ ..w m ff1'N;mr m 1R~.. "'~"Cf 1ffmr ~.trrr ~ ~ 1R~, =Q'Cflft~ m "" ~ ~'Pt~~ ~ ~ ~ ~ • imt lnt "~Q ~ ~ m.,. ~ lll'§ft ' ", , 8' ?aI'ilMt t i • lfIAYr _ ""~ m~ ~ "'~~Cf ~ ~ alIT =. Itf U • 'QlWi twtt 1r~ ~ ~ tn' ~ Tmr ~ ~ dj iif tfH I lrlir "" I ~1R~m1f1r1fT~m\~t m-lR'm \' m "..~ ~ ~ 'M ti,::qlQ,tfI'T lir ~ tmt ~ ~ ~ tn' ~ m,. m-1R~.q.... ~ ~ t ~"" ~ ~ICfltflU, ~ ~ J t<f "1ft'". f ati'Q,lIltIt,. Itol, AT 1M it, mm fT ~ ~ t 1t~;Sqt.tQif 15' ~ ~ '''If ~ f "4f~ tR ~ itT lnt "'IT f. lR~ lir JI~('" 'ltiT tl Ii ';if:lI' ~ fIr.i 1RgW ~ tW ~~~h~1 'II' • m.. ~ ~ m~ ~ lfT mT lJ~ ~ "J l ~ ?frItr, 1fr ~ ~'"~ 1:lT ~.~ f;{g~ 912t ':JI'1t ~ ~ ~ ~ mrmr:::t1'41~~ ~ ~ff J~ ~ ~ 3f31"?' ~q,,"' m ~ f Im ' ~ ~ ~ ~ ~ ~ I
+6. "11,"4 •, 4f"'Jr "" ~ fu:tT ~,,~ *\~ lfiA'1 ..' i:t, 1972 1If 'R ~ \ ri:f _.. ln1l 'iPn' - "'If'~Q 8~ 'Iff ~ IilFfT lfQT,,~ '~.-r.rr ~t.t4q, 1972 81972 lR 18 8 ~ ~ 'R ~. riR.. '1'Tf ~.. tm "fr ~ '"flif ~ it ~i4I"'Q "!kif.. ~ ~ t I - =ttNIt\hr ",,'Ilwtcri~ICfltfl~, ~ lI"iFn 1ft1m, 8t ~ m 58 m ~~\1 tiI;ctr 1m' ~ -nt ~ !t~f. = Ttf \ ~4Rff t if,.fCJt'4fH iran am- ~ artr.t ~ WA4~H ~... irIIt ~ "" ~ ~ a1rt ~ 'ltiT ~ -.r.rr '" t I 'Pi"......
+8. 1Prtfl 1Jf ~ if aiffMcc ",10ft. im 'J'f 1ft 6T ...m ~ ~ • ~ ~ 'IN " ' lfItf ft ~ ~ ~ tf'tq'fft, arifqf 1ft' m 'Ij""fI • ~ if 'J'f "'~4t'1, ~ ~tfl.. ~,... 1M ~.Q8...., n' •, rit:f.,., f;tMltri ft' 'dif t "* *"
+9. 'RIR src'ftf __ f;tWi'lft ~~.. ~ ~ 1JT..., I m an'" ,.f;t<&d ~ ~, l'f -M • 1fftlt!. 10... ftt1rt-~::~Utii"'.1 ~,~"... ~ -m m ~ lIl§ft 1io1r ~ mNt • ~ lI r 'CR" ~ alrt" ~ 1fRVT ~ 1JIl1' ~ ~ AT icrf - ft lm 1it1PT iiff.. lq' ~ m t
+NOTIFICATION G. S. R. (E).-.In exercise of the powers conferred by sub-~cction (3) of section 9 read with sub-section (1) and clause (b) of sub-section (2) of section 35 of the Administrative Tribunals Act, 1985 (13 of 1985), the Central Government hereby makes the following rules, namely:-
+1. Short title and commencement.-(1) These rules may be called the Administrative Tribunals (Procedure for investigation of misbehaviour or incapacity of Chairmen, Vice-Chairmen and other Members) Rules, 2000.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. Extent of application.-These rules shall be applicable to every Chairman, Vice-Chairman, Administrative Member and Judicial Member of the Central Administrative Tribunal, Administrative Tribunals for States and Joint Administrative Tribunal for two or more States established under the Act.
+3. Definitions.-(I) In these rules, unless the C(·ntext otherwise requires,-
+(a) "Act" means the Administrative Tribunals Act, 1985 (13 of 1985);
+(b) "Administrative Member" means a Memher of the Central Administrative Tribunal, Administrative Tribunal for a State or, as the case may be, of a Joint Administrative Tribunal for two or more State''; established under the Act who is not a Judicial Member within the meaning of d->w'~ ~;~ of section 3;
+(c) "Chairman" means a Chairman of a Tribunal and includes a Vice Chairman authorised to act as the Chairman in accordance with section 7;
+(d) "Committee" mean~ the Committee referred to in sub-rule (2) of rule 4;
+(e) "Judge" means a sitting Judge of the Supreme Court appointe,d by the President under sub-rule (2) of rule 5 to conduct the inquiry;
+(t) "Judicial Member" means a Member of a Tribunal appointed as such under the Act, and includes the Chairman or a Vice-Chairman who possesses any of the qualifications specified in sub-section (3) of section 6;
+(g) "Member" means a Member (whether Judicial or Administrative) of a Tribunal, and includes a Chairman and a Vice-Chairman;
+(h) "section" means a section of the Act;
+(i) "Tribunal" means the Central Administrative Tribunal or a State Administrative Tribunal or a Joint Administrative Tribunal established under the Act;
+(j) "Vice-Chairman" means a Vice-Chairman of a Tribunal.
+(2) Words and expressions used herein and not defined but defined in the Administrative Tribunals Act, 1985 (13 of 1985) shall have the meaning respectively assigned to them in that Act.
+4. Committee for investigation of complaints.-(l) If a written compl~int, alleging any definite charges of misbehaviour or incapacity to perform the functions of the office in respect of a Member, is received by the Central Government, j~ shall make a preliminary scrutiny of such complaint.
+(2) If, on preliminary scrutiny, the Central Government considers it necessary to investigate into the allegation, it shall place the complaint together with supporting material as may be available, before a Committee consisting of the following officers to investigate the charges of allegations made in the complaint:-
+(i) Cabinet Secretary - Chairman;
+(ii) Secretary, Ministry of Personnel, Public Grievances and Pensions - Member;
+(iii) Secretary, Department of Legal Affairs, Ministry of Law, Justice and Company Affairs -Member.
+(3) The Committee shall devise its own procedure and method of investigation which may include recording of evidence of the complainant and collection of material relevant to the inq.uiry which may be conducted by a Judge of the Supreme Court under these rules.
+(4) The Committee shall submit its tindings to the President as early as possible within a period that may be specified by the President in this behalf.
+5. Judge to conduct inquiry.-(l) If the President is of the opinion that there are reasonable grounds for making an inquiry into the truth of any imputation of misbehaviour or incapacity of a Member, he shall make a reference to the Chief Justice of India requesting him to nominate a Judge of lhe Supreme Court to conduct the inquiry.
+(2) The President shall, by order, appoint the Judge of the Supreme Court nominated by the Chief Justice of India for the purpose of conducting the inquiry.
+(3) Notice of appointment of a Judge under sub-rule (2) shall be given to the Member concerned.
+(4) The President shall forward to the Judge a copy of -( a) the articles of charges against the Member concerned and the statement of imputations;
+(b) the statement of witnesses, if any; and
+(c) material documents relevant to the inquiry.
+(5) The Judge appointed under sub-n:le (2) shall complete the inquiry within such time or further time as may be specified by the President. THE GAZETIE OF INDIA: EXTRAORDINARY PART II-SEC.
+(6) The Member concerned shall be given a reasonable opportunity of presenting a written statement of defence within such time, as may be specified in this behalf by the Judge.
+(7) Where it is alleged that the Member concerned is unable to discharge the duties of his office efficiently due to any physical or mental incapacity and the allegation is denied, the Judge may arrange for the medical examination of the Member by such Medical Board as may be appointed for the purpose by the President and the Member concerned shall submit himself to such medical examination within the time specified in this behalf by the Judge.
+(8) The Medical Board shall undertake such medical examination of the Member as may be considered necessary and submit a report to the Judge stating therein whether the incapacity is such as to render the Member unfit to continue in office.
+(9) If the Member refuses to undergo such medical examination as considered necessary by the Medical Board, the Board shall submit a report to the Judge stating therein the examination which the Member has refused to undergo, and the Judge may, on receipt of such report, presume that the Member suffers from such physical or mental incapacity as is alleged in the Member.
+(10) The Judge may, after considering the written statement of the Member and the Medical Report, if any, amend the charges referred to in clause (a) of sub rule (5) and in such a case, the Member shall be given a reasonable opportunity of presenting a fresh written statement of ddenc(~.
+(11) The Central Government shall appoint an officer of that Government or an advocate to present the case against the Member.
+(12) Where the Central Government has appointed an advocate to present its case before the Judge, the Member concerned shall also be allowed. present his case by an advocate chosen by him.
+6. Application of the Departmental Inquiries (Enforcement of Witness and Production of Documents) Act, 1972 to inquiries under these rules.-The provisions of the Departmental Inquiries (Enforcement of Witness and Production of Documents) Act, 1972 (18 of 1972), shall apply to the inquiries made under these rules as they apply to departmental inquiries.
+7. Powers of Judge.-The Judge shall not be bound by the procedure to be laid down by the Code of Civil Procedure, 1908 (5 of 1903) but shall be guided by the principles of natural justice and shall have power to regulate his own procedure including the fixing of places and times of his inquiry.
+8. Suspension of Member.- Notwithstanding anything contained in rule 4 and without any prejudice to any action being taken in accordance with the said rule, the President, keeping in view the gravity of charges may suspend the Member of the Tribunal against whom a complaint is under investigation or inquiry.
+9. St.dJsistence allowance.- The payment of subsistence allowance to a Member under suspension shall be regulated in accordance with the rules and orders for the time being applicable to a Secretary to the Government of India belonging to the Indian Administrative Service.
+10. Inquiry Report.- Mter the conclusion of the li:vestigation, the Judge shall submit his report to the President stating therein his fil1dings and th;; reasons therefor on each of the articles of charges separately with such observations On the whole case as he thinks fit. ~
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.

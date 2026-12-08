@@ -1,0 +1,87 @@
+---
+id: "in:source:cpt:2018-uttarakhand-the-uttarakhand-freedom-of-religion-act:e557907b7169"
+source_id: "2018-uttarakhand-the-uttarakhand-freedom-of-religion-act"
+title: "The Uttarakhand Freedom of Religion Act"
+jurisdiction: "Uttarakhand"
+kind: "act"
+year: 2018
+origin: "indiacode.nic.in via RUDXLABS mirror"
+source: "https://huggingface.co/datasets/ddycorp/CPT-Dataset-Indian-Constitution/tree/9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+source_revision: "9f9bf098860aa524d23b03fa7ea11ec5132eee9a"
+text_sha256: "e557907b7169aef4ff4fb748c35e1ee1bc6810038a38295ac06613fae54a8c9b"
+verification: "unverified_cleaned_transcription"
+---
+
+# The Uttarakhand Freedom of Religion Act
+
+The Uttarakhand Freedom of Religion Act
+Act No. 28 of 2018
+
+hand Freedom of Religion and Prohibition of Unlawful Conversion of Religion Act, 2018 Uttarakhand Act N0: 28 of 2018 An Act edom of religion by prohibition of conversion from one religion to sentation, force, undue influence, coercion, allurement or by any y marriage and for the matters incidental thereto. by the Uttarakhand Legislative Assembly in the Sixty-ninth year of the follows:
+(1) This Act may be called the Uttarakhand Freedom of Religion and Prohibition of Unlawful conversion of Religion Act, 2018.
+(2) It shall extend to the whole of the State of Uttarakhand.
+(3) It shall come into force on such date as the State Government may, by notification in the Official Gazette, appoint. In this Act, unless the context otherwise requires:
+(a) “Allurement” means and includes offer of any temptation in the form of any gift or gratification or material benefit, either in cash or kind or employment, free education in reputed school run by any religious body, easy money, better lifestyle, divine pleasure or otherwise;
+(b) “Convincing for conversion” means to make one person agree to renounce one’s religion and adopt another religion;
+(c) “Force” includes a show of force or a threat of injury of any kind to the person converted or sought to be converted or to any other person or property including a threat of divine displeasure or social excommunication;
+(d) “Fraudulent” includes misrepresentation of any kind or any other fraudulent contrivance;
+(e) “Coercion” means compelling an individual to act against his will by the use of psychological pressure or physical force causing bodily injury or threat thereof;
+(f) “Undue influence” means the unconscientious use by one person of his power or influence over another in order to persuade the other to act in accordance with the will of the person exercising such influence.
+(g) “Conversion” means renouncing one religion and adopting another;
+(h) “Minor” means a person under eighteen years of age; (h h) “Mass Conversion” means where religion of two or more persons is converted;
+(hhh) “Unlawful Conversion” means any conversion not in accordance with law of the land;
+(i) “Religion” means any organized system of faith, belief, worship or lifestyle, as prevailing in India or any part of it, and defined under any law or custom for the time being in force;
+(j) “Religious priest” means priest of any religion who performs purification Sanskar or conversion ceremony of any religion and by whatever name he is called such as pujari, pandit, mulla, maulvi, father etc.,
+(k) The words and expressions used in this Act and not defined in it but defined in any other law for the time being in force in India or in State of Uttarakhand shall have the same meaning assigned to them respectively.
+(1) No person shall convert or attempt to convert, either directly or otherwise, any other person from one religion to another by use of misrepresentation, force, undue influence, coercion, allurement or by any fraudulent means. No person shall abet, convince or conspire such conversion.
+Explanation: For the purposes of this sub-section conversion by solemnization of marriage or relationship in the nature of marriage on account of factors enumerated in this sub-section shall be deemed included.
+(2) If any person re-converts to his immediate previous religion, the same shall not be deemed to be a conversion under this Act.
+Explanation: For the purpose of this sub-section immediate previous religion means the religion in which the person had faith, belief or was practiced by the person voluntarily and freely. Any aggrieved person, his/her parents, brother, sister, or any other person who is related to him. her by blood, marriage or adoption may lodge a First Information Report of such conversion which contravenes the provisions of section. Punishment for 5. (1) Whoever contravenes the provisions of Section 3 shall, without prejudice contravention of to any civil liability, be punished with imprisonment for a term, which shall provisions of not be less than two year but which may extend to seven years and shall also Section 3 be liable to fine which shall not be less then rupees twenty five thousand:
+Provided that whoever contravenes the provisions of section 3 in respect of a minor, a woman or a person belonging to the Scheduled Caste or Scheduled Tribe shall be punished with imprisonment for a term which shall not be less than two years but which may extend to ten years and shall also be liable to fine which shall e not less than rupees twenty five thousand:
+Provided further that whoever contravenes the provisions of section 3 in the respect of mass conversion shall be punished with imprisonment for a term which shall not be less than three years but which may extend to ten years and shall also be liable to fine which shall not be less than rupees fifty thousand.
+(2) The Court shall also grant appropriate compensation payable by the accused to victim of said conversion which may extend maximum to rupees five lakh and shall be in addition to fine.
+(3) Whoever having been previously convicted of an offence under this Act is again convicted of an offence punishable under this Act, shall be liable for every such subsequent offence to punishment not exceeding double the punishment provided therefore under this Act. Marriages done 6. Any marriage done for sole purpose of unlawful conversion or vice-versa by for sole purpose the man of one religion with the woman of another religion, either by of conversion to converting himself/ herself before or after marriage, or by converting the be declared null woman before or after marriage, shall be declared void by the Family Court or and void where Family Court is not established, the Court having jurisdiction to try such case on a petition presented by either party thereto against the other party of the marriage:
+Provided that all the provisions of section 8 and 9 shall apply for such marriage to be solemnized. Court to which 7. Every petition under section 6 shall be presented to the Family Court or where petition shall be Family Court is not established, the Court having jurisdiction to try such case presented within the local limits-
+(i) the marriage was solemnized; or
+(ii) the respondent, at the time of the presentation of the petition, resides; or
+(iii) the parties to the marriage last resided together; or
+(iv) in case the wife is the petitioner, where she is residing on the date of presentation of the petition.
+(1) One who desires to convert his religion, shall give a declaration at least one month in advance, in the prescribed proforma, to the District Magistrate or the Executive Magistrate specially authorized by District Magistrate that he wishes to convert his religion on his own and at his free consent and without any force, coercion, undue influence or allurement.
+(2) The religious priest, who performs purification Sanskar or conversion ceremony for converting any person of one religion to another religion, shall give one month's advance notice of such conversion, in the prescribed proforma, to the District Magistrate or any other officer appointed for that purpose by the District Magistrate of the district where such ceremony is proposed to be performed.
+(3) The District Magistrate, after receiving the information under sub-section
+(1) and (2), shall get an enquiry conducted through police, with regard to real intention, purpose and cause of that proposed religion conversion.
+(4) Contravention of the Sub-section (1) and/or sub-section (2) shall have the effect of rendering the said conversion, illegal and void.
+(5) Whoever contravenes the provisions of sub-section (1) shall be punished with imprisonment for a term which shall not be less than six months, but may extend to three year and shall also be liable to fine which shall not be less than rupees ten thousand.
+(6) Whoever contravenes the provisions of sub-section (2) shall be punished with imprisonment for a term which shall not be less than one year, but may extend to five years and shall also be liable to fine which shall not be less than rupees twenty five thousand.
+(1) The converted person shall send a declaration in the form prescribed within sixty days of the date of conversion, to the District Magistrate of the District in which converted person resides ordinarily.
+(2) The District Magistrate shall exhibit a copy of declaration on the notice board of the office till the date of confirmation.
+(3) The said declaration shall contain the requisite details, i.e. the particulars of the convert such as date of birth, permanent address and the present place of residence, father’s/ husband’s name, the religion to which the convert originally belonged and the religion to which he has converted, the date and place of conversion and nature of process gone through for conversion.
+(4) The converted individual shall appear before the District Magistrate within 21 days from the date of sending/ filing the declaration to establish her/ his identity and confirm the contents of the declaration.
+(5) The District Magistrate shall record the facum of declaration and confirmation in a register maintained for this purpose. If any objections are notified, he may, simply record them, i.e., the name and particulars of objectors and nature of objection.
+(6) Certified copies of declaration, confirmation and the extracts from the register shall be furnished to the parties, who gave the declaration to his. her authorized legal representative on his/ her request.
+(7) The contravention of sub-section (1) to (4) shall have the effect of rendering the said conversion illegal and void. Punishment for 10. If any institution or organization violates the provisions of this Act, the person or persons in charge of the affairs of the organization or institution, as the case may be, shall be subject to punishment as provided under section 5 and the or registration of the organization or institution under any law for the time being in organization force may be cancelled after giving reasonable opportunity of hearing. Prohibition on 11. Notwithstanding anything contained in any other law for the time being in force, no person or organization violating the provisions of this Act shall be allowed to accept any donation or contribution of any kind from within the country or abroad. Parties to offence 12. When an offence is committed under this Act, each of the following shall be deemed to have taken part in committing the offence and to be guilty of the offence, and shall be charged as if he has actually committed it, that is to say,-
+(i) Every person who actually does the act which constitutes the offence;
+(ii) Every person who does or omits to do any act for the purpose of enabling or aiding another person to commit the offence;
+(iii) Every person who aids or abets another person in committing the offence;
+(iv) Any person who counsels or procures any other person to commit the offence. Burden of Proof 13. The burden of prove as to whether a religious conversion was not effected through misrepresentation, force, undue influence, coercion, allurement or by any fraudulent means or by marriage lies on the person so converted and, where such conversion has been facilitated by any person, on such other person. Offences to be 14. Notwithstanding anything contained in the Code of Criminal Procedure, 1973, every offence committed under this Act shall be cognizable non bailable and triable by the Court of Session. Power to remove 15. (1) If any difficulty arises in giving effect to the provisions of this Act, the Government of State of Uttarakhand may, by order published in the Official Gazette, make such provisions, not inconsistent with the provisions of this Act, as appear to it, to be necessary or expedient for removing the difficulty;
+Provided, that no such order shall be made after the expiry of a period of two years from the date of commencement of this Act.
+(2) Every order made under this section shall, as soon as may be after it is made, be laid before State Legislature. Power to make 16. (1) The State Government may, by notification in the Official Gazette, Rules make Rules or Regulations for carrying out the provisions of this Act.
+(2) All Rules made under this section shall be laid before the State Legislature, as soon as may be, after they are made, and shall be subject to such modifications, as the State Legislature may make, during the session.
+(3) Any modification so made under sub-section (2) shall be published in the Official Gazette, and shall thereupon take effect.
+STATEMENT OF OBJECTS AND REASONS
+1. Right to freedom of religion is guaranteed under Articles 25, 26, 27 and 28 of the Constitution of India, which provide religious freedom to all citizens of India. The objective of this right is to sustain the spirit of secularism in India. According to the Constitution, State has no religion and all religions are equal before the State and no religion shall be given preference over the other. Citizens are free to preach, practice and propagate any religion of their choice.
+2. The Constitution confers on each individual the fundamental right to profess, practice and propagate his religion. However, the individual right to freedom of conscience and religion cannot be extended to construe a collective right to proselytize; for the right to religious freedom belongs equally to the person converting and the individual sought to be converted.
+3. Still, there have been umpteen cases of religious conversions, both mass and individual. Obviously, such incidents have been hotly debated, more so in a multi-religious society, like ours. The presence of pseudo-social organizations with a hidden agenda to convert the vulnerable sections of other religions has been noticed. There have been instances when gullible people have been converted by offering allurement or under undue influence. Some have been forced to convert to other religions.
+4. We have come across incidents in which with an agenda to increase strength of their own religion by getting people from other religions converted to their own religion, people do marry girls of other religion by misrepresentation of their own religion and after getting marriage to such girls, they get them converted to their own religion. Several instances came in notice that people convert themselves to the other religion only for the purpose of marriage with the girl of that -religion and after marriage they got that girl converted into their own religion. Recently Hon'ble Supreme Court also took judicial notice of such instances in the cases of SLP (Crl.) No.5777 of 2017 Shafin Jahan v. Asokan K.M. & Ors. and Writ Petition (Crl.) No.142 of 2016 Aman Beg v. State of Madhya Pradesh & Ors.
+5. Several States in India already have their own Right to Freedom of Religion Acts such as Orissa, Madhya Pradesh, Chattisgarh, Rajasthan, Himachal Pradesh, Gujrat, Arunachal Pradesh and Tamil Nadu and recently Uttarakhand High Court in the case of HABC No.20 of 2017 Girish Kumar Sharma v. State of Uttarakhand also emphasized need for Freedom of Religion Act for the State of Uttarakhand to curb sham practices of conversion only for the purpose of marriage. Such incidents not only infringe the freedom of religion of the persons so converted but also militate against the secular fabric of our society.
+6. The bill therefore, seeks to:-
+(i) Prohibit religious conversions which are effected through misrepresentation, force, undue influence, coercion, allurement or by any fraudulent means or by marriage by making it an offence;
+(ii) Provide greater punishment for such conversion in respect of the Minor, Women, Scheduled Castes or the Scheduled Tribes;
+(iii) Provide that the onus of proof that the conversion was not effected through misrepresentation, force, undue influence, coercion, allurement or by any fraudulent means or by marriage lies on the person converting them and the person converted; and
+(iv) Provide that every individual converting from one religion to another shall submit to the prescribed authority a declaration that the conversion was not effected through misrepresentation, force, undue influence, coercion, allurement or by any fraudulent means or by marriage and such authority shall make an inquiry in such cases;
+(v) Declare marriages null and void, which were done solely for the purpose of conversion of girls from one religion to another religion, on the complaint of girl or her parents.
+7. The Bill seeks to achieve the above objectives.
+
+## Research notes
+
+Source transcription; verify legal effect, commencement and current text against the Gazette.
