@@ -1,7 +1,8 @@
-# Gazette and amendments
+# Gazette and notifications
 
-- [[Constitution/Amendments/Index|Amendment register]] (106 numbered notes; source citation candidates, not full historical instruments)
+- [[Constitution/Amendments/Index|Amendment register]]
+- [[Additional Documents/Index|Additional legal documents by type and jurisdiction]] (9,107 records classified exactly as notification, plus additional variants and Gazette records)
 - [e-Gazette](https://egazette.gov.in/)
 - [Legislative Department](https://www.legislative.gov.in/documents)
 
-Full Gazette and notification corpus pending.
+Not a complete Gazette archive. Weekly source metadata checks are configured; see repository docs/official-sources.md.

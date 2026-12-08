@@ -1,0 +1,40 @@
+name: Monitor official legal sources
+on:
+  schedule:
+    - cron: '30 2 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: official-source-monitor
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pymupdf
+      - name: Load previous source snapshots
+        run: |
+          if git ls-remote --exit-code --heads origin updates/official >/dev/null; then
+            git fetch origin updates/official
+            git switch --create updates/official FETCH_HEAD
+          else
+            git switch -c updates/official
+          fi
+          git checkout main -- scripts/import_official.py
+      - run: python scripts/import_official.py --monitor-only
+      - name: Record detected changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/official scripts/import_official.py
+          git diff --cached --quiet || git commit -m "Update official source snapshots"
+          git push origin HEAD:updates/official

@@ -1,0 +1,45 @@
+name: Official source and Supreme Court import
+on:
+  workflow_dispatch:
+  push:
+    branches: ['bulk/official-sources']
+    paths: ['.github/workflows/official-import.yml']
+permissions:
+  contents: write
+concurrency:
+  group: official-source-import
+  cancel-in-progress: false
+jobs:
+  official:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bulk/official-sources
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt requests beautifulsoup4 pymupdf
+      - name: Collect Supreme Court citation index
+        run: |
+          python scripts/import_cases.py --court supreme_court
+          python scripts/export_case_index.py
+      - name: Publish judicial citation index
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "vault/Judgments/Supreme Court"
+          git diff --cached --quiet || git commit -m "Index Supreme Court constitutional citations"
+          git push origin HEAD:bulk/official-sources
+      - name: Archive official constitutional instruments
+        run: python scripts/import_official.py
+      - name: Publish official source results
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A data/official vault/Constitution || true
+          git diff --cached --quiet || git commit -m "Record available official texts and source coverage"
+          git push origin HEAD:bulk/official-sources

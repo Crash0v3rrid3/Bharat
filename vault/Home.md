@@ -2,11 +2,10 @@
 
 - [[Constitution/Index|Constitution of India]]
 - [[Constitution/Amendments/Index|Constitutional amendment register]]
-- [[Statutes/Index|All Acts, rules and other statutory documents]]
-- [[Central Acts/Index|Central Acts and rules]]
-- [[State Acts/Index|State and UT legislation]]
-- [[Subordinate Legislation/Index|Subordinate legislation]]
+- [[Statutes/Index|Primary statutory corpus — 10,458 documents]]
+- [[Additional Documents/Index|Additional legal corpus — 35,845 documents]]
+- [[Provisions/Index|Addressable provisions and statutory citations]]
 - [[Judgments/Index|Judicial decisions and sources]]
 - [[Gazette/Index|Gazette and amendments]]
 
-Research corpus: 10,458 imported statutory documents plus the Constitution. Not authoritative legal text; verify against official sources.
+Research corpus. Independent source collections overlap, and not every document is a law in force. Verify source text and legal effects against authoritative sources.
