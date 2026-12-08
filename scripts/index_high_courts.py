@@ -14,7 +14,7 @@ def scan(split,shard,shards,out):
     path=f"datasets/{DATASET}@{REV}/high_courts/{split}.parquet"
     valid={p.stem.removeprefix("Article ").upper().replace("-",""):p.stem.removeprefix("Article ") for p in Path("vault/Constitution/Articles").glob("Article *.md")}
     counts=collections.Counter();links=collections.Counter();scanned=0;linked=0
-    with fs.open(path,"rb",block_size=8*1024*1024) as f:
+    with fs.open(path,"rb",block_size=8*1024*1024,cache_type="readahead") as f:
         pf=pq.ParquetFile(f)
         for g in range(shard,pf.num_row_groups,shards):
             for batch in pf.iter_batches(row_groups=[g],batch_size=1024,columns=["court_name","year","full_text"]):
@@ -46,15 +46,16 @@ def combine(inputs):
     courtmap=collections.defaultdict(list)
     for (c,y),n in counts.items():courtmap[c].append((y,n))
     title="# High Courts — constitutional citation index\n\nSource: "+DATASET+" at revision "+REV+" (CC BY 4.0). Aggregate counts, not case text or holdings.\n\n"
+    by_group=collections.defaultdict(list)
+    for (c,y,a),n in links.items():by_group[(c,y)].append((a,n))
     for c,years in sorted(courtmap.items()):
         slug=re.sub(r"[^a-z0-9]+","-",c.lower()).strip("-")
         title+=f"- [[Judgments/High Courts/{slug}|{c}]] ({sum(n for y,n in years):,} records)\n"
         body=f"# {c}\n\n[[Judgments/High Courts/Index|All High Courts]]\n\n"
         for y,n in sorted(years):
             body+=f"## {y}\n\n{n:,} source records.\n\n"
-            for (cc,yy,a),nn in sorted(links.items()):
-                if (cc,yy)==(c,y):
-                    body+=f"- [[Constitution/Articles/Article {a}|Article {a}]]: {nn:,} records\n"
+            for a,nn in sorted(by_group[(c,y)]):
+                body+=f"- [[Constitution/Articles/Article {a}|Article {a}]]: {nn:,} records\n"
             body+="\n"
         (root/(slug+".md")).write_text(body,encoding="utf-8")
     (root/"Index.md").write_text(title,encoding="utf-8")

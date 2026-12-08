@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   scan:
-    if: github.event.repository.private
+    if: github.repository == 'Crash0v3rrid3/india'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
