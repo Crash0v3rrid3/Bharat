@@ -7,9 +7,9 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Corpus | Imported / indexed | Important limitation |
 |---|---:|---|
 | Constitution | 506 article records, 12 schedules, 3 appendices, preamble | Source records, not independently verified operative text |
-| Constitutional amendments | 106 register entries; 94 automated PDF identities, 9 additional first-page checks, 3 official compilation routes; 2 full text extractions | Source routes for all 106; 104 instrument texts not yet in public vault |
+| Constitutional amendments | 106 register entries; 103 instrument source extractions (11 OCR-review); 326 operation candidates | 3 extraction gaps; no new full text committed; court register TLS unavailable |
 | Constitutional relationship graph | 462 article notes; 27,373 evidence-typed edges | Editorial and court-source mentions, not verified legal holdings |
-| Constitutional history | 153 reconstructed versions; 2 indexed dated editions plus recovered 2020 official PDF source | Unofficial reconstruction; missing historical wording and edition review |
+| Constitutional history | 153 reconstructed versions; chronology and 25 gap-bearing versions indexed; December 2020 edition extracted (256 pages) plus 2 existing dated editions | 13 distinct missing-wording placeholders; no operative-text verification |
 | Primary statutory corpus | 10,458 source notes | May overlap with additional corpus |
 | Additional legal corpus | 35,845 source notes | Includes rules, notifications, circulars and non-legislation |
 | Strict provision pass | 441,249 candidate provisions in 23,062 documents | 23,241 documents without confident boundaries |
@@ -21,9 +21,14 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Instrument reconciliation graph | 19,003 identity candidate groups; 3,897 cross-corpus matches; 72,123 number-anchor matches; 9,875 relationship candidates | Six conflicting Act-number groups; zero equal normalized text fingerprints; no automatic legal equivalence |
 | Structured tribunal archive | 813,168 matters across 15 source files | Year aggregates, not unique judgments or full text |
 | NCLAT | 4,242 archive records | Catalogue only |
-| Central Gazette | 55,474 distinct valid source IDs across 83 months | Metadata only, not a complete archive |
+| Provision text comparison | 72,123 anchor pairs reviewed; 478 additional notes with alternative navigation | 10,804 targeted notes still without alternative navigation; no legal equivalence established |
+| Delegation and commencement | 3,899 delegated-authority candidates; 12,017 commencement clause candidates | Candidate evidence only; actual legal effects unresolved |
+| Central Gazette | 55,474 PDF route candidates; 1,854 ID-to-note edges | 0/4 sampled PDF identities confirmed; not a complete archive |
 
 ## Navigation and verification
+
+- [Amendment evidence](vault/Constitution/Instrument%20Evidence/Index.md) · [Manifest](data/amendment-evidence/manifest.json) · [Constitutional chronology and gaps](vault/Constitution/Reconstructed%20History/Chronology%20and%20gaps.md)
+- [Provision review](vault/Legal%20Graph/Provision%20Review/Index.md) · [Manifest](data/provision-review/manifest.json) · [Gazette evidence](vault/Gazette/Source%20Evidence/Index.md) · [Manifest](data/gazette-evidence/manifest.json)
 
 - [Instrument reconciliation graph](vault/Legal%20Graph/Index.md) · [Manifest](data/legal-graph/manifest.json) · [Graph architecture](docs/legal-graph.md)
 
@@ -39,6 +44,6 @@ Weekly upstream source monitoring is configured; this does not establish operati
 
 ## Remaining work
 
-Verify court date coverage and citation semantics; retrieve and review individual amendment texts; complete historical editions, Gazette and tribunal coverage; improve heading detection where source structure supports it; deduplicate and reconcile instruments against authoritative sources; verify commencement, repeal, amendments and citation relationships.
+See [partial-recovery status](docs/partial-recovery.md) and the individual manifests. Remaining legal verification includes unresolved amendment extractions, OCR proofreading, historical wording gaps, statutory source reconciliation, Gazette PDF verification and tribunal/court text coverage. Candidates are not verified legal relationships.
 
 This public research repository is neither exhaustive nor legally verified. Counts refer to source records, heuristic candidates or catalogue entries, not unique laws in force. Keep unreviewed court text, identifying case metadata and private artifacts outside the public repository. Review source terms, applicable restrictions and redaction before redistribution.
