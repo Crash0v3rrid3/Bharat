@@ -48,9 +48,17 @@ def date(v):
 def cnr(v):
     s=re.sub(r"[^A-Z0-9]","",strv(v).upper())
     return s if re.fullmatch(r"[A-Z]{4}\d{12}",s) else None
+def source_stem(v):
+    # The pinned dataset stores an eSCR source filename stem in its cnr
+    # column for historical SC rows, rather than a modern case CNR.
+    s=strv(v).replace("\\","/").rsplit("/",1)[-1]
+    s=re.sub(r"\.(?:pdf|json|txt)$","",s,flags=re.I)
+    return s.upper() if re.fullmatch(r"(?:19|20)\d{2}_\d{1,3}_\d{1,7}_\d{1,7}_(?:EN|ENG|ENGLISH)",s,re.I) else None
 def keys(row):
     d=date(row.get("decision_date"));c=cnr(row.get("cnr"));t=title(row.get("title"))
     result=[]
+    stems={v for k in ("cnr","path","case_id") if (v:=source_stem(row.get(k)))}
+    for v in sorted(stems):result.append(("escr_source_stem",v))
     if d and c:result.append(("cnr_date",c,d))
     if d and len(t)>=12:result.append(("title_date",t,d))
     return result
@@ -85,6 +93,8 @@ def self_test():
     assert cnr("ABCD012345678901")=="ABCD012345678901"
     assert citations({"citation":"[2020] 5 S.C.R. 12","nc_display":"2024 INSC 123"})=={"SCR:2020:5:12","INSC:2024:0:123"}
     assert key_label("SCR:1950:0:1")=="(1950) SCR 1"
+    assert source_stem("data/pdf/year=1950/english/1950_1_123_456_EN.pdf")=="1950_1_123_456_EN"
+    assert source_stem("ABCD012345678901") is None
 def run():
     files={};missing=[];meta={};metadata_keys=collections.defaultdict(set);citation_map=collections.defaultdict(set);stats=collections.Counter()
     with tempfile.TemporaryDirectory() as td:
@@ -92,7 +102,7 @@ def run():
             p=Path(td)/"metadata.parquet";f=fetch_year(year,p)
             if f is None:
                 missing.append(year);continue
-            pf=pq.ParquetFile(p);cols=[c for c in ("title","cnr","decision_date","citation","nc_display","path") if c in pf.schema_arrow.names]
+            pf=pq.ParquetFile(p);cols=[c for c in ("title","cnr","decision_date","citation","nc_display","path","case_id") if c in pf.schema_arrow.names]
             if not {"citation","nc_display"}.intersection(cols):raise ValueError("metadata lacks reporter fields")
             f["rows"]=pf.metadata.num_rows;f["columns_used"]=cols;files[str(year)]=f
             n=0
@@ -105,7 +115,8 @@ def run():
                     # A unique metadata row is a candidate, not necessarily a unique
                     # judgment. Do not merge duplicates based on caption/date alone.
                     meta[mid]={"year":year,"keys":cs,"join_keys":keys(row)}
-                    for k in meta[mid]["join_keys"]:metadata_keys[k].add(mid)
+                    for k in meta[mid]["join_keys"]:
+                        metadata_keys[k].add(mid);stats["metadata_identity_key_"+k[0]]+=1
                     for c in cs:citation_map[c].add(mid)
             if n!=f["rows"]:raise ValueError("metadata count mismatch")
             p.unlink();print("metadata",year,n,flush=True)
@@ -121,6 +132,7 @@ def run():
                 for row in batch.to_pylist():
                     rr=loc(split,n);n+=1;stats["pinned_sc_rows_scanned"]+=1
                     k=keys(row);found=[]
+                    for x in k:stats["pinned_identity_key_"+x[0]]+=1
                     for x in k:
                         candidates=metadata_keys.get(x,set())
                         if candidates:found.append(candidates)
@@ -130,7 +142,8 @@ def run():
                     mid=next(iter(intersection))
                     # CNR/date preferred; title/date must be an exact unique
                     # normalized pair. Do not publish the input identity fields.
-                    method="cnr_date" if any(x[0]=="cnr_date" and mid in metadata_keys[x] for x in k) else "title_date"
+                    method=next((kind for kind in ("escr_source_stem","cnr_date","title_date") if any(x[0]==kind and mid in metadata_keys[x] for x in k)),None)
+                    if not method:raise ValueError("missing identity method")
                     row_meta[rr]=mid;matches[mid].append((rr,method));stats["source_identity_"+method]+=1
         if n!=expected:raise ValueError(f"pinned SC count mismatch {split}: {n}")
         print("SC identity scan",split,n,flush=True)
@@ -168,7 +181,7 @@ def run():
     dump(DATA/"manifest.json",{"sources":{"metadata":REGISTRY,"license":"CC BY 4.0","pinned_text_dataset":DATASET,"text_revision":REV},
         "files":files,"missing_year_files":missing,"counts":dict(stats),"verification":"explicit_metadata_reporter_key_matches_not_verified_precedent"})
     lines=["# Supreme Court citation metadata resolution","","Source: [Dattam Labs / Indian Supreme Court Judgments]("+REGISTRY+") (CC BY 4.0). Annual metadata files are fingerprinted; the text dataset remains pinned. No identifying party information or raw text is copied.","",
-           "Unique reporter keys identify candidate source records. Title/date or CNR/date joins are candidate identity matches, not verified legal holdings.",""]
+           "Unique reporter keys identify candidate source records. Exact eSCR source stems or title/date and CNR/date joins are candidate identity matches, not verified legal holdings.",""]
     lines.extend(f"- {k.replace('_',' ')}: {v:,}" for k,v in sorted(stats.items()))
     lines.extend(["","## Most cited metadata-resolved reporter references",""])
     counts=collections.Counter(r["target_citation"] for r in result)
