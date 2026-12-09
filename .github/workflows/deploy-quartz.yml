@@ -22,6 +22,8 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             scripts
+            site
+            data
             vault
 
       - name: Stage the web edition
@@ -37,11 +39,18 @@ jobs:
           directory: .quartz-content
           upload-pages-artifact: false
 
+      - name: Build the semantic legal network
+        env:
+          SITE: ${{ steps.quartz.outputs.output }}
+        run: python3 scripts/build_legal_network.py --web-output "$SITE"
+
       - name: Check Pages output
         env:
           SITE: ${{ steps.quartz.outputs.output }}
         run: |
           test -s "$SITE/index.html"
+          test -s "$SITE/legal-network/index.html"
+          test -s "$SITE/legal-network/network.json"
           bytes=$(du --apparent-size --block-size=1 --summarize "$SITE" | cut -f1)
           echo "Generated site size: $bytes bytes"
           if (( bytes > 1000000000 )); then
