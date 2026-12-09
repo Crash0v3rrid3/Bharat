@@ -33,7 +33,8 @@ EDGE_TYPES={
     "repeal_reference":("Repeal annotation","candidate"),
     "court_mentions":("Court citation mentions (aggregate)","candidate"),
     "regulatory_mentions":("Regulatory collection references (aggregate)","candidate"),
-    "judgment_citation":("Reporter citation match","candidate"),
+    "judgment_citation":("Judgment-to-judgment reporter match","candidate"),
+    "reporter_mentions":("Court reporter mentions (aggregate)","candidate"),
 }
 AGENCIES={"cbic":"CBIC","cpcb":"CPCB","dfs":"Department of Financial Services","dgft":"DGFT","irdai":"IRDAI","law-commission":"Law Commission","mca":"MCA","moefcc":"MoEFCC","rbi":"RBI","sebi":"SEBI","state-gst":"State GST","trai":"TRAI"}
 def jsonl(path):
@@ -185,15 +186,42 @@ class Graph:
                                      "Legal Graph/Regulatory Evidence/Collections/"+agency)
                     k="regulatory_mentions"
                 self.edge(source,self.entity(e["target"]),k,"regulatory collection/"+agency)
-        # New metadata-resolved citations only, no inferred treatment.
-        p=DATA/"citation-resolution/supreme-court-resolved.jsonl"
-        if p.is_file():
-            for e in jsonl(p):
-                a=e.get("source_citation");b=e.get("target_citation")
-                if not a or not b:continue
-                x=self.node("case:"+a,a,"judgment",None,"central",citation_only=True)
-                y=self.node("case:"+b,b,"judgment",None,"central",citation_only=True)
-                self.edge(x,y,"judgment_citation","explicit reporter metadata candidate")
+        # Resolve reporter aliases to one explicit metadata record, not a
+        # guessed case identity. Court aggregates remain separate from
+        # individual citing-judgment candidates.
+        cp=DATA/"citation-resolution/citation-index.json"
+        resolved=DATA/"citation-resolution/supreme-court-resolved.jsonl"
+        if cp.is_file() and resolved.is_file():
+            ci=json.loads(cp.read_text(encoding="utf-8"))["keys"]
+            by_label={};meta_aliases=collections.defaultdict(set)
+            for value in ci.values():
+                ml=value["metadata_locator"];key=(ml["year"],ml["row_1_based"])
+                by_label[value["citation"]]=key;meta_aliases[key].add(value["citation"])
+            def prefer(s):
+                return (0 if " INSC " in s else 1 if " SCR " in s else 2 if " SCC " in s else 3,s)
+            def metadata_node(key,label=None):
+                labels=sorted(meta_aliases.get(key,{label or "Reporter citation"}),key=prefer)
+                ident=f"citation-metadata:{key[0]}:{key[1]}"
+                n=self.node(ident,labels[0],"judgment",None,"central",citation_only=True,
+                            aliases=labels,metadata_locator={"year":key[0],"row_1_based":key[1]})
+                # Open the actual annual metadata source; no sensitive case
+                # title, party names or individual document identifiers.
+                self.nodes[n]["url"]="https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/metadata/parquet/year="+str(key[0])+"/metadata.parquet"
+                return n
+            court=self.node("court:Supreme Court","Supreme Court","court","Judgments/Supreme Court/Index")
+            for e in jsonl(resolved):
+                ml=e["target_metadata"];key=(ml["year"],ml["row_1_based"]);target=metadata_node(key,e["target_citation"])
+                self.edge(court,target,"reporter_mentions","Supreme Court metadata-resolved source-row mentions")
+                if own:=by_label.get(e.get("source_citation")):
+                    self.edge(metadata_node(own,e["source_citation"]),target,"judgment_citation","explicit metadata reporter candidate")
+            hp=DATA/"citation-resolution/high-court-resolved-targets.jsonl"
+            if hp.is_file():
+                for e in jsonl(hp):
+                    label=e["court"]+" High Court"
+                    slug=re.sub(r"[^a-z0-9]+","-",e["court"].lower()).strip("-")
+                    src=self.node("court:"+label,label,"court","Judgments/High Courts/"+slug)
+                    ml=e["metadata_locator"];target=metadata_node((ml["year"],ml["row_1_based"]),e["citation"])
+                    self.edge(src,target,"reporter_mentions","High Court metadata-resolved source-row mentions",e["source_row_mentions"])
     def result(self):
         degree=collections.Counter()
         for a,b,k in self.edges:
@@ -239,7 +267,12 @@ def export_native(result):
             # Keep the source accessible while excluding it from the semantic
             # graph using the saved graph query.
             lines.append("[["+n["source"]+"|Read original source note]]")
-        else:lines.append("Reporter-citation label only; no judgment text reproduced.")
+        else:
+            lines.append("Reporter-citation label only; no judgment text reproduced.")
+            if n.get("metadata_locator"):
+                m=n["metadata_locator"];lines.append(f"Metadata year {m['year']}, 1-based row {m['row_1_based']}.")
+                lines.append("[Open annual eSCR-derived metadata source]("+n["url"]+")")
+                lines.append("Parallel reporter labels: "+", ".join(n.get("aliases",[])))
         for direction,rels in (("Outgoing relationships",outgoing[n["id"]]),("Incoming relationships",incoming[n["id"]])):
             if not rels:continue
             lines.extend(["","## "+direction,""])
