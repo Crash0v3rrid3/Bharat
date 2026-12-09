@@ -19,6 +19,7 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | High Courts | 14,600,029 source rows scanned; 1,807,562 with references; 2,060,652 citation candidates | 25 court labels; zero unknown; aggregate mentions, not verified cases or holdings |
 | Structured legislation and regulations | 1,098,269 checksum-verified source rows; 22,264 instrument IDs; 3,935 match candidates | Catalogue and local import only; possible overlap |
 | Instrument reconciliation graph | 19,003 identity candidate groups; 3,897 cross-corpus matches; 72,123 number-anchor matches; 9,875 relationship candidates | Six conflicting Act-number groups; zero equal normalized text fingerprints; no automatic legal equivalence |
+| Regulatory reconciliation | 554,191 source rows; 12,152 source instrument IDs; 23,020 reference candidates; 1,579 commencement clauses | All 12 collections scanned; 76 instrument-match candidates, 21 ambiguous groups; no legal equivalence asserted |
 | Structured tribunal archive | 813,168 matters across 15 source files | Year aggregates, not unique judgments or full text |
 | NCLAT | 4,242 archive records | Catalogue only |
 | Provision text comparison | 72,123 anchor pairs reviewed; 478 additional notes with alternative navigation | 10,804 targeted notes still without alternative navigation; no legal equivalence established |
@@ -26,6 +27,8 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Central Gazette | 55,474 PDF route candidates; 1,854 ID-to-note edges | 0/4 sampled PDF identities confirmed; not a complete archive |
 
 ## Navigation and verification
+
+- [Regulatory evidence](vault/Legal%20Graph/Regulatory%20Evidence/Index.md) · [Manifest](data/regulatory-evidence/manifest.json)
 
 - [Amendment evidence](vault/Constitution/Instrument%20Evidence/Index.md) · [Manifest](data/amendment-evidence/manifest.json) · [Constitutional chronology and gaps](vault/Constitution/Reconstructed%20History/Chronology%20and%20gaps.md)
 - [Provision review](vault/Legal%20Graph/Provision%20Review/Index.md) · [Manifest](data/provision-review/manifest.json) · [Gazette evidence](vault/Gazette/Source%20Evidence/Index.md) · [Manifest](data/gazette-evidence/manifest.json)
