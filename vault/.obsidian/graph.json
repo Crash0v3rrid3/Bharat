@@ -1,0 +1,65 @@
+{
+  "collapseFilter": false,
+  "search": "path:\"Legal Network/Nodes\"",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapseColorGroups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#legal-article",
+      "color": {
+        "a": 1,
+        "rgb": 3766983
+      }
+    },
+    {
+      "query": "tag:#legal-amendment",
+      "color": {
+        "a": 1,
+        "rgb": 13536053
+      }
+    },
+    {
+      "query": "tag:#legal-instrument",
+      "color": {
+        "a": 1,
+        "rgb": 3578219
+      }
+    },
+    {
+      "query": "tag:#legal-provision",
+      "color": {
+        "a": 1,
+        "rgb": 2467232
+      }
+    },
+    {
+      "query": "tag:#legal-judgment",
+      "color": {
+        "a": 1,
+        "rgb": 8027593
+      }
+    },
+    {
+      "query": "tag:#legal-court",
+      "color": {
+        "a": 1,
+        "rgb": 9594559
+      }
+    }
+  ],
+  "collapseDisplay": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapseForces": false,
+  "centerStrength": 0.2,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 140,
+  "scale": 1,
+  "close": false
+}
