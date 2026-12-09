@@ -4,7 +4,7 @@ This records completed processing separately from open legal verification. Do no
 
 | Workstream | Completed processing | Remaining |
 |---|---|---|
-| Amendment instruments | 103/106 PDF extractions; 11 require OCR review; 326 operation candidates | 66, 91, 92 unresolved extraction(s); proofreading, legal effect and official register reconciliation |
+| Amendment instruments | 106/106 PDF extractions; 12 require OCR review; 326 operation candidates | Proofreading, legal effect and official register reconciliation |
 | Dated Constitution editions | 256-page 2020 edition extracted, fingerprinted, with no blank text pages; two other dated editions indexed | Independently verify wording and historical application |
 | Historical reconstruction | Chronology for 153 versions; 25 gap-bearing versions, 13 distinct placeholders | Recover actual prior wording from authentic historical sources |
 | Provision comparison | All 72,123 anchor pairs mechanically compared; 478 more notes have alternative structured navigation | 10,804 targeted notes lack alternative navigation; no exact equivalences established |
