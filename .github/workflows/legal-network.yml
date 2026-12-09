@@ -1,0 +1,54 @@
+name: Generate legal entity network
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/legal-network.yml']
+permissions:
+  contents: write
+concurrency:
+  group: legal-network
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            site
+            data
+            vault
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build_legal_network.py --native --web-output local/network-site
+      - name: Validate browser data and native node count
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("local/network-site/legal-network/network.json").read_text())
+          m=r["manifest"]
+          assert m["index_nodes"]==0
+          assert m["nodes"]==len(r["nodes"])
+          assert m["edges"]==len(r["edges"])
+          ids={n["id"] for n in r["nodes"]}
+          assert len(ids)==m["nodes"]
+          assert all(e["source"] in ids and e["target"] in ids for e in r["edges"])
+          assert len(list(Path("vault/Legal Network/Nodes").glob("*.md")))==m["nodes"]
+          print(m)
+          PY
+          test -s local/network-site/legal-network/index.html
+      - name: Publish semantic network and native notes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/legal-network "vault/Legal Network"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish named legal entities and typed graph projection"
+          git pull --rebase origin main
+          git push origin HEAD:main
