@@ -206,7 +206,7 @@ def main():
     jsonl(DATA/"recovered.jsonl",out);jsonl(DATA/"unresolved.jsonl",(backlog[x] for x in sorted(unresolved)))
     counts.update({"original_review_notes":len(backlog),"additional_provision_navigation_notes":len(recovered_strict),
                    "additional_source_row_only_notes":len(recovered_rows),"remaining_without_any_alternative_navigation":len(unresolved),
-                   "remaining_without_alternative_provision_navigation":len(backlog-recovered_strict),"act_number_conflict_groups_indexed":len(conflicts)})
+                   "remaining_without_alternative_provision_navigation":len(set(backlog)-recovered_strict),"act_number_conflict_groups_indexed":len(conflicts)})
     dump(DATA/"manifest.json",{"counts":dict(counts),"unresolved_reasons":dict(skips),"release":VERSION,
                                "verification":"candidate_source_navigation_not_legal_equivalence"})
     lines=["# Statutory source recovery","","Alternative source pointers, not repaired source wording or merged instruments.","",
