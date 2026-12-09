@@ -22,11 +22,14 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Regulatory reconciliation | 554,191 source rows; 12,152 source instrument IDs; 23,020 reference candidates; 1,579 commencement clauses | All 12 collections scanned; 76 instrument-match candidates, 21 ambiguous groups; no legal equivalence asserted |
 | Structured tribunal archive | 813,168 matters across 15 source files | Year aggregates, not unique judgments or full text |
 | NCLAT | 4,242 archive records | Catalogue only |
+| Alternative statutory recovery | 469,280 structured rows scanned; 1,264 additional provision-navigation notes; 595 source-row-only notes | 8,945 of this review queue lack alternative navigation; 6 Act-number conflicts indexed for review |
 | Provision text comparison | 72,123 anchor pairs reviewed; 478 additional notes with alternative navigation | 10,804 targeted notes still without alternative navigation; no legal equivalence established |
 | Delegation and commencement | 3,899 delegated-authority candidates; 12,017 commencement clause candidates | Candidate evidence only; actual legal effects unresolved |
 | Central Gazette | 55,474 PDF route candidates; 1,854 ID-to-note edges | 0/4 sampled PDF identities confirmed; not a complete archive |
 
 ## Navigation and verification
+
+- [Alternative statutory recovery](vault/Legal%20Graph/Statutory%20Recovery/Index.md) · [Manifest](data/statutory-recovery/manifest.json)
 
 - [Regulatory evidence](vault/Legal%20Graph/Regulatory%20Evidence/Index.md) · [Manifest](data/regulatory-evidence/manifest.json)
 
