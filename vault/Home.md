@@ -1,5 +1,9 @@
 # Bharat — Legal knowledge vault
 
+**[Explore the interactive Legal Network](https://crash0v3rrid3.github.io/Bharat/legal-network/)** — named legal entities, typed relationship evidence and search.
+
+- [[Legal Network/Network Guide|Obsidian semantic graph guide]]
+
 - [[Constitution/Index|Constitution of India]]
 - [[Legal Graph/Index|Instrument reconciliation and statutory relationship graph]]
 - [[Legal Graph/Regulatory Evidence/Index|Regulatory evidence — 554,191 source rows across 12 collections]]
@@ -12,6 +16,7 @@
 - [[Constitution/Amendment Sources/Recovery|94 automated amendment PDF identities]]
 - [[Constitution/Amendment Sources/Complete Source Routes|Source routes for all 106 amendment Acts]]
 - [[Judgments/Supreme Court/Index|Supreme Court citation index]]
+- [[Judgments/Precedent Evidence/Citation Metadata Resolution|Reporter citation metadata resolution]]
 - [[Judgments/High Courts/Index|High Court citation aggregates — 14.6 million records across 25 courts]]
 - [[Statutes/Index|Primary statutory corpus — 10,458 documents]]
 - [[Additional Documents/Index|Additional legal corpus — 35,845 documents]]
