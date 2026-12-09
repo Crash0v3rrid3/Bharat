@@ -1326,12 +1326,15 @@
     "unique_reporter_keys": 25852,
     "ambiguous_reporter_keys": 4921,
     "pinned_sc_rows_scanned": 50053,
-    "pinned_identity_key_escr_source_stem": 11051,
-    "reporter_keys_linked_to_unique_pinned_row": 0,
-    "unique_metadata_rows_linked_to_pinned_row": 0,
+    "pinned_identity_key_escr_source_stem": 15232,
+    "pinned_rows_with_corroborated_printed_reporter_key": 846,
+    "source_identity_filename_and_printed_scr_page": 579,
+    "reporter_keys_linked_to_unique_pinned_row": 579,
+    "unique_metadata_rows_linked_to_pinned_row": 579,
     "prior_sc_mention_candidates": 29828,
     "mentions_without_unique_metadata_key": 24605,
     "mentions_resolved_to_metadata_candidate": 5205,
+    "mentions_resolved_to_pinned_row_candidate": 950,
     "chronology_conflicts": 18
   },
   "verification": "explicit_metadata_reporter_key_matches_not_verified_precedent"
