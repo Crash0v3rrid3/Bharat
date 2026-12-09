@@ -1,0 +1,135 @@
+name: High Court citation metadata resolution
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/high-court-citation-resolution.yml']
+permissions:
+  contents: write
+concurrency:
+  group: hc-metadata-resolution
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: data/citation-resolution
+      - run: test -s data/citation-resolution/citation-index.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: citation-index-snapshot
+          path: data/citation-resolution/citation-index.json
+          retention-days: 7
+  scan:
+    needs: snapshot
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - split: train
+            shard: 0
+            shards: 8
+          - split: train
+            shard: 1
+            shards: 8
+          - split: train
+            shard: 2
+            shards: 8
+          - split: train
+            shard: 3
+            shards: 8
+          - split: train
+            shard: 4
+            shards: 8
+          - split: train
+            shard: 5
+            shards: 8
+          - split: train
+            shard: 6
+            shards: 8
+          - split: train
+            shard: 7
+            shards: 8
+          - split: test
+            shard: 0
+            shards: 2
+          - split: test
+            shard: 1
+            shards: 2
+          - split: validation
+            shard: 0
+            shards: 2
+          - split: validation
+            shard: 1
+            shards: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'huggingface_hub>=0.34,<2' 'pyarrow>=18,<24'
+      - uses: actions/download-artifact@v4
+        with:
+          name: citation-index-snapshot
+          path: local/citation-index
+      - run: python scripts/resolve_high_court_citations.py --split ${{ matrix.split }} --shard ${{ matrix.shard }} --shards ${{ matrix.shards }} --out results/${{ matrix.split }}-${{ matrix.shard }}.json
+        env:
+          CITATION_INDEX_PATH: local/citation-index/citation-index.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hc-resolution-${{ matrix.split }}-${{ matrix.shard }}
+          path: results/*.json
+          retention-days: 7
+  publish:
+    needs: scan
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts
+            data/citation-resolution
+            data/precedent-evidence
+            vault/Judgments/Precedent Evidence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'huggingface_hub>=0.34,<2' 'pyarrow>=18,<24'
+      - uses: actions/download-artifact@v4
+        with:
+          name: citation-index-snapshot
+          path: local/citation-index
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hc-resolution-*
+          path: results
+          merge-multiple: true
+      - run: python scripts/resolve_high_court_citations.py --combine results
+        env:
+          CITATION_INDEX_PATH: local/citation-index/citation-index.json
+      - name: Publish metadata reference aggregates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/citation-resolution/hc-manifest.json data/citation-resolution/high-court-resolved-targets.jsonl data/citation-resolution/high-court-reporter-refs.jsonl "vault/Judgments/Precedent Evidence/High Court Citation Metadata Resolution.md"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish all High Court eSCR metadata citation matches"
+          for attempt in 1 2 3 4; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 3))
+          done
+          exit 1
