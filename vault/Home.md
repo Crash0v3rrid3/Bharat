@@ -33,6 +33,7 @@ Research corpus. Independent source collections overlap, and not every document 
 - [[Constitution/Instrument Evidence/December 2020 Edition|December 2020 Constitution edition evidence]]
 - [[Constitution/Reconstructed History/Chronology and gaps|Constitutional chronology and wording gaps]]
 - [[Legal Graph/Provision Review/Index|Provision text comparison and source review]]
+- [[Legal Graph/Statutory Recovery/Index|Alternative statutory source recovery and Act-number conflict review]]
 - [[Gazette/Source Evidence/Index|Gazette source routes and document links]]
 - [[Gazette/Source Evidence/Delegated Authority|Delegated authority evidence]]
 - [[Gazette/Source Evidence/Commencement|Commencement evidence]]
