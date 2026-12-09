@@ -1,0 +1,11 @@
+extends: default
+configuration:
+  pageTitle: Bharat — Legal knowledge vault
+  baseUrl: crash0v3rrid3.github.io/Bharat
+  analytics: null
+  prefetch: hover
+  publishAssets: referenced
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    options:
+      priority: [frontmatter]
