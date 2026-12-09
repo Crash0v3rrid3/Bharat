@@ -1,0 +1,22 @@
+{
+  "revision": "30e604222ae94c9881dd42626b2cd07294cf1e56",
+  "citation_index_sha256": "6dc815719e9620c5a98fc80f4b3d6127f9c0b7fc9e847a6054c587a54b9ff27a",
+  "counts": {
+    "rows_scanned": 14600029,
+    "citation_bearing_rows": 1336108,
+    "citation_mentions": 4392881,
+    "no_unique_metadata_key": 4360615,
+    "resolved_citation_mentions": 32262,
+    "rows_with_resolved_citations": 24847,
+    "distinct_source_row_to_metadata_pairs": 32262,
+    "chronology_conflicts": 4,
+    "courts": 25,
+    "distinct_metadata_target_records": 3123
+  },
+  "split_rows": {
+    "test": 1457934,
+    "train": 11682776,
+    "validation": 1459319
+  },
+  "verification": "aggregate_reporter_metadata_candidate_matches_not_legal_precedent"
+}
