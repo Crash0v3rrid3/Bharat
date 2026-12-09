@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bharat · Legal Network</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f8fa;--panel:#fff;--fg:#17212c;--muted:#64748b;--line:#dce3ea;--accent:#195f83;--edge:#a4b2c0}
+@media(prefers-color-scheme:dark){:root{--bg:#111820;--panel:#19232d;--fg:#e6edf3;--muted:#9daebf;--line:#31404f;--accent:#8ac4e4;--edge:#536b7e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.55 system-ui,-apple-system,sans-serif}a{color:var(--accent)}header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 24px;border-bottom:1px solid var(--line);background:var(--panel)}h1,h2,h3,p{margin:0}h1{font-size:20px;letter-spacing:-.03em}h2{font-size:16px}h3{font-size:14px}small,.muted{color:var(--muted)}main{display:grid;grid-template-columns:minmax(250px,310px) minmax(0,1fr) minmax(250px,320px);gap:12px;padding:12px;min-height:calc(100dvh - 75px)}aside,.graph{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-width:0}aside{padding:16px;overflow:auto;max-height:calc(100dvh - 105px)}.graph{display:flex;flex-direction:column;overflow:hidden;min-height:520px}.graph-head{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}input,select,button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 10px}input[type=search]{width:100%;margin-top:8px}button{cursor:pointer}button:hover,button:focus-visible{border-color:var(--accent)}button[aria-pressed=true]{outline:2px solid var(--accent)}button:disabled{opacity:.5;cursor:default}.section{margin-top:20px;padding-top:15px;border-top:1px solid var(--line)}.results{display:flex;flex-direction:column;gap:5px;margin-top:9px}.result{text-align:left;overflow-wrap:anywhere}.result small{display:block}.filters{display:grid;gap:7px;margin-top:8px}.filters label{display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13px}.filters input{accent-color:var(--accent)}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}.meta{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.chip{border:1px solid var(--line);border-radius:99px;padding:2px 8px;font-size:11px;color:var(--muted)}.graph svg{width:100%;height:100%;min-height:490px;flex:1;touch-action:none;background:radial-gradient(circle,var(--line) .6px,transparent 1px) 0 0 / 18px 18px}.node{cursor:pointer}.node text{pointer-events:none;fill:var(--fg);font-size:10px;paint-order:stroke;stroke:var(--panel);stroke-width:3px;stroke-linejoin:round}.node circle{stroke:var(--panel);stroke-width:2px}.node:focus-visible circle,.node:hover circle{stroke:var(--accent);stroke-width:3px}.edge{stroke:var(--edge);stroke-opacity:.64;stroke-width:1.3;fill:none}.edge.candidate{stroke-dasharray:3 2}.edge-label{fill:var(--muted);font-size:9px;paint-order:stroke;stroke:var(--panel);stroke-width:3px;pointer-events:none}.rel{padding:10px 0;border-bottom:1px solid var(--line)}.rel button{display:block;text-align:left;width:100%;border:0;padding:0;background:none;overflow-wrap:anywhere}.rel small{display:block}.graph-foot{padding:9px 14px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.error{padding:20px;color:#b45309}.count{font-variant-numeric:tabular-nums;font-weight:600}.toolbar{display:flex;gap:5px;flex-wrap:wrap}.selected{overflow-wrap:anywhere}.note{font-size:12px;color:var(--muted);margin-top:8px}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}.legend{display:flex;gap:9px;flex-wrap:wrap;margin-top:8px;font-size:11px;color:var(--muted)}.legend span{display:flex;gap:4px;align-items:center}
+@media(max-width:1050px){main{grid-template-columns:230px minmax(0,1fr)}aside:last-child{grid-column:1/-1;max-height:360px}.graph{min-height:500px}}
+@media(max-width:650px){header{padding:12px 14px}main{display:flex;flex-direction:column;padding:8px}aside{max-height:none}.graph{height:560px}.graph svg{min-height:440px}.filters{grid-template-columns:1fr 1fr}.results{max-height:210px;overflow:auto}.graph-head{padding:9px 12px}}
+</style>
+</head>
+<body>
+<header><div><h1>Bharat · Legal Network</h1><small id="stats">Loading legal evidence…</small></div><a href="../">Back to vault</a></header>
+<main>
+<aside aria-label="Network controls">
+<h2>Find a legal entity</h2>
+<input id="search" type="search" placeholder="Article 21, Companies Act…" aria-label="Search legal entities" autocomplete="off">
+<div class="controls"><select id="type" aria-label="Entity type"><option value="">All entity types</option></select><select id="jur" aria-label="Jurisdiction"><option value="">All jurisdictions</option></select></div>
+<div class="results" id="results" aria-live="polite"></div>
+<div class="section"><h3>Relationship types</h3><div id="filters" class="filters"></div></div>
+<div class="section"><h3>Graph scope</h3><div class="controls"><label for="depth">Depth</label><select id="depth"><option value="1" selected>1 hop</option><option value="2">2 hops</option></select><label for="limit">Nodes</label><select id="limit"><option value="24">24</option><option value="48" selected>48</option><option value="100">100</option></select></div><p class="note">The graph is centred on a selected legal entity. Search covers the full indexed network; the canvas shows a bounded neighbourhood.</p></div>
+<div class="section"><h3>Entity types</h3><div id="legend" class="legend"></div></div>
+</aside>
+<section class="graph" aria-label="Interactive legal network">
+<div class="graph-head"><div><h2 id="focus">Legal relationships</h2><small id="scope"></small></div><div class="toolbar"><button id="back" title="Previous focus">Back</button><button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button><button id="reset" title="Reset view">Reset</button></div></div>
+<svg id="canvas" role="img" aria-label="Legal entity relationship graph" viewBox="0 0 1000 700"></svg>
+<div class="graph-foot">Select a node to explore its neighbourhood. Drag the background to pan; scroll or use the zoom buttons. Dashed edges are evidence candidates, not verified legal effect.</div>
+</section>
+<aside aria-label="Selected entity details"><h2>Selected entity</h2><div id="detail" class="section selected"></div><div id="relations" class="section"></div><p class="note">Counts refer to source evidence occurrences; overlapping corpora may repeat evidence. A reference is not a finding of validity, repeal, or binding precedent.</p></aside>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),svg=$("canvas"),NS="http://www.w3.org/2000/svg";
+const palette={constitution:"#64748b",part:"#64748b",preamble:"#64748b",schedule:"#64748b",article:"#397ac7",amendment:"#ce8b35",instrument:"#36996b",provision:"#25a5a0",court:"#9266bf",collection:"#bb657e",judgment:"#7a5dc9"};
+const kindLabel={constitution:"Constitution",part:"Constitutional part",preamble:"Preamble",schedule:"Schedule",article:"Article",amendment:"Amendment",instrument:"Instrument",provision:"Provision",court:"Court",collection:"Source collection",judgment:"Reporter citation"};
+let data,nodes,adj,focus,history=[],active=new Set(),transform={x:0,y:0,s:1},layer,visible=new Set();
+function el(name,text,cls){const e=document.createElement(name);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
+function svgEl(name,attrs={}){const e=document.createElementNS(NS,name);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));return e}
+function clean(s){return s.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim()}
+function fmt(n){return Number(n).toLocaleString("en-IN")}
+function relations(id){return (adj.get(id)||[]).filter(e=>active.has(e.kind))}
+function other(e,id){return e.source===id?e.target:e.source}
+function select(id,push=true){if(!nodes.has(id))return;if(push&&focus&&focus!==id)history.push(focus);focus=id;transform={x:0,y:0,s:1};$("back").disabled=!history.length;draw();details()}
+function resultList(){const q=clean($("search").value),k=$("type").value,j=$("jur").value;let items=[];
+  for(const n of data.nodes){if(k&&n.kind!==k||j&&n.jurisdiction!==j)continue;
+    const hay=clean(n.label+" "+(n.jurisdiction||""));if(q&&!q.split(" ").every(t=>hay.includes(t)))continue;
+    const exact=clean(n.label)===q?3:clean(n.label).startsWith(q)?2:0;items.push({n,exact});}
+  items.sort((a,b)=>b.exact-a.exact||b.n.degree-a.n.degree||a.n.label.localeCompare(b.n.label));const box=$("results");box.replaceChildren();
+  const caption=el("small",fmt(items.length)+" matching entities");box.append(caption);
+  for(const {n} of items.slice(0,12)){const b=el("button",n.label,"result");b.append(el("small",(kindLabel[n.kind]||n.kind)+(n.jurisdiction?" · "+n.jurisdiction:"")+" · "+fmt(n.degree)+" links"));b.onclick=()=>select(n.id);box.append(b);}
+}
+function neighbourhood(){const limit=+$("limit").value,depth=+$("depth").value,levels=new Map([[focus,0]]),queue=[focus];
+  // Sort by specific legal edges before large court/collection aggregate edges.
+  for(let i=0;i<queue.length&&levels.size<limit;i++){let id=queue[i],level=levels.get(id);if(level>=depth)continue;
+    let rr=relations(id).slice().sort((a,b)=>{let aa=nodes.get(other(a,id)),bb=nodes.get(other(b,id));let pa=["court","collection"].includes(aa.kind)?1:0,pb=["court","collection"].includes(bb.kind)?1:0;return pa-pb||b.count-a.count||aa.label.localeCompare(bb.label)});
+    for(const e of rr){let o=other(e,id);if(levels.has(o))continue;levels.set(o,level+1);queue.push(o);if(levels.size>=limit)break;}}
+  return levels;
+}
+function applyTransform(){if(layer)layer.setAttribute("transform","translate("+transform.x+" "+transform.y+") scale("+transform.s+")")}
+function draw(){const n=nodes.get(focus),levels=neighbourhood();visible=new Set(levels.keys());$("focus").textContent=n.label;$("scope").textContent=fmt(levels.size)+" visible entities · "+fmt(relations(focus).length)+" filtered incident relationships";
+  svg.replaceChildren();let defs=svgEl("defs"),marker=svgEl("marker",{id:"arrow",viewBox:"0 0 10 10",refX:8,refY:5,markerWidth:5,markerHeight:5,orient:"auto-start-reverse"});marker.append(svgEl("path",{d:"M 0 0 L 10 5 L 0 10 z",fill:"var(--edge)"}));defs.append(marker);svg.append(defs);layer=svgEl("g");svg.append(layer);
+  let positions=new Map([[focus,{x:500,y:350}]]);for(let d=1;d<=2;d++){let ids=[...levels].filter(([id,l])=>l===d).map(([id])=>id);ids.sort((a,b)=>nodes.get(a).kind.localeCompare(nodes.get(b).kind)||nodes.get(a).label.localeCompare(nodes.get(b).label));const rx=d===1?(+ $("depth").value===1?365:240):420,ry=d===1?(+ $("depth").value===1?270:180):300;
+    ids.forEach((id,i)=>{let a=(2*Math.PI*i/Math.max(1,ids.length))-Math.PI/2;positions.set(id,{x:500+rx*Math.cos(a),y:350+ry*Math.sin(a)})});}
+  let edges=[];for(const e of data.edges){if(visible.has(e.source)&&visible.has(e.target)&&active.has(e.kind))edges.push(e)}
+  const limited=edges.slice(0,500);for(const e of limited){let a=positions.get(e.source),b=positions.get(e.target);let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;let line=svgEl("line",{x1:a.x+dx/d*8,y1:a.y+dy/d*8,x2:b.x-dx/d*12,y2:b.y-dy/d*12,class:"edge "+(data.edgeTypes[e.kind].verification==="candidate"?"candidate":""),"marker-end":"url(#arrow)"});let title=svgEl("title");title.textContent=data.edgeTypes[e.kind].label+" · "+fmt(e.count)+" evidence occurrences";line.append(title);layer.append(line);
+    if(levels.size<=12&&(e.source===focus||e.target===focus)){const t=svgEl("text",{x:(a.x+b.x)/2,y:(a.y+b.y)/2-5,"text-anchor":"middle",class:"edge-label"});t.textContent=data.edgeTypes[e.kind].label;layer.append(t);}}
+  for(const [id,p] of positions){let nn=nodes.get(id),selected=id===focus,g=svgEl("g",{class:"node",tabindex:0,role:"button","aria-label":nn.label,transform:"translate("+p.x+" "+p.y+")"});let rad=selected?15:Math.min(10,5+Math.log2(nn.degree+1)*.7);g.append(svgEl("circle",{r:rad,fill:palette[nn.kind]||"#64748b"}));let t=svgEl("text",{x:0,y:-rad-7,"text-anchor":"middle","font-weight":selected?700:500});t.textContent=nn.label.length>(selected?60:31)?nn.label.slice(0,(selected?59:30))+"…":nn.label;g.append(t);let title=svgEl("title");title.textContent=nn.label;g.append(title);g.onclick=e=>{e.stopPropagation();select(id)};g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select(id)}};layer.append(g);}
+  applyTransform();
+}
+function details(){const n=nodes.get(focus),box=$("detail");box.replaceChildren(el("h2",n.label));let meta=el("div",undefined,"meta");meta.append(el("span",kindLabel[n.kind]||n.kind,"chip"));if(n.jurisdiction)meta.append(el("span",n.jurisdiction,"chip"));if(n.candidate_identity)meta.append(el("span","Candidate identity","chip"));box.append(meta);
+  if(n.url){let a=el("a","Open source note ↗");a.href=n.url;a.target="_blank";a.rel="noopener noreferrer";box.append(a)}else box.append(el("p","Reporter citation label; source identity requires legal review.","note"));
+  let rr=relations(focus).slice().sort((a,b)=>b.count-a.count||a.kind.localeCompare(b.kind));const rel=$("relations");rel.replaceChildren(el("h3",fmt(rr.length)+" incident relationships"));if(!rr.length)rel.append(el("p","No relationships match the selected filters.","note"));
+  for(const e of rr.slice(0,150)){const o=nodes.get(other(e,focus)),row=el("div",undefined,"rel"),b=el("button",(e.source===focus?"→ ":"← ")+o.label);b.onclick=()=>select(o.id);row.append(b,el("small",data.edgeTypes[e.kind].label+" · "+fmt(e.count)+" evidence occurrence"+(e.count===1?"":"s")));let ev=Object.entries(e.evidence).map(([k,v])=>k+" ("+fmt(v)+")").join("; ");row.append(el("small",ev));rel.append(row)}
+  if(rr.length>150)rel.append(el("small","Showing the first 150 filtered relationships. Narrow the filters to inspect others."));
+}
+function zoom(f){transform.s=Math.max(.45,Math.min(4,transform.s*f));applyTransform()}
+let drag=null;svg.addEventListener("pointerdown",e=>{if(e.target.closest(".node"))return;drag={x:e.clientX,y:e.clientY,tx:transform.x,ty:transform.y};svg.setPointerCapture(e.pointerId)});svg.addEventListener("pointermove",e=>{if(!drag)return;let r=svg.getBoundingClientRect();transform.x=drag.tx+(e.clientX-drag.x)*1000/r.width;transform.y=drag.ty+(e.clientY-drag.y)*700/r.height;applyTransform()});svg.addEventListener("pointerup",()=>drag=null);svg.addEventListener("pointercancel",()=>drag=null);svg.addEventListener("wheel",e=>{e.preventDefault();zoom(e.deltaY<0?1.12:1/1.12)},{passive:false});
+$("zin").onclick=()=>zoom(1.2);$("zout").onclick=()=>zoom(1/1.2);$("reset").onclick=()=>{transform={x:0,y:0,s:1};applyTransform()};$("back").onclick=()=>{if(history.length)select(history.pop(),false)};
+async function init(){try{const res=await fetch("./network.json");if(!res.ok)throw Error("Could not load network data ("+res.status+")");data=await res.json();nodes=new Map(data.nodes.map(n=>[n.id,n]));adj=new Map();for(const e of data.edges){for(const id of [e.source,e.target]){if(!adj.has(id))adj.set(id,[]);adj.get(id).push(e)}}
+  $("stats").textContent=fmt(data.manifest.nodes)+" legal entities · "+fmt(data.manifest.edges)+" typed relationships · no index nodes";
+  for(const k of [...new Set(data.nodes.map(n=>n.kind))].sort()){const o=el("option",kindLabel[k]||k);o.value=k;$("type").append(o);let l=el("span");let d=el("i",undefined,"dot");d.style.background=palette[k]||"#64748b";l.append(d,document.createTextNode(kindLabel[k]||k));$("legend").append(l)}
+  for(const j of [...new Set(data.nodes.map(n=>n.jurisdiction).filter(Boolean))].sort()){let o=el("option",j);o.value=j;$("jur").append(o)}
+  for(const [k,v] of Object.entries(data.edgeTypes)){let l=el("label"),c=el("input");c.type="checkbox";c.checked=!["court_mentions","regulatory_mentions"].includes(k);if(c.checked)active.add(k);c.onchange=()=>{if(c.checked)active.add(k);else active.delete(k);draw();details()};l.append(c,document.createTextNode(v.label));$("filters").append(l)}
+  $("search").oninput=resultList;$("type").onchange=resultList;$("jur").onchange=resultList;$("depth").onchange=draw;$("limit").onchange=draw;
+  const q=new URLSearchParams(location.search).get("q");if(q)$("search").value=q;
+  const defaultNode=data.nodes.find(n=>n.id==="Constitution/Articles/Article 14")||data.nodes.filter(n=>n.degree>0).sort((a,b)=>b.degree-a.degree)[0];
+  let matches=q?data.nodes.filter(n=>clean(n.label).startsWith(clean(q))).sort((a,b)=>b.degree-a.degree):[];
+  select((matches[0]||defaultNode).id,false);resultList();
+}catch(e){$("stats").textContent="Network data unavailable";$("scope").textContent=e.message;}}
+init();
+</script>
+</body></html>
