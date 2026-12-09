@@ -25,7 +25,7 @@ def tracked_vault_paths():
                 yield path
 
 
-def rewrite_links(markdown, source, bulk_notes, github_base):
+def rewrite_links(markdown, source, bulk_notes, catalogue_indexes, github_base):
     def replace(match):
         target, _, alias = match[1].partition("|")
         name, _, heading = target.strip().partition("#")
@@ -35,6 +35,9 @@ def rewrite_links(markdown, source, bulk_notes, github_base):
         relative = posixpath.normpath(posixpath.join(source.parent.as_posix(), name))
         note = bulk_notes.get(name) or bulk_notes.get(relative)
         if note is None:
+            if name in catalogue_indexes and not target.lstrip().startswith("/"):
+                # Quartz can otherwise resolve Folder/Index to a note named Folder.
+                return match[0].replace("[[", "[[/", 1)
             return match[0]
         url = github_base + quote(note.as_posix())
         if heading and not heading.startswith("^"):
@@ -60,6 +63,11 @@ def main():
         if path.parts[0] in BULK_FOLDERS and GENERATED_NOTE.search(path.name)
     }
     bulk_paths = set(bulk_notes.values())
+    catalogue_indexes = {
+        path.with_suffix("").as_posix()
+        for path in paths
+        if len(path.parts) > 1 and path.name.lower() == "index.md"
+    }
 
     output.mkdir()
     published = 0
@@ -71,7 +79,8 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         if path.suffix.lower() == ".md":
             markdown = source.read_text(encoding="utf-8")
-            target.write_text(rewrite_links(markdown, path, bulk_notes, github_base), encoding="utf-8")
+            markdown = rewrite_links(markdown, path, bulk_notes, catalogue_indexes, github_base)
+            target.write_text(markdown, encoding="utf-8")
             published += 1
         else:
             shutil.copyfile(source, target)
