@@ -9,3 +9,7 @@
 - `scripts/regulatory_evidence.py` and `scripts/statutory_recovery.py`: reconcile the regulatory corpus and recover alternative source navigation with checksum and candidate-identity checks.
 
 Full historical versions require authenticated dated source editions; do not reverse-engineer missing text from amendment titles. Full tribunal, Gazette and historical coverage is not yet available from these sources.
+
+## Semantic legal network
+
+`scripts/build_legal_network.py` projects typed source evidence into a separate, navigation-free graph. It does not rewrite source texts. For Obsidian, run `python scripts/build_legal_network.py --native` and open Graph View with the filter `path:"Legal Network/Nodes"`. For the web, `python scripts/build_legal_network.py --web-output public` produces a self-contained browser explorer and data file under `public/legal-network/`; serve that directory over HTTP. Quartz's generic graph is disabled because its link index excludes most bulk legal notes. The Pages build stages the dedicated legal explorer alongside the catalogues and excludes duplicate native graph notes. Every edge retains its type, source evidence count and candidate status. A bounded one/two-hop neighbourhood, rather than all nodes at once, is the default. Reporter metadata source: Dattam Labs/Vanga, Indian Supreme Court Judgments, CC BY 4.0, https://registry.opendata.aws/indian-supreme-court-judgments/; the text corpus remains at the pinned overthelex revision. Reporter metadata and pinned-row joins are candidates, not independently verified precedents.
