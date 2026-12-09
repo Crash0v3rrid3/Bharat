@@ -73,7 +73,7 @@ def main():
     published = 0
     for path in paths:
         source = Path("vault") / path
-        if path in bulk_paths or source.is_symlink():
+        if path in bulk_paths or path.parts[:2] == ("Legal Network", "Nodes") or source.is_symlink():
             continue
         target = output / path
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -90,6 +90,7 @@ def main():
         markdown = (output / "Home.md").read_text(encoding="utf-8")
         if not markdown.startswith("---\n"):
             markdown = "---\ntitle: Bharat — Legal knowledge vault\n---\n\n" + markdown
+        markdown = markdown.replace("# Bharat — Legal knowledge vault", "# Bharat — Legal knowledge vault\n\n[**Explore the interactive Legal Network**](https://crash0v3rrid3.github.io/Bharat/legal-network/) — searchable named legal entities and typed legal relationships.", 1)
         markdown += (
             "\n\nBulk statutory texts and provision records open on GitHub from their catalogue entries.\n"
         )
