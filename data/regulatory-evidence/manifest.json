@@ -1,0 +1,156 @@
+{
+  "release": "v2026.08.1",
+  "counts": {
+    "existing_notes_scanned": 46303,
+    "eligible_existing_regulatory_notes": 1552,
+    "unresolved_statutory_reference": 10639,
+    "source_rows": 554191,
+    "source_instrument_ids": 12152,
+    "unique_numbered_rows": 60801,
+    "duplicate_or_unnumbered_rows": 493390,
+    "relationship_candidates": 23020,
+    "commencement_clause_candidates": 1579,
+    "unresolved_explicit_delegated_authority_reference": 122,
+    "ambiguous_existing_matches": 21,
+    "instrument_match_candidates": 76,
+    "review_notes_with_candidate_navigation": 10,
+    "files_processed": 12,
+    "distinct_existing_note_candidates": 73,
+    "prior_unresolved_review_notes": 10804,
+    "additional_review_notes_with_navigation": 8,
+    "remaining_without_alternative_navigation": 10796
+  },
+  "relationships_by_kind": {
+    "constitutional_reference": 2365,
+    "statutory_reference": 19727,
+    "explicit_delegated_authority_reference": 928
+  },
+  "files": {
+    "cbic": {
+      "unresolved_statutory_reference": 108,
+      "source_rows": 4806,
+      "source_instrument_ids": 169,
+      "unique_numbered_rows": 621,
+      "duplicate_or_unnumbered_rows": 4185,
+      "relationship_candidates": 250,
+      "commencement_clause_candidates": 3
+    },
+    "cpcb": {
+      "unresolved_statutory_reference": 1908,
+      "unresolved_explicit_delegated_authority_reference": 2,
+      "source_rows": 13750,
+      "source_instrument_ids": 558,
+      "unique_numbered_rows": 1418,
+      "duplicate_or_unnumbered_rows": 12332,
+      "relationship_candidates": 1056,
+      "commencement_clause_candidates": 174
+    },
+    "dfs": {
+      "unresolved_statutory_reference": 270,
+      "unresolved_explicit_delegated_authority_reference": 5,
+      "source_rows": 18509,
+      "source_instrument_ids": 283,
+      "unique_numbered_rows": 1740,
+      "duplicate_or_unnumbered_rows": 16769,
+      "relationship_candidates": 849,
+      "commencement_clause_candidates": 178
+    },
+    "dgft": {
+      "unresolved_statutory_reference": 74,
+      "unresolved_explicit_delegated_authority_reference": 45,
+      "source_rows": 4252,
+      "source_instrument_ids": 1233,
+      "unique_numbered_rows": 1544,
+      "duplicate_or_unnumbered_rows": 2708,
+      "relationship_candidates": 222,
+      "commencement_clause_candidates": 4
+    },
+    "irdai": {
+      "unresolved_statutory_reference": 246,
+      "source_rows": 16236,
+      "source_instrument_ids": 314,
+      "unique_numbered_rows": 1220,
+      "duplicate_or_unnumbered_rows": 15016,
+      "ambiguous_existing_matches": 1,
+      "instrument_match_candidates": 1,
+      "relationship_candidates": 636,
+      "commencement_clause_candidates": 109
+    },
+    "law-commission": {
+      "unresolved_statutory_reference": 1402,
+      "source_rows": 77080,
+      "source_instrument_ids": 558,
+      "unique_numbered_rows": 6338,
+      "duplicate_or_unnumbered_rows": 70742,
+      "relationship_candidates": 2027,
+      "commencement_clause_candidates": 29
+    },
+    "mca": {
+      "unresolved_statutory_reference": 405,
+      "unresolved_explicit_delegated_authority_reference": 39,
+      "source_rows": 46477,
+      "source_instrument_ids": 2666,
+      "unique_numbered_rows": 4862,
+      "duplicate_or_unnumbered_rows": 41615,
+      "relationship_candidates": 1695,
+      "commencement_clause_candidates": 468
+    },
+    "moefcc": {
+      "unresolved_statutory_reference": 67,
+      "source_rows": 116227,
+      "source_instrument_ids": 1399,
+      "unique_numbered_rows": 3378,
+      "duplicate_or_unnumbered_rows": 112849,
+      "ambiguous_existing_matches": 1,
+      "instrument_match_candidates": 6,
+      "review_notes_with_candidate_navigation": 1,
+      "relationship_candidates": 7481,
+      "commencement_clause_candidates": 58
+    },
+    "rbi": {
+      "unresolved_statutory_reference": 1454,
+      "unresolved_explicit_delegated_authority_reference": 3,
+      "source_rows": 104122,
+      "source_instrument_ids": 2640,
+      "unique_numbered_rows": 21996,
+      "duplicate_or_unnumbered_rows": 82126,
+      "instrument_match_candidates": 41,
+      "ambiguous_existing_matches": 9,
+      "review_notes_with_candidate_navigation": 3,
+      "relationship_candidates": 4064,
+      "commencement_clause_candidates": 17
+    },
+    "sebi": {
+      "unresolved_statutory_reference": 2151,
+      "source_rows": 88310,
+      "source_instrument_ids": 1144,
+      "unique_numbered_rows": 5760,
+      "duplicate_or_unnumbered_rows": 82550,
+      "instrument_match_candidates": 28,
+      "review_notes_with_candidate_navigation": 6,
+      "ambiguous_existing_matches": 10,
+      "relationship_candidates": 3543,
+      "commencement_clause_candidates": 470
+    },
+    "state-gst": {
+      "unresolved_statutory_reference": 1829,
+      "unresolved_explicit_delegated_authority_reference": 28,
+      "source_rows": 41702,
+      "source_instrument_ids": 354,
+      "unique_numbered_rows": 4344,
+      "duplicate_or_unnumbered_rows": 37358,
+      "relationship_candidates": 426,
+      "commencement_clause_candidates": 59
+    },
+    "trai": {
+      "unresolved_statutory_reference": 725,
+      "source_rows": 22720,
+      "source_instrument_ids": 834,
+      "unique_numbered_rows": 7580,
+      "duplicate_or_unnumbered_rows": 15140,
+      "relationship_candidates": 771,
+      "commencement_clause_candidates": 10
+    }
+  },
+  "verification": "mechanical_regulatory_source_evidence_not_legal_validation"
+}
