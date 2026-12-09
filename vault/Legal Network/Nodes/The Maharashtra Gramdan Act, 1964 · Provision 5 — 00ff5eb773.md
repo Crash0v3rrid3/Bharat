@@ -1,0 +1,15 @@
+---
+title: "The Maharashtra Gramdan Act, 1964 · Provision 5"
+tags: [legal-network, legal-provision]
+---
+
+# The Maharashtra Gramdan Act, 1964 · Provision 5
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/act/maharashtra/471a544a74368636-edc40228eaa1|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Maharashtra Gramdan Act, 1964 — 0f8e67dc3f]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The Maharashtra Gramdan Act, 1964 · Provision 10]] (1 source evidence occurrences)

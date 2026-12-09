@@ -1,0 +1,15 @@
+---
+title: "The Kerala Farmers' Debt Relief Commission Act 2006 · Provision 3"
+tags: [legal-network, legal-provision]
+---
+
+# The Kerala Farmers' Debt Relief Commission Act 2006 · Provision 3
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/act/kerala/f5839ba00cdc5eee-ba6b916057d2|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Kerala Farmers' Debt Relief Commission Act 2006]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The Kerala Farmers' Debt Relief Commission Act 2006 · Provision 4]] (1 source evidence occurrences)

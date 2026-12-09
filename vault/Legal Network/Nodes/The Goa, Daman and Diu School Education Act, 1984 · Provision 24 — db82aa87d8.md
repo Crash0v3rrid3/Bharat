@@ -1,0 +1,15 @@
+---
+title: "The Goa, Daman and Diu School Education Act, 1984 · Provision 24"
+tags: [legal-network, legal-provision]
+---
+
+# The Goa, Daman and Diu School Education Act, 1984 · Provision 24
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/goa/1985-goa-the-goa-daman-and-diu-school-education-act-46553cdbc7-f550bf2d5493|Read original source note]]
+
+## Incoming relationships
+
+- Provision reference — [[Legal Network/Nodes/The Goa, Daman and Diu School Education Act, 1984 · Provision 2 — b669ef4023]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/The Goa, Daman and Diu School Education Act, 1984 — a4e0fe93b3]] (1 source evidence occurrences)

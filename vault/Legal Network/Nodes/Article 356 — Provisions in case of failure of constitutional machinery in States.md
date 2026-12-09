@@ -1,0 +1,72 @@
+---
+title: "Article 356 — Provisions in case of failure of constitutional machinery in States"
+tags: [legal-network, legal-article]
+---
+
+# Article 356 — Provisions in case of failure of constitutional machinery in States
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Constitution/Articles/Article 356|Read original source note]]
+
+## Incoming relationships
+
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 038 — Thirty-Eighth Amendment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 042 — Forty-Second Amendment]] (2 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Amendment 042 — Forty-Second Amendment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 044 — Forty-Fourth Amendment]] (2 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Amendment 044 — Forty-Fourth Amendment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 048 — Forty-Eighth Amendment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 059 — Fifty-Ninth Amendment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 063 — Sixty-Third Amendment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 064 — Sixty-Fourth Amendment]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Amendment 064 — Sixty-Fourth Amendment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 067 — Sixty-Seventh Amendment]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Amendment 067 — Sixty-Seventh Amendment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Amendment 068 — Sixty-Eighth Amendment]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Amendment 068 — Sixty-Eighth Amendment]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/Part XVIII — EMERGENCY PROVISIONS]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Medical Termination of Pregnancy Act, 1971 — e9274bde2e]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023]] (2 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Assam Reorganisation (Meghalaya) Act, 1969]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/THE BETWA RIVER BOARD ACT, 1976]] (2 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The MEDICAL TERMINATION OF PREGNANCY ACT, 1971 — a19ae0fdd0]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Gujarat Agricultural Universities Act, 2004]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Gujarat State Disaster Management Act, 2003 — fc58d29965]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Himachal Pradesh Town and Country Planning Act, 1977 — 78ef3bee3e]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The KARNATAKA CO-OPERATIVE SOCIETIES ACT, 1959 — 554ff704cc]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/THE KERALA PAYMENT OF PENSION TO MEMBERS OF LEGISLATURE ACT, 1976]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Orissa Reservation of Vacancies in Post and Services Act, 1975]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Medical Termination of Pregnancy Act 1971]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Tamil Nadu General Clauses Act, 1891 — c09a3c2d96]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The Tripura Lokayukta Act, 2008]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/Uttar Pradesh Disaster Management Act, 2005]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The UTTAR PRADESH STATE COMMISSION FOR BACKWARD CLASSES ACT, 1996 — 0e61bfd835]] (1 source evidence occurrences)
+- Constitutional reference — [[Legal Network/Nodes/The West Bengal Legislature ( Members' Pension ) Act, 1986]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Law Commission · source collection]] (4 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Allahabad High Court]] (24 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Andhra Pradesh High Court]] (6 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Bombay High Court]] (21 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Calcutta High Court]] (6 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Chhattisgarh High Court]] (31 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Delhi High Court]] (64 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Gauhati High Court]] (8 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Gujarat High Court]] (15 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Himachal Pradesh High Court]] (7 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Jammu And Kashmir High Court]] (2 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Jharkhand High Court]] (16 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Karnataka High Court]] (26 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Kerala High Court]] (25 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Madhya Pradesh High Court]] (23 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Madras High Court]] (38 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Manipur High Court]] (5 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Meghalaya High Court]] (1 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Orissa High Court]] (7 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Patna High Court]] (25 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Punjab And Haryana High Court]] (8 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Rajasthan High Court]] (37 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Sikkim High Court]] (1 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Supreme Court]] (14 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Telangana High Court]] (88 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Tripura High Court]] (2 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Uttarakhand High Court]] (10 source evidence occurrences)

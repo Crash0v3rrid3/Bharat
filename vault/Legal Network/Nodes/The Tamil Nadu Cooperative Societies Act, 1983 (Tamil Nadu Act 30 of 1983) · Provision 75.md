@@ -1,0 +1,18 @@
+---
+title: "The Tamil Nadu Cooperative Societies Act, 1983 (Tamil Nadu Act 30 of 1983) · Provision 75"
+tags: [legal-network, legal-provision]
+---
+
+# The Tamil Nadu Cooperative Societies Act, 1983 (Tamil Nadu Act 30 of 1983) · Provision 75
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/legislation/state-tamil-nadu/e0836d47a6c18ea8-d194e4d9fd2f|Read original source note]]
+
+## Outgoing relationships
+
+- Provision reference — [[Legal Network/Nodes/The Tamil Nadu Shops and Establishments Act, 1947 · Provision 41]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Tamil Nadu Cooperative Societies Act, 1983 (Tamil Nadu Act 30 of 1983)]] (1 source evidence occurrences)

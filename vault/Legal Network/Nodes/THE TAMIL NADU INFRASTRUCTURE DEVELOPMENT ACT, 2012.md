@@ -1,0 +1,15 @@
+---
+title: "THE TAMIL NADU INFRASTRUCTURE DEVELOPMENT ACT, 2012"
+tags: [legal-network, legal-instrument]
+---
+
+# THE TAMIL NADU INFRASTRUCTURE DEVELOPMENT ACT, 2012
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/legislation-act/state-tamil-nadu/e39d0fe2be747a12-f16ab0028826|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/THE TAMIL NADU INFRASTRUCTURE DEVELOPMENT ACT, 2012 · Provision 2]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/THE TAMIL NADU INFRASTRUCTURE DEVELOPMENT ACT, 2012 · Provision 3]] (1 source evidence occurrences)

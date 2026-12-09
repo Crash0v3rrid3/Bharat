@@ -1,0 +1,18 @@
+---
+title: "The Uttar Pradesh Avas Evam Vikas Parishad Adhiniyam, 1965 · Provision 36"
+tags: [legal-network, legal-provision]
+---
+
+# The Uttar Pradesh Avas Evam Vikas Parishad Adhiniyam, 1965 · Provision 36
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/uttar-pradesh/1966-uttar-pradesh-the-uttar-pradesh-avas-evam-vikas-parishad-adhiniyam-82a3633ae1-f732cac21cd6|Read original source note]]
+
+## Outgoing relationships
+
+- Provision reference — [[Legal Network/Nodes/The UTTAR PRADESH SLUM AREAS (IMPROVEMENT AND CLEARANCE) ACT, 1962]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Uttar Pradesh Avas Evam Vikas Parishad Adhiniyam, 1965 — 2af12dd1c3]] (1 source evidence occurrences)

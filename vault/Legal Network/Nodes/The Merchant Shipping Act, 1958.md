@@ -1,0 +1,88 @@
+---
+title: "The Merchant Shipping Act, 1958"
+tags: [legal-network, legal-instrument]
+---
+
+# The Merchant Shipping Act, 1958
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Legal Graph/Instruments/central/67f9eaf9e18588d1dd68b8f5|Read original source note]]
+
+## Outgoing relationships
+
+- Constitutional reference — [[Legal Network/Nodes/Article 352 — Proclamation of Emergency]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Indian Limitation Act 1908, 9 of 1908 (Rep., Act 36 of 1963)]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE INDIAN PORTS ACT, 1908]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The General Clauses Act, 1897]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE COAST GUARD ACT, 1978]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE ADMINISTRATORS-GENERAL ACT, 1963]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE TERRITORIAL WATERS, CONTINENTAL SHELF, EXCLUSIVE ECONOMIC ZONE AND OTHER MARITIME ZONES ACT, 1976]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Delegated authority cited — [[Legal Network/Nodes/Notification (Merchant Shipping) S.O. 259]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/S.O. 501 (E) – Exercise of powers under section 356K of the Merchant Shipping Act, 1958]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Notification (Merchant Shipping) S.O. 3539]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/S.O. 612 - Merchant Shipping Notification (Power to Director General of Shipping)]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/S.O. 1915 (Merchant Shipping)]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Notification (Merchant Shipping) S.O. 4267]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/GOVERNMENT OF INDIA O R D E R - S.O. 896]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/S.O. 3145 - Tonnage of Ships (Merchant Shipping) Order, 1960]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Order S.O. 1025 – Delegation of Powers under Merchant Shipping Act, 1958]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/S.O. 700(E)]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/S.O. 1305 - Exercise of powers under section 160 of the Merchant Shipping Act, 1958 by Director General o]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/ORDER under section 356J, 356K and 356L of the Merchant Shipping Act, 1958]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Delegation of Powers) Order, 1979]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/GOVERNMENT OF INDIA Ministry of Transport & Communications (Transport Wing) - O R D E R S.O. 819]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/O R D E R (Merchant Shipping) — 701ade2390]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Delegation of Powers) Order, 1993]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/GOVERNMENT OF INDIA MINISTRY OF SHIPPING AND TRANSPORT DIRECTORATE GENERAL OF SHIPPING O R D E R S.O. 232]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/O R D E R (Merchant Shipping) — 0f417176e8]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/S.O. 498(E) – Powers exercisable by Coast Guard officers under Merchant Shipping Act, 1956]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/ORDER S.O. 5604 - In exercise of the powers conferred by sub-section (3) of section 7 of the Merchant Shi]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Order (Merchant Shipping) S.O. 1548]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/DG Shipping Order No. 20 of 2013 Applications for individual & institutional category Continuous Discharg]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/S.O. 559(E) – Powers exercisable by Officers of the Coast Guard]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Continuous Discharge Certificate-cum-Seafarer's Identity Document) Rules, 2001]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Control of Anti-fouling System) Rules, 2016]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Management for the Safe Operation of Ships) Amendment Rules, 2003]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/National Shipping Board Rules, 1960 (as amended by the National Shipping Board (Amendment) Rules, 1991)]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The inland vessels act, 1917 — 2d4068c50e]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Child Labour (Prohibition and Regulation) Act 1986]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The CHILD AND ADOLESCENT (PROHIBITION AND REGULATION) ACT, 1986]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The PAYMENT OF BONUS ACT, 1965 — 296841bf6a]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE INDIAN PORTS ACT, 1908]] (1 source evidence occurrences)
+- Repeal annotation — [[Legal Network/Nodes/Merchant Shipping Act 2025]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE ADMIRALTY (JURISDICTION AND SETTLEMENT OF MARITIME CLAIMS) ACT, 2017]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE INCOME-TAX ACT, 1961]] (4 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Light House Act, 1927, 17 of 1927, (Rep., Act 20 of 2021)]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Wrecks and Salvage) Rules, 1974]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Recycling of Ships Act, 2019]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Management for the Safe Operation of Ships) Rules, 2000]] (3 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE INLAND VESSELS ACT, 1917 — 93c011cd3a]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 — a79c7dfc78]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Medical Examination) Rules, 2000]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Merchant Shipping (Regulation of Entry of Ships into Ports, Anchorages and Offshore facilities) Rules, 20]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE PAYMENT OF BONUS ACT, 1965 — 762bf03f77]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE INDIAN ANTARCTIC ACT, 2022]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The CHILD LABOUR (PROHIBITION AND REGULATION) ACT, 1986 — cf4d681e9f]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The PAYMENT OF BONUS ACT, 1965 — 007213b6a2]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The PAYMENT OF BONUS ACT, 1965 — 413427bedd]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Payment of Bonus Act, 1965 — 7bda8e0e87]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Child Labour (prohibition And Regulation) Act, 1986 — c7cd001864]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The PAYMENT OF BONUS ACT, 1965 — 75cf6e9479]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The CHILD LABOUR (PROHIBITION AND REGULATION) ACT, 1986 — 468e5e01eb]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The INLAND VESSELS ACT, 1917 — ee3352e12b]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Payment of Bonus Act, 1965 — 322822a0ab]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Indian ports Act,1908]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The CHILD LABOUR (PROHIBITION AND REGULATION) ACT, 1986 — d4de3cf86f]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The PAYMENT OF BONUS ACT, 1965 — a7911d2ef1]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The payment of bonus act, 1965 — 7dd4df7c5a]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Inland Vessels Act, 1917 — c6e0aeebfa]] (2 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/National Shipping Board Rules, 1960]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/MS (Carriage of Medical Officers Rules) 1961]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/MS Civil Lability for Oil Pollution Damage) Rules, 2008]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/MS International Fund for Compensation for Oil Pollution Damage, 2008]] (1 source evidence occurrences)
+- Delegated authority cited — [[Legal Network/Nodes/Anti- fouling systems rules 2016]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Law Commission · source collection]] (1 source evidence occurrences)

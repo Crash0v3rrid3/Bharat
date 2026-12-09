@@ -1,0 +1,15 @@
+---
+title: "THE KERALA STATE GOODS AND SERVICES TAX ACT, 2017"
+tags: [legal-network, legal-instrument]
+---
+
+# THE KERALA STATE GOODS AND SERVICES TAX ACT, 2017
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/act/kerala/54a1d8117c60c9e0-0447de1d35e7|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/THE KERALA STATE GOODS AND SERVICES TAX ACT, 2017 · Provision 108]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/THE KERALA STATE GOODS AND SERVICES TAX ACT, 2017 · Provision 112]] (1 source evidence occurrences)

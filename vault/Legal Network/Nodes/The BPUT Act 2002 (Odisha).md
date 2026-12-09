@@ -1,0 +1,15 @@
+---
+title: "The BPUT Act 2002 (Odisha)"
+tags: [legal-network, legal-instrument]
+---
+
+# The BPUT Act 2002 (Odisha)
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Statutes/odisha/2002-odisha-the-bput-act-4e9e20c4a3-ffc5cc0d847a|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/The BPUT Act 2002 (Odisha) · Provision 39]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/The BPUT Act 2002 (Odisha) · Provision 49]] (1 source evidence occurrences)

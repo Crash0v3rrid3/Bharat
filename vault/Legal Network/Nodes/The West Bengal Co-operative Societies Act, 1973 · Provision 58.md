@@ -1,0 +1,15 @@
+---
+title: "The West Bengal Co-operative Societies Act, 1973 · Provision 58"
+tags: [legal-network, legal-provision]
+---
+
+# The West Bengal Co-operative Societies Act, 1973 · Provision 58
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/west-bengal/1973-west-bengal-the-west-bengal-co-operative-societies-act-d28fbb704b-5caa467053dd|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The West Bengal Co-operative Societies Act, 1973]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The West Bengal Co-operative Societies Act, 1973 · Provision 56]] (1 source evidence occurrences)

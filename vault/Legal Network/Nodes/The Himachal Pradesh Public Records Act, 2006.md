@@ -1,0 +1,15 @@
+---
+title: "The Himachal Pradesh Public Records Act, 2006"
+tags: [legal-network, legal-instrument]
+---
+
+# The Himachal Pradesh Public Records Act, 2006
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Legal Graph/Instruments/himachal-pradesh/60000b5589cd4ccb8a21b775|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Himachal Pradesh Public Records Act, 2006 · Provision 8]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/The Himachal Pradesh Public Records Act, 2006 · Provision 9]] (1 source evidence occurrences)

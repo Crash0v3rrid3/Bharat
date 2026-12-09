@@ -1,0 +1,18 @@
+---
+title: "Article 243Z-O — Right of a member to get information"
+tags: [legal-network, legal-article]
+---
+
+# Article 243Z-O — Right of a member to get information
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Constitution/Articles/Article 243Z-O|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/Part IXB — THE CO-OPERATIVE SOCIETIES]] (1 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Chhattisgarh High Court]] (1 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Karnataka High Court]] (48 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Kerala High Court]] (3 source evidence occurrences)
+- Court citation mentions (aggregate) — [[Legal Network/Nodes/Madras High Court]] (1 source evidence occurrences)

@@ -1,0 +1,70 @@
+---
+title: "Department of Financial Services · source collection"
+tags: [legal-network, legal-collection]
+---
+
+# Department of Financial Services · source collection
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Legal Graph/Regulatory Evidence/Collections/dfs|Read original source note]]
+
+## Outgoing relationships
+
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Finance Act, 2021]] (7 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE INDIAN TRUSTS ACT, 1882]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/CENTRAL CIVIL SERVICES (LEAVE) RULES, 1972]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Life Insurance Corporation General Rules, 1956]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Article 12 — Definition]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Article 148 — Comptroller and Auditor-General of India]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Article 239 — Administration of Union territories]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Article 39 — Certain principles of policy to be followed by the State]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Regional Rural Banks Act, 1976]] (4 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Reserve Bank of India Act, 1934]] (12 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE INDUSTRIAL DEVELOPMENT BANK (TRANSFER OF UNDERTAKING AND REPEAL) ACT, 2003]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Life Insurance Corporation of India (Staff) Rules, 1960]] (8 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE OFFICIAL SECRETS ACT, 1923]] (9 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Foreign Exchange Management Act, 1999]] (3 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Banning of Unregulated Deposit Schemes Act, 2019]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970]] (63 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Payment of Gratuity Act, 1972]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Banking Regulation Act, 1949]] (30 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE LIMITED LIABILITY PARTNERSHIP ACT, 2008 — f8327fec5a]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE DEPOSIT INSURANCE AND CREDIT GUARANTEE CORPORATION ACT, 1961]] (3 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The General Clauses Act, 1897]] (3 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY ACT, 1999]] (124 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The All-India Services Act, 1951]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE INDIAN PENAL CODE, 1860]] (26 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE INCOME-TAX ACT, 1961]] (4 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Prevention of Corruption Act, 1988]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE INTERNATIONAL FINANCIAL SERVICES CENTRES AUTHORITY ACT, 2019]] (12 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE INSURANCE ACT, 1938]] (203 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Depositories Act, 1996]] (19 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE RIGHT TO INFORMATION ACT, 2005]] (4 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE SECURITIES AND EXCHANGE BOARD OF INDIA ACT, 1992]] (4 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE DELHI SPECIAL POLICE ESTABLISHMENT ACT, 1946]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Companies Act 1956, 1 of 1956, (Rep., Act 18 of 2013)]] (21 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE ACTUARIES ACT, 2006]] (26 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE LIFE INSURANCE CORPORATION ACT, 1956]] (64 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Special Economic Zones Act, 2005]] (23 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Central Vigilance Commission Act, 2003]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Payment and Settlement Systems Act, 2007]] (3 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE CONSUMER PROTECTION ACT, 2019]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE NATIONAL CAPITAL REGION PLANNING BOARD ACT, 1985]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE STATE BANK OF INDIA ACT, 1955]] (5 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE INDUSTRIAL DISPUTES ACT, 1947]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Indian Companies Act 1913, 7 of 1913, (Rep., Act 1 of 1956)]] (5 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE COMPANIES ACT, 2013]] (60 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980]] (18 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE RIGHTS OF PERSONS WITH DISABILITIES ACT, 2016 — 5dd75c7319]] (8 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE SECURITIES CONTRACTS (REGULATION) ACT, 1956]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Information Technology Act, 2000]] (5 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Factoring Regulation Act, 2011]] (5 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE REPRESENTATION OF THE PEOPLE ACT, 1951]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE CHARTERED ACCOUNTANTS ACT, 1949]] (3 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Pension Fund Regulatory and Development Authority Act, 2013]] (13 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 — a79c7dfc78]] (4 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Indian Insurance Companies (Foreign Investment) Rules, 2015]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/THE MICRO, SMALL AND MEDIUM ENTERPRISES DEVELOPMENT ACT, 2006]] (2 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/The Insurance Rules, 1939]] (16 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Life Insurance Corporation of India Class I Officers (Revision of Terms and Conditions of Service) Rules,]] (2 source evidence occurrences)

@@ -1,0 +1,18 @@
+---
+title: "The Indian Penal Code, 1860 (Act No. 45 of 1860) · Provision 388"
+tags: [legal-network, legal-provision]
+---
+
+# The Indian Penal Code, 1860 (Act No. 45 of 1860) · Provision 388
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/act/central/5787b60e7e1405ab-0dfff3a8f0ff|Read original source note]]
+
+## Outgoing relationships
+
+- Provision reference — [[Legal Network/Nodes/The Indian Penal Code, 1860 (Act No. 45 of 1860) · Provision 377]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Indian Penal Code, 1860 (Act No. 45 of 1860)]] (1 source evidence occurrences)

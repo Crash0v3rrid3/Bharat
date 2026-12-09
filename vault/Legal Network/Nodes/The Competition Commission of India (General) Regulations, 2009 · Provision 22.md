@@ -1,0 +1,17 @@
+---
+title: "The Competition Commission of India (General) Regulations, 2009 · Provision 22"
+tags: [legal-network, legal-provision]
+---
+
+# The Competition Commission of India (General) Regulations, 2009 · Provision 22
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/rules/central/46476078b9073cf8-32c33e5c3b21|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Competition Commission of India (General) Regulations, 2009]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The Competition Commission of India (Procedure in regard to the transaction of business relating to combi — 972bf14501]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The Competition Commission of India (Procedure in regard to the transaction of business relating to combi — b9f42d2d18]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/CCI (Procedure in regard to the transaction of business relating to combinations) Regulations, 2011 (No — cfa00e39ee]] (1 source evidence occurrences)

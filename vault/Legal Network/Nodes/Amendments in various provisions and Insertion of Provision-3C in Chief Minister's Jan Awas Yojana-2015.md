@@ -1,0 +1,14 @@
+---
+title: "Amendments in various provisions and Insertion of Provision-3C in Chief Minister's Jan Awas Yojana-2015"
+tags: [legal-network, legal-instrument]
+---
+
+# Amendments in various provisions and Insertion of Provision-3C in Chief Minister's Jan Awas Yojana-2015
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/notification/state-rajasthan/d75f76f99357c3b9-24c2bdba5c0b|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/Amendments in various provisions and Insertion of Provision-3C in Chief Minister's Jan Awas Yojana-2015 ·]] (1 source evidence occurrences)

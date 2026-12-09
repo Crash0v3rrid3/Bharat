@@ -1,0 +1,18 @@
+---
+title: "The Rajasthan Municipalities Act, 2009 · Provision 36"
+tags: [legal-network, legal-provision]
+---
+
+# The Rajasthan Municipalities Act, 2009 · Provision 36
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/act/state-rajasthan/1a8496d4211b9c61-455513915d19|Read original source note]]
+
+## Outgoing relationships
+
+- Provision reference — [[Legal Network/Nodes/The Rajasthan Municipalities Act, 2009 · Provision 249]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Rajasthan Municipalities Act, 2009]] (1 source evidence occurrences)

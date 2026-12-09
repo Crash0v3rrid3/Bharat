@@ -1,0 +1,15 @@
+---
+title: "The Goa Private Universities Act, 2020 (Goa Act 4 of 2020)"
+tags: [legal-network, legal-instrument]
+---
+
+# The Goa Private Universities Act, 2020 (Goa Act 4 of 2020)
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/legislation/state-goa/d1e966d44ec97106-d7f361ef8326|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Goa Private Universities Act, 2020 (Goa Act 4 of 2020) · Provision 2]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/The Goa Private Universities Act, 2020 (Goa Act 4 of 2020) · Provision 8]] (1 source evidence occurrences)

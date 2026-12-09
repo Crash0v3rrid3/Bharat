@@ -1,0 +1,15 @@
+---
+title: "Adichunchanagiri University Act, 2012 (Karnataka Act No. 18 of 2013)"
+tags: [legal-network, legal-instrument]
+---
+
+# Adichunchanagiri University Act, 2012 (Karnataka Act No. 18 of 2013)
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/legislation-act/state-karnataka/ca884dc2e2e559b4-29689537ae5f|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/Adichunchanagiri University Act, 2012 (Karnataka Act No. 18 of 2013) · Provision 15]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/Adichunchanagiri University Act, 2012 (Karnataka Act No. 18 of 2013) · Provision 16]] (1 source evidence occurrences)

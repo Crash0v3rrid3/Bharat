@@ -1,0 +1,15 @@
+---
+title: "The Maharashtra Agricultural Land Leasing Act, 2017 · Provision 6"
+tags: [legal-network, legal-provision]
+---
+
+# The Maharashtra Agricultural Land Leasing Act, 2017 · Provision 6
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/legislation-act/state-maharashtra/1fac83ea1ba3c18c-844f6e027e12|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Maharashtra Agricultural Land Leasing Act, 2017 — 8bb32903be]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The Maharashtra Agricultural Land Leasing Act, 2017 · Provision 7]] (1 source evidence occurrences)

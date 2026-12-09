@@ -1,0 +1,16 @@
+---
+title: "Drugs and Cosmetics Rules, 1945 · Provision 122E"
+tags: [legal-network, legal-provision]
+---
+
+# Drugs and Cosmetics Rules, 1945 · Provision 122E
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/rules/central/0c5da746cb33cde9-dcd638aa998e|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/Drugs and Cosmetics Rules, 1945]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The Drugs (Prices Control) Order, 2013 · Provision 32 — eedcbfde3a]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The Drugs (Prices Control) Order, 2013 · Provision 32 — 9ed45216a8]] (1 source evidence occurrences)

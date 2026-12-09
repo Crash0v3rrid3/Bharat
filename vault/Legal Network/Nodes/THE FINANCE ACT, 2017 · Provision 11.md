@@ -1,0 +1,15 @@
+---
+title: "THE FINANCE ACT, 2017 · Provision 11"
+tags: [legal-network, legal-provision]
+---
+
+# THE FINANCE ACT, 2017 · Provision 11
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/act/central/90630b02d083f9c9-80201ba65373|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/THE FINANCE ACT, 2017]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/THE FINANCE ACT, 2018 · Provision 5]] (1 source evidence occurrences)

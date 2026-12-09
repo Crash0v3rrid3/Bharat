@@ -1,0 +1,19 @@
+---
+title: "THE KARNATAKA MUNICIPALITIES ACT, 1964 · Provision 355B"
+tags: [legal-network, legal-provision]
+---
+
+# THE KARNATAKA MUNICIPALITIES ACT, 1964 · Provision 355B
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/bare-act/karnataka/a81e3fffb4f82adc-261b6b2d9c56|Read original source note]]
+
+## Outgoing relationships
+
+- Provision reference — [[Legal Network/Nodes/The Karnataka Panchayat Raj Act, 1993 (Karnataka Act 14 of 1993) - Notification bringing provisions into]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/THE KARNATAKA MUNICIPALITIES ACT, 1964 · Provision 349 — a60df771db]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/THE KARNATAKA MUNICIPALITIES ACT, 1964]] (1 source evidence occurrences)

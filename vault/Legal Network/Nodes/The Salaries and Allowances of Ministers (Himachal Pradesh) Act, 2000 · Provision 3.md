@@ -1,0 +1,15 @@
+---
+title: "The Salaries and Allowances of Ministers (Himachal Pradesh) Act, 2000 · Provision 3"
+tags: [legal-network, legal-provision]
+---
+
+# The Salaries and Allowances of Ministers (Himachal Pradesh) Act, 2000 · Provision 3
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/himachal-pradesh/2000-himachal-pradesh-the-salaries-and-allowances-of-ministers-himachal-pra-3856a94ac6-7e7de942795f|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Salaries and Allowances of Ministers (Himachal Pradesh) Act, 2000 — 80198776fa]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The Salaries and Allowances of Ministers (Himachal Pradesh) Act, 2000 · Provision 2 — ea00f05ef0]] (1 source evidence occurrences)

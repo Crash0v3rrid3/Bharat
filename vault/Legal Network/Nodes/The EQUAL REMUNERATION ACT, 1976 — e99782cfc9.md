@@ -1,0 +1,14 @@
+---
+title: "The EQUAL REMUNERATION ACT, 1976"
+tags: [legal-network, legal-instrument]
+---
+
+# The EQUAL REMUNERATION ACT, 1976
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Legal Graph/Instruments/bihar/fff7b6bb23a526ce46ac74e8|Read original source note]]
+
+## Outgoing relationships
+
+- Statutory reference — [[Legal Network/Nodes/THE INDUSTRIAL DISPUTES ACT, 1947]] (1 source evidence occurrences)

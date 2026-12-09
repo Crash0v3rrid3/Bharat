@@ -1,0 +1,14 @@
+---
+title: "The Ranchi District Aboriginal Raiyats' Agricultural Lands Restoration Act, 1947 (Bihar Act 11 of 1948)"
+tags: [legal-network, legal-instrument]
+---
+
+# The Ranchi District Aboriginal Raiyats' Agricultural Lands Restoration Act, 1947 (Bihar Act 11 of 1948)
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/act/state-bihar/8d31c288fae2c109-10817822fa08|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Ranchi District Aboriginal Raiyats' Agricultural Lands Restoration Act, 1947 (Bihar Act 11 of 1948) ·]] (1 source evidence occurrences)

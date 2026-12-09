@@ -1,0 +1,18 @@
+---
+title: "The Goa Command Area Development Act, 1997 (Act 27 of 1997) · Provision 22"
+tags: [legal-network, legal-provision]
+---
+
+# The Goa Command Area Development Act, 1997 (Act 27 of 1997) · Provision 22
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/legislation/state-goa/c56dce7f312dee1b-9a84270ea995|Read original source note]]
+
+## Outgoing relationships
+
+- Provision reference — [[Legal Network/Nodes/The Goa Command Area Development Act, 1997 (Act 27 of 1997) · Provision 27]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Goa Command Area Development Act, 1997 (Act 27 of 1997)]] (1 source evidence occurrences)

@@ -1,0 +1,18 @@
+---
+title: "Companies (Share Capital and Debentures) Rules, 2014 · Provision 18"
+tags: [legal-network, legal-provision]
+---
+
+# Companies (Share Capital and Debentures) Rules, 2014 · Provision 18
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/rules/central/296a7b68caf1d5d6-25927449cca9|Read original source note]]
+
+## Outgoing relationships
+
+- Provision reference — [[Legal Network/Nodes/THE INDIAN TRUSTS ACT, 1882]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/Companies (Share Capital and Debentures) Rules, 2014]] (1 source evidence occurrences)

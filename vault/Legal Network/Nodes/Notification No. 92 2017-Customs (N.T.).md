@@ -1,0 +1,14 @@
+---
+title: "Notification No. 92/2017-Customs (N.T.)"
+tags: [legal-network, legal-instrument]
+---
+
+# Notification No. 92/2017-Customs (N.T.)
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/notification/central/9c52062bacef487a-a822c6c3bf92|Read original source note]]
+
+## Outgoing relationships
+
+- Delegated authority cited — [[Legal Network/Nodes/The Customs Act,1962]] (1 source evidence occurrences)

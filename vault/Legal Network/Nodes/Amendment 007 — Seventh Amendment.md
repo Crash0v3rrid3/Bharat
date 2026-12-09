@@ -1,0 +1,72 @@
+---
+title: "Amendment 007 — Seventh Amendment"
+tags: [legal-network, legal-amendment]
+---
+
+# Amendment 007 — Seventh Amendment
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Constitution/Amendments/Amendment 007|Read original source note]]
+
+## Outgoing relationships
+
+- Amendment operation heading — [[Legal Network/Nodes/Article 1 — Name and territory of the Union]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 113 — Procedure in Parliament with respect to estimates]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 131 — Original jurisdiction of the Supreme Court]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 132 — Appellate jurisdiction of the Supreme Court in appeals from High Courts in certain cases]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 153 — Governors of States]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 158 — Conditions of Governor's office]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 159 — Oath or affirmation by the Governor]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 16 — Equality of opportunity in matters of public employment]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 168 — Constitution of Legislatures in States]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 168 — Constitution of Legislatures in States]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 170 — Composition of the Legislative Assemblies]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 171 — Composition of the Legislative Councils]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 171 — Composition of the Legislative Councils]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 216 — Constitution of High Courts]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 217 — Appointment and conditions of the office of a Judge of a High Court]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 217 — Appointment and conditions of the office of a Judge of a High Court]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 221 — Salaries, etc., of Judges]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 222 — Transfer of a Judge from one High Court to another]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 224 — Appointment of additional and acting Judges]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 232 — Interpretation]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 237 — Application of the provisions of this Chapter to certain class or classes of magistrates]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 239A — Creation of local Legislatures or Council of Ministers or both for certain Union territori]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 240 — Power of President to make regulations for certain Union territories]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 242 — Coorg]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 243C — Composition of Panchayats]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 244A — Formation of an autonomous State comprising certain tribal areas in Assam and creation of]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 258A — Power of the States to entrust functions to the Union]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 259 — Armed Forces in States in Part B of the First Schedule]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 260 — Jurisdiction of the Union in relation to territories outside India]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 267 — Contingency Fund]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 268A — Service tax levied by Union and collected and appropriated by the Union and the States]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 290A — Annual payment to certain Devaswom Funds]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 290A — Annual payment to certain Devaswom Funds]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 298 — Power to carry on trade, etc]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 3 — Formation of new States and alteration of areas, boundaries or names of existing States]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 304 — Restrictions on trade, commerce and intercourse among States]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 310 — Tenure of office of persons serving the Union or a State]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 330 — Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 334 — Reservation of seats and special representation to cease after certain period]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 337 — Special provision with respect to educational grants for the benefit of Anglo-Indian commun]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 341 — Scheduled Castes]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 342 — Scheduled Tribes]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 350A — Facilities for instruction in mother-tongue at primary stage]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 367 — Interpretation]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 371A — Special provision with respect to the State of Nagaland]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 372A — Power of the President to adapt laws]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 372A — Power of the President to adapt laws]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 378A — Special provision as to duration of Andhra Pradesh Legislative Assembly]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 386 — Council of Ministers for States in Part B of the First Schedule]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 4 — Laws made under articles 2 and 3 to provide for the amendment of the First and the Fourth Sch]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 49 — Protection of monuments and places and objects of national importance]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 73 — Extent of executive power of the Union]] (1 source evidence occurrences)
+- Amendment operation heading — [[Legal Network/Nodes/Article 80 — Composition of the Council of States]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Article 80 — Composition of the Council of States]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Schedule Fifth — Provisions as to the Administration and Control of Scheduled Areas and Scheduled Tribes]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Schedule First — The States and the Union territories]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Schedule Fourth — Allocation of seats in the Council of States]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Schedule Second — Provisions as to the President and the Governors of States and other constitutional off]] (1 source evidence occurrences)
+- Amendment reference — [[Legal Network/Nodes/Schedule Seventh — Union List, State List and Concurrent List]] (1 source evidence occurrences)

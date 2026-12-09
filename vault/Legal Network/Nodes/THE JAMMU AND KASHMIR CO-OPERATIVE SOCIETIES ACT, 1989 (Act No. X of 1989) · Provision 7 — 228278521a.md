@@ -1,0 +1,18 @@
+---
+title: "THE JAMMU AND KASHMIR CO-OPERATIVE SOCIETIES ACT, 1989 (Act No. X of 1989) · Provision 7"
+tags: [legal-network, legal-provision]
+---
+
+# THE JAMMU AND KASHMIR CO-OPERATIVE SOCIETIES ACT, 1989 (Act No. X of 1989) · Provision 7
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/legislation/state-jammu-and-kashmir/d08c37e92ae6302e-cebed4530b9e|Read original source note]]
+
+## Outgoing relationships
+
+- Provision reference — [[Legal Network/Nodes/THE JAMMU AND KASHMIR CO-OPERATIVE SOCIETIES ACT, 1989 (Act No. X of 1989) · Provision 6 — a634e9df80]] (1 source evidence occurrences)
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/THE JAMMU AND KASHMIR CO-OPERATIVE SOCIETIES ACT, 1989 (Act No. X of 1989) — a5818650a9]] (1 source evidence occurrences)

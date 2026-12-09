@@ -1,0 +1,15 @@
+---
+title: "THE KARNATAKA APARTMENT OWNERSHIP ACT, 1972 · Provision 11"
+tags: [legal-network, legal-provision]
+---
+
+# THE KARNATAKA APARTMENT OWNERSHIP ACT, 1972 · Provision 11
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/additional/act/karnataka/c49c8b2a83ae0a7f-0a31f80544a8|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/THE KARNATAKA APARTMENT OWNERSHIP ACT, 1972 — 524dd118dd]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/THE KARNATAKA APARTMENT OWNERSHIP ACT, 1972 · Provision 12 — 07bb299a6d]] (1 source evidence occurrences)

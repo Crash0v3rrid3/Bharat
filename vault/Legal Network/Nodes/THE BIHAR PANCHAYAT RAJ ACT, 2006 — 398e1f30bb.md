@@ -1,0 +1,15 @@
+---
+title: "THE BIHAR PANCHAYAT RAJ ACT, 2006"
+tags: [legal-network, legal-instrument]
+---
+
+# THE BIHAR PANCHAYAT RAJ ACT, 2006
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/act/state-bihar/4c6c8e767d831648-0197b00b83dd|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/THE BIHAR PANCHAYAT RAJ ACT, 2006 · Provision 2 — 22a33afb23]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/THE BIHAR PANCHAYAT RAJ ACT, 2006 · Provision 90 — 046eaaa354]] (1 source evidence occurrences)

@@ -1,0 +1,86 @@
+---
+title: "THE INDIAN EVIDENCE ACT, 1872"
+tags: [legal-network, legal-instrument]
+---
+
+# THE INDIAN EVIDENCE ACT, 1872
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Legal Graph/Instruments/central/4f82b5dcb8d3db205dfcd067|Read original source note]]
+
+## Outgoing relationships
+
+- Statutory reference — [[Legal Network/Nodes/THE INDIAN PENAL CODE, 1860]] (1 source evidence occurrences)
+- Repeal annotation — [[Legal Network/Nodes/Evidence Act 1852, 15 of 1852, (Rep., Act 1 of 1872)]] (1 source evidence occurrences)
+- Repeal annotation — [[Legal Network/Nodes/Evidence Act 1855, 2 of 1855, (Rep., Act 1 of 1872)]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Information Technology Act, 2000]] (3 source evidence occurrences)
+
+## Incoming relationships
+
+- Statutory reference — [[Legal Network/Nodes/The Waqf Act, 1995 — 30eaf150f6]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Andhra Pradesh State Agricultural Council Act, 2020]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Andhra Pradesh Para Veterinary and Allied Council Act, 2023]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Andhra Pradesh Para Medical Board Act, 2006]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The ARUNACHAL ARMED POLICE ACT, 1993]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The ARUNACHAL PRADESH HOMOEOPATHIC COUNCIL ACT, 1998]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The ASSAM MEDICAL COUNCIL ACT, 1999]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE NATIONAL DENTAL COMMISSION ACT, 2023]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE NATIONAL NURSING AND MIDWIFERY COMMISSION ACT, 2023]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE PUBLIC DEBT ACT, 1944]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE NATIONAL COMMISSION FOR HOMOEOPATHY ACT, 2020]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/Government Securities Act, 2006]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE REGISTRATION OF BIRTHS AND DEATHS ACT, 1969]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Bengal Military Police Act, 1892]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Wakfs Act 1954, 29 of 1954, (Rep., Act 43 of 1995)]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Coroners Act, 1871]] (1 source evidence occurrences)
+- Repeal annotation — [[Legal Network/Nodes/The Bharatiya Sakshya Adhiniyam, 2023]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Telecommunications Act, 2023]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE COMPANIES ACT, 2013]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The National Commission for Indian System of Medicine Act, 2020]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE NATIONAL MEDICAL COMMISSION ACT, 2019]] (2 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE ASSAM RIFLES ACT, 2006]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Indian Evidence Act, 1899, 5 of 1899, (Rep., Act 1 of 1938)]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE GIFT-TAX ACT, 1958]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE INDIAN CONTRACT ACT, 1872]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Rehabilitation Council of India Act, 1992]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE INDIAN VETERINARY COUNCIL ACT, 1984]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE WEALTH-TAX ACT, 1957]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The CRIMINAL LAW (AMENDMENT) ACT, 2018]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The HOMOEOPATHY CENTRAL COUNCIL ACT, 1973 — c45a067231]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Delhi Homeopathic Act, 1956]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Goa Ayurvedic and other Allied Indian Systems of Medicine Council Act, 2019]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Gujarat Medical Practitioners Act, 1963]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Gujarat Repatriated Prisoners Act, 1949]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Gujarat Veterinary Practitioners Act 1969]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Himachal Pradesh Debt Reduction Act, 1976 — 4689052779]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Himachal Pradesh Registration of Marriages Act, 1996 — ca4e5cd4d8]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The THE WAQF ACT, 1995]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE KARNATAKA PROHIBITION ACT, 1961 — d0ac246722]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The KERALA STATE MEDICAL PRACTITIONERS ACT, 2021]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Waqf Act, 1995 — 968e7d9cf8]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/THE MAHARASHTRA ACUPUNCTURE SYSTEM OF THERAPY ACT, 2015 — d981b18ad6]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Homoeopathy Central Council Act, 1973 — 27990282b9]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Indian Medicine Central Council Act, 1970 — 908ba71050]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Maharashtra Medical Practitioners Act, 1961]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Maharashtra Land Revenue Code, 1966]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The ORISSA HOMOEOPATHIC ACT, 1956]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The ODISHA HINDU RELIGIOUS ENDOWMENTS ACT, 1951 — 45339e5783]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The ORISSA SPECIAL ARMED POLICE ACT, 1946]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Waqf Act, 1995 — b58ead3fcb]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The PUDUCHERRY MUNICIPALITIES ACT, 1973]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Birth and Death Act, 1969]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Punjab Veterinary Council Act, 1981]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The TAMIL NADU URBAN LAND TAX ACT, 1966]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Tamil Nadu Vanniyakula Kshatriya Public Charitable Trusts and Endowments (Protection and Maintenance)]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Telangana Public Security Measures Act, 1951]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Telangana Rights in Land and Pattadar Pass Books Act, 2020]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Telangana Para Medical Board Act, 2006]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The TRIPURA HOMOEOPATHIC SYSTEM OF MEDICINE ACT, 1979]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The Waqf Act, 1995 — f897aa38ff]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The UNITED PROVINCES (INDIAN MEDICINE) ACT, 1939]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The UTTAR PRADESH MUSLIM WAQFS ACT, 1960]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The WAQF ACT, 1995 — 79a314795d]] (1 source evidence occurrences)
+- Statutory reference — [[Legal Network/Nodes/The West Bengal Homeopathic System Of Medicine Act, 1963]] (1 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/Law Commission · source collection]] (39 source evidence occurrences)
+- Regulatory collection references (aggregate) — [[Legal Network/Nodes/MCA · source collection]] (8 source evidence occurrences)

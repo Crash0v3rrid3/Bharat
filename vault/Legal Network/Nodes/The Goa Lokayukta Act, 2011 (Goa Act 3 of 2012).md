@@ -1,0 +1,15 @@
+---
+title: "The Goa Lokayukta Act, 2011 (Goa Act 3 of 2012)"
+tags: [legal-network, legal-instrument]
+---
+
+# The Goa Lokayukta Act, 2011 (Goa Act 3 of 2012)
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/legislation/state-goa/2f25ea8c7f9505c4-43919a7f97ab|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Goa Lokayukta Act, 2011 (Goa Act 3 of 2012) · Provision 2]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/The Goa Lokayukta Act, 2011 (Goa Act 3 of 2012) · Provision 3]] (1 source evidence occurrences)

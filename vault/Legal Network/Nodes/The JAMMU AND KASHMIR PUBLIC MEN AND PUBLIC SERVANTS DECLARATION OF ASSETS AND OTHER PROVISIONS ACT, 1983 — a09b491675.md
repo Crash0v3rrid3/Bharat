@@ -1,0 +1,15 @@
+---
+title: "The JAMMU AND KASHMIR PUBLIC MEN AND PUBLIC SERVANTS DECLARATION OF ASSETS AND OTHER PROVISIONS ACT, 1983 · Provision 12"
+tags: [legal-network, legal-provision]
+---
+
+# The JAMMU AND KASHMIR PUBLIC MEN AND PUBLIC SERVANTS DECLARATION OF ASSETS AND OTHER PROVISIONS ACT, 1983 · Provision 12
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/jammu-and-kashmir/1983-jammu-and-kashmir-the-jammu-and-kashmir-public-men-and-public-servants-cb2841692d-d1e75fd24675|Read original source note]]
+
+## Incoming relationships
+
+- Contains / part of — [[Legal Network/Nodes/The JAMMU AND KASHMIR PUBLIC MEN AND PUBLIC SERVANTS DECLARATION OF ASSETS AND OTHER PROVISIONS ACT, 1983 — 4bca09ea2b]] (1 source evidence occurrences)
+- Provision reference — [[Legal Network/Nodes/The JAMMU AND KASHMIR PUBLIC MEN AND PUBLIC SERVANTS DECLARATION OF ASSETS AND OTHER PROVISIONS ACT, 1983 — 4e45aea25a]] (1 source evidence occurrences)

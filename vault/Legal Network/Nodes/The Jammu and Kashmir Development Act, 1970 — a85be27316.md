@@ -1,0 +1,15 @@
+---
+title: "The Jammu and Kashmir Development Act, 1970"
+tags: [legal-network, legal-instrument]
+---
+
+# The Jammu and Kashmir Development Act, 1970
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Additional Documents/legislation-act/state-jammu-and-kashmir/765bb235a0482d6f-33b9382cc25a|Read original source note]]
+
+## Outgoing relationships
+
+- Contains / part of — [[Legal Network/Nodes/The Jammu and Kashmir Development Act, 1970 · Provision 2 — 110c2c5e66]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/The Jammu and Kashmir Development Act, 1970 · Provision 3 — 8c50f3d952]] (1 source evidence occurrences)

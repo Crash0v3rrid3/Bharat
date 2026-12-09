@@ -1,0 +1,15 @@
+---
+title: "The West Bengal Prohibition Of Smoking And Spitting And Protection Of Health Of Non-smokers And Minors Act, 2001 · Provision 4"
+tags: [legal-network, legal-provision]
+---
+
+# The West Bengal Prohibition Of Smoking And Spitting And Protection Of Health Of Non-smokers And Minors Act, 2001 · Provision 4
+
+Semantic graph projection; original source records are unchanged. Candidate relationships are not verified legal effect.
+
+[[Provisions/west-bengal/2001-west-bengal-the-west-bengal-prohibition-of-smoking-and-spitting-and-pr-b0a18c90c2-f6e9903c8e4d|Read original source note]]
+
+## Incoming relationships
+
+- Provision reference — [[Legal Network/Nodes/The West Bengal Prohibition Of Smoking And Spitting And Protection Of Health Of Non-smokers And Minors Ac — 5b69f488f7]] (1 source evidence occurrences)
+- Contains / part of — [[Legal Network/Nodes/The West Bengal Prohibition Of Smoking And Spitting And Protection Of Health Of Non-smokers And Minors Ac — cf166a0732]] (1 source evidence occurrences)
