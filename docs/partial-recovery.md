@@ -7,7 +7,8 @@ This records completed processing separately from open legal verification. Do no
 | Amendment instruments | 106/106 PDF extractions; 12 require OCR review; 326 operation candidates | Proofreading, legal effect and official register reconciliation |
 | Dated Constitution editions | 256-page 2020 edition extracted, fingerprinted, with no blank text pages; two other dated editions indexed | Independently verify wording and historical application |
 | Historical reconstruction | Chronology for 153 versions; 25 gap-bearing versions, 13 distinct placeholders | Recover actual prior wording from authentic historical sources |
-| Provision comparison | All 72,123 anchor pairs mechanically compared; 478 more notes have alternative structured navigation | 10,804 targeted notes lack alternative navigation; no exact equivalences established |
+| Provision comparison | All 72,123 anchor pairs mechanically compared; 478 more notes have alternative structured navigation | 10,804 targeted notes initially lacked alternative navigation; regulatory scan identified eight additional candidates; no exact equivalences established |
+| Regulatory reconciliation | All 554,191 rows across 12 collections scanned; 23,020 relationship candidates; 1,579 commencement clause candidates | Verify source matches, duplicate labels, unresolved references and legal effects |
 | Gazette source links | 55,474 route candidates, 1,854 exact-ID mention edges | Four PDF pilot requests failed TLS certificate verification; complete source coverage and PDF identities unverified |
 | Delegation and commencement | 3,899 authority candidates and 12,017 commencement clauses | Verify each provision's legal authority, notification, appointed date and exceptions |
 | Court and tribunal sources | Existing citation and catalogue coverage retained | Date coverage, precedent semantics, district courts, authentic tribunal and judgment text |
