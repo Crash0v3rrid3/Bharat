@@ -53,7 +53,22 @@ def source_stem(v):
     # column for historical SC rows, rather than a modern case CNR.
     s=strv(v).replace("\\","/").rsplit("/",1)[-1]
     s=re.sub(r"\.(?:pdf|json|txt)$","",s,flags=re.I)
-    return s.upper() if re.fullmatch(r"(?:19|20)\d{2}_\d{1,3}_\d{1,7}_\d{1,7}_(?:EN|ENG|ENGLISH)",s,re.I) else None
+    return s.upper() if re.fullmatch(r"(?:[A-Z]_)?(?:19|20)\d{2}_\d{1,3}_\d{1,7}_\d{1,7}_(?:EN|ENG|ENGLISH)",s,re.I) else None
+def printed_scr_key(row):
+    # Corroborate the year and first page encoded in an ordinary eSCR
+    # filename with the printed reporter header in the extracted first page.
+    # Supplement-prefixed filenames are not interpreted as ordinary volumes.
+    stem=source_stem(row.get("cnr"))
+    m=re.fullmatch(r"((?:19|20)\d{2})_(\d{1,3})_(\d{1,7})_(\d{1,7})_(?:EN|ENG|ENGLISH)",stem or "")
+    if not m:return None
+    y,v,p,end=map(int,m.groups())
+    if end<p or not v or not p or y!=row.get("year"):return None
+    head=strv(row.get("full_text"))[:240]
+    reporter=re.search(r"(?:\bS\s*[.;:]\s*C\s*[.;:]\s*R\b|\bSUPREME\s+COURT\s+REPORTS\b)",head,re.I)
+    if not reporter:return None
+    nearby=head[max(0,reporter.start()-75):min(len(head),reporter.end()+90)]
+    if not re.search(r"(?<!\d)"+str(p)+r"(?!\d)",nearby):return None
+    return f"SCR:{y}:{v}:{p}"
 def keys(row):
     d=date(row.get("decision_date"));c=cnr(row.get("cnr"));t=title(row.get("title"))
     result=[]
@@ -95,6 +110,9 @@ def self_test():
     assert key_label("SCR:1950:0:1")=="(1950) SCR 1"
     assert source_stem("data/pdf/year=1950/english/1950_1_123_456_EN.pdf")=="1950_1_123_456_EN"
     assert source_stem("ABCD012345678901") is None
+    assert printed_scr_key({"cnr":"1950_1_747_754_EN","year":1950,"full_text":"S.C.R. SUPREME COURT REPORTS 747"})=="SCR:1950:1:747"
+    assert printed_scr_key({"cnr":"A_1950_1_747_754_ENG","year":1950,"full_text":"S.C.R. SUPREME COURT REPORTS 747"}) is None
+    assert printed_scr_key({"cnr":"1950_1_747_754_EN","year":1950,"full_text":"S.C.R. SUPREME COURT REPORTS 748"}) is None
 def run():
     files={};missing=[];meta={};metadata_keys=collections.defaultdict(set);citation_map=collections.defaultdict(set);stats=collections.Counter()
     with tempfile.TemporaryDirectory() as td:
@@ -127,7 +145,7 @@ def run():
     for split,expected in SC.items():
         n=0
         with fsopen("supreme_court",split) as f:
-            pf=pq.ParquetFile(f);cols=[c for c in ("title","cnr","decision_date","year") if c in pf.schema_arrow.names]
+            pf=pq.ParquetFile(f);cols=[c for c in ("title","cnr","decision_date","year","full_text") if c in pf.schema_arrow.names]
             for batch in pf.iter_batches(batch_size=2048,columns=cols):
                 for row in batch.to_pylist():
                     rr=loc(split,n);n+=1;stats["pinned_sc_rows_scanned"]+=1
@@ -136,6 +154,9 @@ def run():
                     for x in k:
                         candidates=metadata_keys.get(x,set())
                         if candidates:found.append(candidates)
+                    printed=printed_scr_key(row)
+                    if printed:stats["pinned_rows_with_corroborated_printed_reporter_key"]+=1
+                    if printed and printed in unique_citations:found.append({unique_citations[printed]})
                     if not found:continue
                     intersection=set.intersection(*(set(x) for x in found))
                     if len(intersection)!=1:stats["source_identity_ambiguous_or_conflicting"]+=1;continue
@@ -143,6 +164,7 @@ def run():
                     # CNR/date preferred; title/date must be an exact unique
                     # normalized pair. Do not publish the input identity fields.
                     method=next((kind for kind in ("escr_source_stem","cnr_date","title_date") if any(x[0]==kind and mid in metadata_keys[x] for x in k)),None)
+                    if not method and printed and unique_citations.get(printed)==mid:method="filename_and_printed_scr_page"
                     if not method:raise ValueError("missing identity method")
                     row_meta[rr]=mid;matches[mid].append((rr,method));stats["source_identity_"+method]+=1
         if n!=expected:raise ValueError(f"pinned SC count mismatch {split}: {n}")
@@ -181,7 +203,7 @@ def run():
     dump(DATA/"manifest.json",{"sources":{"metadata":REGISTRY,"license":"CC BY 4.0","pinned_text_dataset":DATASET,"text_revision":REV},
         "files":files,"missing_year_files":missing,"counts":dict(stats),"verification":"explicit_metadata_reporter_key_matches_not_verified_precedent"})
     lines=["# Supreme Court citation metadata resolution","","Source: [Dattam Labs / Indian Supreme Court Judgments]("+REGISTRY+") (CC BY 4.0). Annual metadata files are fingerprinted; the text dataset remains pinned. No identifying party information or raw text is copied.","",
-           "Unique reporter keys identify candidate source records. Exact eSCR source stems or title/date and CNR/date joins are candidate identity matches, not verified legal holdings.",""]
+           "Unique reporter keys identify candidate source records. Exact eSCR source stems, corroborated printed SCR page/filename keys, or title/date and CNR/date joins are candidate identity matches, not verified legal holdings.",""]
     lines.extend(f"- {k.replace('_',' ')}: {v:,}" for k,v in sorted(stats.items()))
     lines.extend(["","## Most cited metadata-resolved reporter references",""])
     counts=collections.Counter(r["target_citation"] for r in result)
