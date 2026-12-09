@@ -1,0 +1,17 @@
+{
+  "revision": "30e604222ae94c9881dd42626b2cd07294cf1e56",
+  "counts": {
+    "source_rows_scanned": 14600029,
+    "rows_with_reporter_mentions": 1336108,
+    "source_row_citation_candidates": 4392881,
+    "unresolved": 4392881
+  },
+  "split_rows": {
+    "test": 1457934,
+    "train": 11682776,
+    "validation": 1459319
+  },
+  "courts": 25,
+  "target_aggregate_pairs": 0,
+  "verification": "aggregate_citation_mentions_not_legal_precedent"
+}
