@@ -1,0 +1,139 @@
+name: Judicial reporter-citation evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/precedent-evidence.yml']
+permissions:
+  contents: write
+concurrency:
+  group: precedent-evidence
+  cancel-in-progress: false
+jobs:
+  supreme:
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            data/precedent-evidence
+            vault/Judgments/Precedent Evidence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'huggingface_hub>=0.34,<2' 'pyarrow>=18,<24'
+      - run: python scripts/precedent_evidence.py --self-test
+      - run: python scripts/precedent_evidence.py --supreme
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sc-header-index
+          path: data/precedent-evidence/sc-header-index.json
+          retention-days: 7
+      - name: Publish Supreme Court evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/precedent-evidence "vault/Judgments/Precedent Evidence"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish Supreme Court reporter-citation and header resolution evidence"
+          git pull --rebase origin main
+          git push origin HEAD:main
+  high-courts:
+    needs: supreme
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - split: train
+            shard: 0
+            shards: 8
+          - split: train
+            shard: 1
+            shards: 8
+          - split: train
+            shard: 2
+            shards: 8
+          - split: train
+            shard: 3
+            shards: 8
+          - split: train
+            shard: 4
+            shards: 8
+          - split: train
+            shard: 5
+            shards: 8
+          - split: train
+            shard: 6
+            shards: 8
+          - split: train
+            shard: 7
+            shards: 8
+          - split: test
+            shard: 0
+            shards: 2
+          - split: test
+            shard: 1
+            shards: 2
+          - split: validation
+            shard: 0
+            shards: 2
+          - split: validation
+            shard: 1
+            shards: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'huggingface_hub>=0.34,<2' 'pyarrow>=18,<24'
+      - uses: actions/download-artifact@v4
+        with:
+          name: sc-header-index
+          path: data/precedent-evidence
+      - run: python scripts/precedent_evidence.py --split ${{ matrix.split }} --shard ${{ matrix.shard }} --shards ${{ matrix.shards }} --out results/${{ matrix.split }}-${{ matrix.shard }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hc-precedent-${{ matrix.split }}-${{ matrix.shard }}
+          path: results/*.json
+          retention-days: 7
+  publish:
+    needs: high-courts
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts
+            data/precedent-evidence
+            vault/Judgments/Precedent Evidence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'huggingface_hub>=0.34,<2' 'pyarrow>=18,<24'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hc-precedent-*
+          path: results
+          merge-multiple: true
+      - run: python scripts/precedent_evidence.py --combine results
+      - name: Publish High Court citation aggregates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/precedent-evidence "vault/Judgments/Precedent Evidence"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish all High Court reporter-citation and treatment cue aggregates"
+          git pull --rebase origin main
+          git push origin HEAD:main
