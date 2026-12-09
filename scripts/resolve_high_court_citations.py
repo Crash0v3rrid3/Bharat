@@ -7,6 +7,7 @@ Court case metadata or text. A citation-key match is not verified precedent.
 import argparse
 import collections
 import json
+import os
 from pathlib import Path
 import pyarrow.parquet as pq
 from precedent_evidence import REV,HC,hits,sha,year,fsopen,parse_loc,local_cues
@@ -17,9 +18,10 @@ def write(p,s):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s,encodin
 def dump(p,d):write(p,json.dumps(d,ensure_ascii=False,indent=2)+"\n")
 def jsonl(p,d):write(p,"".join(json.dumps(x,ensure_ascii=False)+"\n" for x in d))
 def load_index():
-    m=json.loads((DATA/"citation-index.json").read_text())
+    p=Path(os.environ.get("CITATION_INDEX_PATH",str(DATA/"citation-index.json")))
+    raw=p.read_text();m=json.loads(raw)
     if m["revision"]!=REV or not m["keys"]:raise ValueError("missing pinned citation metadata index")
-    return m["keys"],sha((DATA/"citation-index.json").read_text())
+    return m["keys"],sha(raw)
 def scan(split,shard,shards,out):
     idx,index_hash=load_index();stats=collections.Counter();groups=collections.Counter();refs=collections.Counter();targets=collections.Counter()
     with fsopen("high_courts",split) as f:
