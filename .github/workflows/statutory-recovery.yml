@@ -1,0 +1,44 @@
+name: Statutory source recovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/statutory-recovery.yml']
+permissions:
+  contents: write
+concurrency:
+  group: statutory-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            data/legal-graph
+            data/provision-review
+            data/statutory-recovery
+            vault/Statutes
+            vault/Additional Documents
+            vault/Provisions
+            vault/Structured Law Sources
+            vault/Legal Graph/Statutory Recovery
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests 'pyarrow>=18,<24'
+      - run: python scripts/statutory_recovery.py --self-test
+      - run: python scripts/statutory_recovery.py
+      - name: Publish source recovery evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/statutory-recovery "vault/Legal Graph/Statutory Recovery"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish statutory alternative navigation and Act-number conflict review"
+          git pull --rebase origin main
+          git push origin HEAD:main
