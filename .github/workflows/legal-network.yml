@@ -1,6 +1,10 @@
 name: Generate legal entity network
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Supreme Court citation metadata resolution', 'High Court citation metadata resolution']
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths: ['.github/workflows/legal-network.yml']
@@ -11,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
-    if: github.repository_id == '1487981344'
+    if: github.repository_id == '1487981344' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
