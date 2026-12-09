@@ -90,7 +90,8 @@ def main():
         markdown = (output / "Home.md").read_text(encoding="utf-8")
         if not markdown.startswith("---\n"):
             markdown = "---\ntitle: Bharat — Legal knowledge vault\n---\n\n" + markdown
-        markdown = markdown.replace("# Bharat — Legal knowledge vault", "# Bharat — Legal knowledge vault\n\n[**Explore the interactive Legal Network**](https://crash0v3rrid3.github.io/Bharat/legal-network/) — searchable named legal entities and typed legal relationships.", 1)
+        if "https://crash0v3rrid3.github.io/Bharat/legal-network/" not in markdown:
+            markdown = markdown.replace("# Bharat — Legal knowledge vault", "# Bharat — Legal knowledge vault\n\n[**Explore the interactive Legal Network**](https://crash0v3rrid3.github.io/Bharat/legal-network/) — searchable named legal entities and typed legal relationships.", 1)
         markdown += (
             "\n\nBulk statutory texts and provision records open on GitHub from their catalogue entries.\n"
         )
