@@ -124,6 +124,8 @@ class Graph:
         e=self.edges.setdefault(k,{"source":a,"target":b,"kind":kind,"count":0,"evidence":collections.Counter()})
         # Counts describe evidence occurrences in each source corpus, not
         # unique legal relationships or cases; overlapping sources are possible.
+        if kind=="contains" and e["count"]:
+            return
         e["count"]+=int(count);e["evidence"][evidence]+=int(count)
     def load(self):
         constitution=self.node("constitution","Constitution of India","constitution","Constitution/Index","central")
@@ -206,14 +208,21 @@ class Graph:
                   "index_nodes":0,"nodes_by_kind":dict(counts),"edges_by_kind":dict(relations),
                   "skipped":dict(self.skipped),"verification":"typed source evidence, not verified legal effect"}
         return {"nodes":nodes,"edges":edges,"edgeTypes":types,"manifest":manifest}
-def filename(n):
-    # Actual entity names in Obsidian graph, with a suffix only to disambiguate
-    # source-specific duplicate labels. Windows-safe names.
+def file_label(n):
+    # Bound both the displayed name and UTF-8 filesystem component size.
+    # Non-Latin legal titles remain readable on Linux, Windows and macOS.
     label=re.sub(r'[\\/:*?"<>|#^\[\]]'," ",n["label"])
-    label=" ".join(label.split()).strip(" .")[:105] or n["kind"]
-    return label+" — "+sha(n["id"])[:8]+".md"
+    label=" ".join(label.split()).strip(" .")[:105]
+    label=label.encode("utf-8")[:185].decode("utf-8","ignore").rstrip(" .") or n["kind"]
+    if re.fullmatch(r"(?:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\..*)?",label,re.I):label="_"+label
+    return label
 def export_native(result):
-    nodes=result["nodes"];edges=result["edges"];names={n["id"]:filename(n) for n in nodes}
+    nodes=result["nodes"];edges=result["edges"]
+    labels={n["id"]:file_label(n) for n in nodes}
+    collisions=collections.Counter(v.casefold() for v in labels.values())
+    names={n["id"]:labels[n["id"]]+(" — "+sha(n["id"])[:10] if collisions[labels[n["id"]].casefold()]>1 else "")+".md" for n in nodes}
+    # Case-folded filenames must remain distinct on case-insensitive filesystems.
+    if len({v.casefold() for v in names.values()})!=len(nodes):raise ValueError("case-insensitive filename collision")
     # Restrict generated paths to this dedicated projection. Regeneration is
     # deterministic; never delete or rewrite any of the original legal notes.
     incoming=collections.defaultdict(list);outgoing=collections.defaultdict(list)
