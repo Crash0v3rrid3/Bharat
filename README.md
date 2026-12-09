@@ -2,12 +2,15 @@
 
 Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 
+**[Legal Network](https://crash0v3rrid3.github.io/Bharat/legal-network/)** — searchable legal entities and typed source-evidence relationships, without navigation index nodes. [Obsidian graph guide](vault/Legal%20Network/Network%20Guide.md) · [Graph manifest](data/legal-network/manifest.json).
+
 ## Coverage snapshot — 2026-12-08
 
 | Corpus | Imported / indexed | Important limitation |
 |---|---:|---|
 | Constitution | 506 article records, 12 schedules, 3 appendices, preamble | Source records, not independently verified operative text |
 | Constitutional amendments | 106 register entries; 106 instrument source extractions (12 OCR-review); 326 operation candidates | All instruments extracted; no new full text committed; court register TLS unavailable |
+| Semantic legal network | 17,105 initial named entities; 29,330 relationship combinations; zero index nodes | Generated projection; graph manifest tracks subsequent rebuilds; candidate evidence, not legal holdings |
 | Constitutional relationship graph | 462 article notes; 27,373 evidence-typed edges | Editorial and court-source mentions, not verified legal holdings |
 | Constitutional history | 153 reconstructed versions; chronology and 25 gap-bearing versions indexed; December 2020 edition extracted (256 pages) plus 2 existing dated editions | 13 distinct missing-wording placeholders; no operative-text verification |
 | Primary statutory corpus | 10,458 source notes | May overlap with additional corpus |
@@ -15,8 +18,8 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Strict provision pass | 441,249 candidate provisions in 23,062 documents | 23,241 documents without confident boundaries |
 | Second navigation pass | 12,561 navigation candidates in 1,087 additional documents | 22,145 documents without confident headings according to second-pass manifest; distinct method and baseline, not a verified provision count |
 | Third navigation pass | 909 additional navigation candidates in 102 documents | 22,043 remaining without confident navigation, including 11,282 targeted statutory documents requiring source review |
-| Supreme Court | 50,053 source rows scanned; 4,130 with recognized constitutional references | Citation candidates only |
-| High Courts | 14,600,029 source rows scanned; 1,807,562 with references; 2,060,652 citation candidates | 25 court labels; zero unknown; aggregate mentions, not verified cases or holdings |
+| Supreme Court | 50,053 source rows scanned; 29,828 reporter mentions; 5,205 uniquely metadata-resolved citation candidates | Source-row identity and precedent treatment require further verification |
+| High Courts | 14,600,029 source rows scanned; 4,392,881 reporter mentions; 25 court labels | Metadata-resolution scan submitted; aggregate mentions, not verified cases or holdings |
 | Structured legislation and regulations | 1,098,269 checksum-verified source rows; 22,264 instrument IDs; 3,935 match candidates | Catalogue and local import only; possible overlap |
 | Instrument reconciliation graph | 19,003 identity candidate groups; 3,897 cross-corpus matches; 72,123 number-anchor matches; 9,875 relationship candidates | Six conflicting Act-number groups; zero equal normalized text fingerprints; no automatic legal equivalence |
 | Regulatory reconciliation | 554,191 source rows; 12,152 source instrument IDs; 23,020 reference candidates; 1,579 commencement clauses | All 12 collections scanned; 76 instrument-match candidates, 21 ambiguous groups; no legal equivalence asserted |
@@ -28,6 +31,8 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Central Gazette | 55,474 PDF route candidates; 1,854 ID-to-note edges | 0/4 sampled PDF identities confirmed; not a complete archive |
 
 ## Navigation and verification
+
+- [Judicial citation metadata resolution](vault/Judgments/Precedent%20Evidence/Citation%20Metadata%20Resolution.md) · [Metadata manifest](data/citation-resolution/manifest.json)
 
 - [Alternative statutory recovery](vault/Legal%20Graph/Statutory%20Recovery/Index.md) · [Manifest](data/statutory-recovery/manifest.json)
 
