@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "structured_rows_scanned": 469280,
+    "original_review_notes": 10804,
+    "additional_provision_navigation_notes": 1264,
+    "additional_source_row_only_notes": 595,
+    "remaining_without_any_alternative_navigation": 8945,
+    "remaining_without_alternative_provision_navigation": 9540,
+    "act_number_conflict_groups_indexed": 6
+  },
+  "unresolved_reasons": {
+    "no_alternative_source_candidate": 6592,
+    "missing_identity": 1841,
+    "unknown_jurisdiction": 105,
+    "ambiguous_identity_groups": 250,
+    "conflicting_source_act_numbers": 1,
+    "title_or_year_conflict": 156
+  },
+  "release": "v2026.08.1",
+  "verification": "candidate_source_navigation_not_legal_equivalence"
+}
