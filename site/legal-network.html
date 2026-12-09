@@ -46,7 +46,7 @@ function other(e,id){return e.source===id?e.target:e.source}
 function select(id,push=true){if(!nodes.has(id))return;if(push&&focus&&focus!==id)history.push(focus);focus=id;transform={x:0,y:0,s:1};$("back").disabled=!history.length;draw();details()}
 function resultList(){const q=clean($("search").value),k=$("type").value,j=$("jur").value;let items=[];
   for(const n of data.nodes){if(k&&n.kind!==k||j&&n.jurisdiction!==j)continue;
-    const hay=clean(n.label+" "+(n.jurisdiction||""));if(q&&!q.split(" ").every(t=>hay.includes(t)))continue;
+    const hay=clean(n.label+" "+(n.jurisdiction||"")+" "+(n.aliases||[]).join(" "));if(q&&!q.split(" ").every(t=>hay.includes(t)))continue;
     const exact=clean(n.label)===q?3:clean(n.label).startsWith(q)?2:0;items.push({n,exact});}
   items.sort((a,b)=>b.exact-a.exact||b.n.degree-a.n.degree||a.n.label.localeCompare(b.n.label));const box=$("results");box.replaceChildren();
   const caption=el("small",fmt(items.length)+" matching entities");box.append(caption);
@@ -71,7 +71,7 @@ function draw(){const n=nodes.get(focus),levels=neighbourhood();visible=new Set(
   applyTransform();
 }
 function details(){const n=nodes.get(focus),box=$("detail");box.replaceChildren(el("h2",n.label));let meta=el("div",undefined,"meta");meta.append(el("span",kindLabel[n.kind]||n.kind,"chip"));if(n.jurisdiction)meta.append(el("span",n.jurisdiction,"chip"));if(n.candidate_identity)meta.append(el("span","Candidate identity","chip"));box.append(meta);
-  if(n.url){let a=el("a","Open source note ↗");a.href=n.url;a.target="_blank";a.rel="noopener noreferrer";box.append(a)}else box.append(el("p","Reporter citation label; source identity requires legal review.","note"));
+  if(n.metadata_locator)box.append(el("p","eSCR-derived metadata: year "+n.metadata_locator.year+", row "+n.metadata_locator.row_1_based+".","note"));if(n.aliases?.length>1)box.append(el("p","Parallel citations: "+n.aliases.join("; "),"note"));if(n.url){let a=el("a",n.metadata_locator?"Open annual metadata source ↗":"Open source note ↗");a.href=n.url;a.target="_blank";a.rel="noopener noreferrer";box.append(a)}else box.append(el("p","Reporter citation label; source identity requires legal review.","note"));
   let rr=relations(focus).slice().sort((a,b)=>b.count-a.count||a.kind.localeCompare(b.kind));const rel=$("relations");rel.replaceChildren(el("h3",fmt(rr.length)+" incident relationships"));if(!rr.length)rel.append(el("p","No relationships match the selected filters.","note"));
   for(const e of rr.slice(0,150)){const o=nodes.get(other(e,focus)),row=el("div",undefined,"rel"),b=el("button",(e.source===focus?"→ ":"← ")+o.label);b.onclick=()=>select(o.id);row.append(b,el("small",data.edgeTypes[e.kind].label+" · "+fmt(e.count)+" evidence occurrence"+(e.count===1?"":"s")));let ev=Object.entries(e.evidence).map(([k,v])=>k+" ("+fmt(v)+")").join("; ");row.append(el("small",ev));rel.append(row)}
   if(rr.length>150)rel.append(el("small","Showing the first 150 filtered relationships. Narrow the filters to inspect others."));
@@ -83,7 +83,7 @@ async function init(){try{const res=await fetch("./network.json");if(!res.ok)thr
   $("stats").textContent=fmt(data.manifest.nodes)+" legal entities · "+fmt(data.manifest.edges)+" typed relationships · no index nodes";
   for(const k of [...new Set(data.nodes.map(n=>n.kind))].sort()){const o=el("option",kindLabel[k]||k);o.value=k;$("type").append(o);let l=el("span");let d=el("i",undefined,"dot");d.style.background=palette[k]||"#64748b";l.append(d,document.createTextNode(kindLabel[k]||k));$("legend").append(l)}
   for(const j of [...new Set(data.nodes.map(n=>n.jurisdiction).filter(Boolean))].sort()){let o=el("option",j);o.value=j;$("jur").append(o)}
-  for(const [k,v] of Object.entries(data.edgeTypes)){let l=el("label"),c=el("input");c.type="checkbox";c.checked=!["court_mentions","regulatory_mentions"].includes(k);if(c.checked)active.add(k);c.onchange=()=>{if(c.checked)active.add(k);else active.delete(k);draw();details()};l.append(c,document.createTextNode(v.label));$("filters").append(l)}
+  for(const [k,v] of Object.entries(data.edgeTypes)){let l=el("label"),c=el("input");c.type="checkbox";c.checked=!["court_mentions","regulatory_mentions","reporter_mentions"].includes(k);if(c.checked)active.add(k);c.onchange=()=>{if(c.checked)active.add(k);else active.delete(k);draw();details()};l.append(c,document.createTextNode(v.label));$("filters").append(l)}
   $("search").oninput=resultList;$("type").onchange=resultList;$("jur").onchange=resultList;$("depth").onchange=draw;$("limit").onchange=draw;
   const q=new URLSearchParams(location.search).get("q");if(q)$("search").value=q;
   const defaultNode=data.nodes.find(n=>n.id==="Constitution/Articles/Article 14")||data.nodes.filter(n=>n.degree>0).sort((a,b)=>b.degree-a.degree)[0];
