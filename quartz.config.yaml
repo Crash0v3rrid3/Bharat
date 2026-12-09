@@ -6,6 +6,8 @@ configuration:
   prefetch: hover
   publishAssets: referenced
 plugins:
+  - source: "@quartz-community/graph"
+    enabled: false
   - source: "@quartz-community/og-image"
     enabled: false
   - source: "@quartz-community/created-modified-date"
