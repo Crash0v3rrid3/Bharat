@@ -7,7 +7,7 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Corpus | Imported / indexed | Important limitation |
 |---|---:|---|
 | Constitution | 506 article records, 12 schedules, 3 appendices, preamble | Source records, not independently verified operative text |
-| Constitutional amendments | 106 register entries; 103 instrument source extractions (11 OCR-review); 326 operation candidates | 3 extraction gaps; no new full text committed; court register TLS unavailable |
+| Constitutional amendments | 106 register entries; 106 instrument source extractions (12 OCR-review); 326 operation candidates | All instruments extracted; no new full text committed; court register TLS unavailable |
 | Constitutional relationship graph | 462 article notes; 27,373 evidence-typed edges | Editorial and court-source mentions, not verified legal holdings |
 | Constitutional history | 153 reconstructed versions; chronology and 25 gap-bearing versions indexed; December 2020 edition extracted (256 pages) plus 2 existing dated editions | 13 distinct missing-wording placeholders; no operative-text verification |
 | Primary statutory corpus | 10,458 source notes | May overlap with additional corpus |
@@ -44,6 +44,6 @@ Weekly upstream source monitoring is configured; this does not establish operati
 
 ## Remaining work
 
-See [partial-recovery status](docs/partial-recovery.md) and the individual manifests. Remaining legal verification includes unresolved amendment extractions, OCR proofreading, historical wording gaps, statutory source reconciliation, Gazette PDF verification and tribunal/court text coverage. Candidates are not verified legal relationships.
+See [partial-recovery status](docs/partial-recovery.md) and the individual manifests. Remaining legal verification includes OCR proofreading, historical wording gaps, statutory source reconciliation, Gazette PDF verification and tribunal/court text coverage. Candidates are not verified legal relationships.
 
 This public research repository is neither exhaustive nor legally verified. Counts refer to source records, heuristic candidates or catalogue entries, not unique laws in force. Keep unreviewed court text, identifying case metadata and private artifacts outside the public repository. Review source terms, applicable restrictions and redaction before redistribution.
