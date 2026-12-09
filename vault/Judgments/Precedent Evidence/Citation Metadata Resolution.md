@@ -2,15 +2,18 @@
 
 Source: [Dattam Labs / Indian Supreme Court Judgments](https://registry.opendata.aws/indian-supreme-court-judgments/) (CC BY 4.0). Annual metadata files are fingerprinted; the text dataset remains pinned. No identifying party information or raw text is copied.
 
-Unique reporter keys identify candidate source records. Title/date or CNR/date joins are candidate identity matches, not verified legal holdings.
+Unique reporter keys identify candidate source records. Exact eSCR source stems or title/date and CNR/date joins are candidate identity matches, not verified legal holdings.
 
 - ambiguous reporter keys: 4,921
 - chronology conflicts: 18
 - distinct reporter keys: 30,773
 - mentions resolved to metadata candidate: 5,205
 - mentions without unique metadata key: 24,605
+- metadata identity key cnr date: 43,596
+- metadata identity key title date: 43,596
 - metadata rows: 43,596
 - metadata rows with reporter keys: 35,694
+- pinned identity key escr source stem: 11,051
 - pinned sc rows scanned: 50,053
 - prior sc mention candidates: 29,828
 - reporter keys linked to unique pinned row: 0
