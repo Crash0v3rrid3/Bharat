@@ -1,0 +1,121 @@
+# Supreme Court citation metadata resolution
+
+Source: [Dattam Labs / Indian Supreme Court Judgments](https://registry.opendata.aws/indian-supreme-court-judgments/) (CC BY 4.0). Annual metadata files are fingerprinted; the text dataset remains pinned. No identifying party information or raw text is copied.
+
+Unique reporter keys identify candidate source records. Title/date or CNR/date joins are candidate identity matches, not verified legal holdings.
+
+- ambiguous reporter keys: 4,921
+- chronology conflicts: 18
+- distinct reporter keys: 30,773
+- mentions resolved to metadata candidate: 5,205
+- mentions without unique metadata key: 24,605
+- metadata rows: 43,596
+- metadata rows with reporter keys: 35,694
+- pinned sc rows scanned: 50,053
+- prior sc mention candidates: 29,828
+- reporter keys linked to unique pinned row: 0
+- unique metadata rows linked to pinned row: 0
+- unique reporter keys: 25,852
+
+## Most cited metadata-resolved reporter references
+
+- (1978) 2 SCR 621: 79 source-row mention candidates
+- (1955) 2 SCR 603: 75 source-row mention candidates
+- (1970) 3 SCR 530: 57 source-row mention candidates
+- (1979) 3 SCR 1014: 36 source-row mention candidates
+- (1967) 2 SCR 703: 31 source-row mention candidates
+- (1967) 2 SCR 625: 29 source-row mention candidates
+- (1969) 3 SCR 603: 28 source-row mention candidates
+- (1960) 3 SCR 887: 27 source-row mention candidates
+- (1964) 6 SCR 368: 27 source-row mention candidates
+- (1955) 2 SCR 225: 26 source-row mention candidates
+- (1967) 2 SCR 762: 26 source-row mention candidates
+- (1975) 3 SCR 619: 25 source-row mention candidates
+- (1960) 2 SCR 866: 24 source-row mention candidates
+- (1968) 3 SCR 662: 23 source-row mention candidates
+- (1968) 3 SCR 21: 21 source-row mention candidates
+- (1975) 3 SCR 254: 20 source-row mention candidates
+- (1980) 3 SCR 1338: 20 source-row mention candidates
+- (1960) 2 SCR 775: 19 source-row mention candidates
+- (1966) 3 SCR 600: 19 source-row mention candidates
+- (1968) 3 SCR 829: 19 source-row mention candidates
+- (1955) 2 SCR 589: 18 source-row mention candidates
+- (1966) 3 SCR 744: 18 source-row mention candidates
+- (1966) 3 SCR 682: 18 source-row mention candidates
+- (1977) 3 SCR 775: 18 source-row mention candidates
+- (1955) 2 SCR 48: 17 source-row mention candidates
+- (1968) 2 SCR 786: 17 source-row mention candidates
+- (1955) 2 SCR 1196: 16 source-row mention candidates
+- (1967) 3 SCR 399: 16 source-row mention candidates
+- (1955) 2 SCR 483: 15 source-row mention candidates
+- (1960) 2 SCR 942: 15 source-row mention candidates
+- (1965) 2 SCR 908: 15 source-row mention candidates
+- (1968) 3 SCR 251: 15 source-row mention candidates
+- (1969) 3 SCR 995: 15 source-row mention candidates
+- (1978) 3 SCR 293: 15 source-row mention candidates
+- (1979) 3 SCR 1217: 15 source-row mention candidates
+- (1966) 3 SCR 557: 14 source-row mention candidates
+- (1967) 2 SCR 679: 14 source-row mention candidates
+- (1967) 3 SCR 28: 14 source-row mention candidates
+- (1978) 3 SCR 207: 14 source-row mention candidates
+- (1955) 2 SCR 290: 13 source-row mention candidates
+- (1955) 2 SCR 925: 13 source-row mention candidates
+- (1968) 3 SCR 575: 13 source-row mention candidates
+- (1976) 3 SCR 160: 13 source-row mention candidates
+- (1977) 2 SCR 828: 13 source-row mention candidates
+- (1978) 3 SCR 334: 13 source-row mention candidates
+- (1960) 3 SCR 590: 12 source-row mention candidates
+- (1964) 6 SCR 261: 12 source-row mention candidates
+- (1965) 2 SCR 877: 12 source-row mention candidates
+- (1967) 3 SCR 377: 12 source-row mention candidates
+- (1967) 2 SCR 325: 12 source-row mention candidates
+- (1967) 3 SCR 668: 12 source-row mention candidates
+- (1989) 3 SCR 316: 12 source-row mention candidates
+- (1966) 3 SCR 400: 11 source-row mention candidates
+- (1965) 3 SCR 499: 11 source-row mention candidates
+- (1955) 2 SCR 1140: 11 source-row mention candidates
+- (1960) 3 SCR 528: 11 source-row mention candidates
+- (1968) 3 SCR 712: 11 source-row mention candidates
+- (1969) 3 SCR 341: 11 source-row mention candidates
+- (1964) 6 SCR 666: 11 source-row mention candidates
+- (1961) 3 SCR 440: 11 source-row mention candidates
+- (1979) 3 SCR 169: 11 source-row mention candidates
+- (1981) 2 SCR 516: 11 source-row mention candidates
+- (1983) 2 SCR 936: 11 source-row mention candidates
+- (1955) 2 SCR 303: 10 source-row mention candidates
+- (1960) 3 SCR 250: 10 source-row mention candidates
+- (1964) 6 SCR 594: 10 source-row mention candidates
+- (1964) 6 SCR 461: 10 source-row mention candidates
+- (1960) 2 SCR 821: 10 source-row mention candidates
+- (1968) 3 SCR 489: 10 source-row mention candidates
+- (1967) 2 SCR 650: 10 source-row mention candidates
+- (1967) 3 SCR 557: 10 source-row mention candidates
+- (1960) 3 SCR 388: 10 source-row mention candidates
+- (1970) 3 SCR 830: 10 source-row mention candidates
+- (1975) 3 SCR 365: 10 source-row mention candidates
+- (1968) 3 SCR 13: 10 source-row mention candidates
+- (1964) 6 SCR 784: 10 source-row mention candidates
+- (1965) 3 SCR 536: 10 source-row mention candidates
+- (1979) 3 SCR 254: 10 source-row mention candidates
+- (1982) 3 SCR 298: 10 source-row mention candidates
+- (1986) 1 SCR 211: 10 source-row mention candidates
+- (1955) 2 SCR 887: 9 source-row mention candidates
+- (1960) 2 SCR 841: 9 source-row mention candidates
+- (1964) 6 SCR 936: 9 source-row mention candidates
+- (1964) 7 SCR 112: 9 source-row mention candidates
+- (1964) 6 SCR 903: 9 source-row mention candidates
+- (1964) 7 SCR 587: 9 source-row mention candidates
+- (1960) 3 SCR 466: 9 source-row mention candidates
+- (1971) 3 SCR 483: 9 source-row mention candidates
+- (1964) 6 SCR 238: 9 source-row mention candidates
+- (1968) 3 SCR 41: 9 source-row mention candidates
+- (1964) 7 SCR 17: 9 source-row mention candidates
+- (1969) 3 SCR 773: 9 source-row mention candidates
+- (1969) 3 SCR 374: 9 source-row mention candidates
+- (1970) 3 SCR 854: 9 source-row mention candidates
+- (1968) 3 SCR 1: 9 source-row mention candidates
+- (1972) 3 SCR 784: 9 source-row mention candidates
+- (1979) 3 SCR 802: 9 source-row mention candidates
+- (1980) 2 SCR 831: 9 source-row mention candidates
+- (1974) 3 SCR 207: 9 source-row mention candidates
+- (1980) 3 SCR 104: 9 source-row mention candidates
